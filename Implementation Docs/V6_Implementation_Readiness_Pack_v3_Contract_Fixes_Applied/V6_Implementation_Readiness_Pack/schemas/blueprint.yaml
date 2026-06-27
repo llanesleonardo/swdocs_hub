@@ -1,0 +1,35 @@
+schemaVersion: scaf.blueprint.v1
+blueprint:
+  id: app-a
+  name: Generated Application A
+  version: 0.1.0
+  domainProfile: generic-saas:v1
+
+intent:
+  description: SaaS application composed from reusable foundation assets.
+  runtime:
+    frontend: nextjs
+    backend: go-api
+
+capabilities:
+  - asset: tenant-core
+    version: ">=1.0.0 <2.0.0"
+  - asset: auth-core
+    version: ">=1.0.0 <2.0.0"
+  - asset: rbac-core
+    version: ">=1.0.0 <2.0.0"
+  - asset: audit-core
+    version: ">=1.0.0 <2.0.0"
+
+providers:
+  auth-core: clerk
+  tenant-core: postgres
+  audit-core: postgres
+
+environments:
+  - development
+  - production
+
+overrides:
+  policy: default
+  environment: development

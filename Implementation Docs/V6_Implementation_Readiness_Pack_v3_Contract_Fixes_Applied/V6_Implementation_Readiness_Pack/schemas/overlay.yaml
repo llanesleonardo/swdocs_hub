@@ -1,0 +1,20 @@
+schemaVersion: scaf.overlay.v1
+overlay:
+  id: provider.clerk
+  type: provider
+  asset: auth-core
+  appliesTo:
+    provider: clerk
+
+values:
+  auth:
+    sessionMode: jwt
+    mfaEnabled: true
+
+constraints:
+  recursiveInheritance: false
+  runtimeMutation: false
+
+conflictPolicy:
+  onDuplicateKey: fail
+  onTypeMismatch: fail

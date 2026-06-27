@@ -1,0 +1,1813 @@
+<!DOCTYPE html><html><head>
+      <title>V6_TSD</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.27-universal\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      <script type="text/javascript" src="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.27-universal\crossnote\dependencies\mermaid\mermaid.min.js" charset="UTF-8"></script>
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="technical-specification-document-tsd--unified-saas-capability-asset-factory-v6">Technical Specification Document (TSD) — Unified SaaS Capability Asset Factory V6 </h1>
+<p><strong>Document ID:</strong> TSD-SCAF-006<br>
+<strong>Version:</strong> 6.0.0<br>
+<strong>Status:</strong> Draft Baseline Candidate<br>
+<strong>Parent SRD:</strong> SRD-SCAF-006<br>
+<strong>Parent CONOPS:</strong> CONOPS-SCAF-006</p>
+<hr>
+<h1 id="1-purpose">1. Purpose </h1>
+<p>This TSD defines the V6 implementation architecture for the Unified SaaS Capability Asset Factory.</p>
+<p>It converts the V6 SRD requirement domains into technical subsystems, implementation contracts, traceability mappings, architectural patterns, example schemas, and verification evidence expectations.</p>
+<hr>
+<h1 id="2-source-documents-incorporated">2. Source Documents Incorporated </h1>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>File</th>
+<th>V6 Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CONOPS-SF-001</td>
+<td>saas_factory_conops_vmodel.html</td>
+<td>CLI-first V-Model CONOPS: single kernel, operator surfaces, Innovation Lab, AI governance, domain profiles, verification, snapshot rollback.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>saas_factory_srd.html</td>
+<td>Original CLI-first SaaS Factory SRD with 142 system requirements.</td>
+</tr>
+<tr>
+<td>TSD-SF-001</td>
+<td>SaaS_Factory_TSD.html</td>
+<td>Original CLI-first SaaS Factory TSD with kernel, blueprint, composition, scaffold, verification, lab, domain, AI, telemetry, upgrade, security, CLI.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_CONOPS.html</td>
+<td>Component-centric product-line operating system CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_SRD.html</td>
+<td>Reusable SaaS capability asset SRD: package-centric capabilities, API, events, workflow, AI, observability.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_TSD.html</td>
+<td>SaaS capability asset factory TSD: package engine, capability assets, API/event/workflow/observability/AI platforms.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-003</td>
+<td>V3_Factory_Asset_CONOPS.md</td>
+<td>Factory asset manufacturing model: assets as governed capability packages.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>V3_Factory_Asset_SRD.md</td>
+<td>Factory asset architecture requirements: assets, contracts, manifests, providers, materializers, verification, telemetry, upgrade, composition, catalog.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-003</td>
+<td>V3_Factory_Asset_TSD.md</td>
+<td>Factory asset architecture implementation topology.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-004</td>
+<td>V4_Factory_Asset_CONOPS.md</td>
+<td>Operational governance addendum: materializer governance, overlays, templates, patches, pragmatic verification.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>V4_Factory_Asset_SRD.md</td>
+<td>Governance requirements for materializers, overlays, templates, patches, verification, governance.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-004</td>
+<td>V4_Factory_Asset_TSD.md</td>
+<td>Materializer and overlay architecture with bounded verification.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-005</td>
+<td>V5_Factory_Asset_CONOPS.md</td>
+<td>Hybrid asset + operational intelligence CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>V5_Factory_Asset_SRD.md</td>
+<td>Hybrid storage, operational DB, lineage, dependency intelligence, artifact storage, innovation lab requirements.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-005</td>
+<td>V5_Factory_Asset_TSD.md</td>
+<td>Hybrid storage topology, Postgres operational intelligence, object storage, dependency graph, Innovation Lab isolation.</td>
+</tr>
+<tr>
+<td>GAP-SAAS-001</td>
+<td>Missing_SaaS_Platform_Components.html</td>
+<td>Gap analysis and implementation backlog for missing SaaS platform capabilities.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-001</td>
+<td>SRD and TSD Alignment Assessment for the SaaS Factory.html</td>
+<td>Alignment assessment: conceptually aligned but not baseline-ready; traceability and implementation gaps.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-002</td>
+<td>Alignment Assessment of the SaaS Factory Documents.html</td>
+<td>Alignment assessment with specific breakdowns of strong and weak alignment.</td>
+</tr>
+<tr>
+<td>REVIEW-TSD-001</td>
+<td>Fair Technical Review of the SaaS Factory TSD.html</td>
+<td>Technical review: TSD is good architecture narrative but weak implementation-grade spec; needs ICD, schemas, manifest spec, VDD.</td>
+</tr>
+<tr>
+<td>LAB-GOV-001</td>
+<td>innovation_lab_governance_architecture.html</td>
+<td>Innovation Lab governance architecture: intent/knowledge, contracts, execution, verification, promotion, architectural memory.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="3-system-topology">3. System Topology </h1>
+<div class="mermaid">flowchart TB
+    subgraph Operators
+        CLI["CLI"]
+        WEB["Web Control Plane"]
+        MCP["MCP / Agent Layer"]
+    end
+
+    subgraph Kernel["Factory Kernel"]
+        API["Kernel API"]
+        BP["Blueprint Engine"]
+        VAL["Blueprint Validator"]
+        CMP["Composition Engine"]
+        MAT["Materializer Runner"]
+        VER["Verification Engine"]
+        PROM["Promotion Engine"]
+        UPG["Upgrade / Rollback Engine"]
+        OPS["Operation Recorder"]
+    end
+
+    subgraph Assets["Declarative Assets"]
+        CONTRACTS["Contracts"]
+        MANIFESTS["Manifests"]
+        PROVIDERS["Providers"]
+        MATERIALIZERS["Materializers"]
+        TEMPLATES["Templates"]
+        POLICIES["Policies"]
+        TELESCHEMAS["Telemetry Schemas"]
+    end
+
+    subgraph Intelligence["Operational Intelligence"]
+        DB["Operational DB"]
+        LINEAGE["Lineage"]
+        DEPS["Dependency Graph"]
+        TEL["Telemetry"]
+        EVID["Verification Evidence"]
+    end
+
+    subgraph Storage["Artifact Stores"]
+        PKG["Package Registry"]
+        OBJ["Object Storage"]
+        SNAP["Snapshots"]
+    end
+
+    CLI --&gt; API
+    WEB --&gt; API
+    MCP --&gt; API
+    API --&gt; BP --&gt; VAL --&gt; CMP --&gt; MAT --&gt; VER --&gt; PROM
+    API --&gt; UPG
+    API --&gt; OPS
+    Kernel --&gt; Assets
+    Kernel --&gt; Intelligence
+    Kernel --&gt; Storage
+</div><hr>
+<h1 id="4-tsd-traceability-index">4. TSD Traceability Index </h1>
+<table>
+<thead>
+<tr>
+<th>TSD ID</th>
+<th>Section</th>
+<th>Maps To</th>
+<th>Pattern(s)</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TSD-ARC-001</td>
+<td>System Topology and Single Kernel</td>
+<td>SCAF-ARC, SCAF-KRN, SCAF-OPS</td>
+<td>Layered Architecture, Command pattern</td>
+<td>Defines the single controlled mutation core and shared operator access path.</td>
+</tr>
+<tr>
+<td>TSD-KRN-001</td>
+<td>Kernel API and Service Boundary</td>
+<td>SCAF-KRN, SCAF-OPS, SCAF-SEC</td>
+<td>API Gateway, Facade</td>
+<td>Defines canonical API for blueprint, compose, materialize, verify, promote, upgrade, rollback, inspect.</td>
+</tr>
+<tr>
+<td>TSD-KRN-002</td>
+<td>Blueprint Engine</td>
+<td>SCAF-KRN, SCAF-DOM, SCAF-COMP</td>
+<td>Builder, Template Method</td>
+<td>Normalizes product intent into a versioned blueprint.</td>
+</tr>
+<tr>
+<td>TSD-KRN-003</td>
+<td>Blueprint Validation Engine</td>
+<td>SCAF-KRN, SCAF-VER</td>
+<td>Specification pattern</td>
+<td>Validates blueprint schema, domain profile pinning, policy constraints, and required capabilities.</td>
+</tr>
+<tr>
+<td>TSD-COMP-001</td>
+<td>Composition Engine</td>
+<td>SCAF-COMP, SCAF-DEP, SCAF-ASSET</td>
+<td>Dependency Resolver, DAG, Topological Sort</td>
+<td>Resolves capability graph into deterministic composition plan.</td>
+</tr>
+<tr>
+<td>TSD-ASSET-001</td>
+<td>Factory Asset Model</td>
+<td>SCAF-ASSET, SCAF-PKG, SCAF-CAT</td>
+<td>Package-centric architecture</td>
+<td>Defines reusable capability package structure.</td>
+</tr>
+<tr>
+<td>TSD-CON-001</td>
+<td>Contract Specification</td>
+<td>SCAF-CON, SCAF-VER</td>
+<td>Contract-first design</td>
+<td>Defines APIs, events, schemas, provider expectations, compatibility rules.</td>
+</tr>
+<tr>
+<td>TSD-MAN-001</td>
+<td>Manifest Specification</td>
+<td>SCAF-MAN, SCAF-COMP, SCAF-DEP</td>
+<td>Manifest-driven composition</td>
+<td>Defines dependencies, providers, overlays, materializers, telemetry, verification bindings.</td>
+</tr>
+<tr>
+<td>TSD-PROV-001</td>
+<td>Provider Adapter Architecture</td>
+<td>SCAF-PROV, SCAF-CON</td>
+<td>Adapter, Ports and Adapters</td>
+<td>Isolates providers behind contracts and compatibility matrices.</td>
+</tr>
+<tr>
+<td>TSD-MAT-001</td>
+<td>Materializer Architecture</td>
+<td>SCAF-MAT, SCAF-FILE, SCAF-ART</td>
+<td>Deterministic generation, Builder</td>
+<td>Generates artifacts only through plan/dry-run/apply workflow.</td>
+</tr>
+<tr>
+<td>TSD-OVR-001</td>
+<td>Overlay Resolution Architecture</td>
+<td>SCAF-OVR, SCAF-CFG</td>
+<td>Layered configuration</td>
+<td>Defines deterministic overlay order: base, provider, environment, policy, runtime override.</td>
+</tr>
+<tr>
+<td>TSD-TPL-001</td>
+<td>Template Governance Architecture</td>
+<td>SCAF-TPL, SCAF-MAT</td>
+<td>Template Method</td>
+<td>Governs ownership, provider compatibility, environment support, semver compatibility.</td>
+</tr>
+<tr>
+<td>TSD-PAT-001</td>
+<td>Patch Management Architecture</td>
+<td>SCAF-PAT, SCAF-UPG</td>
+<td>Command, Memento</td>
+<td>Defines reversible, immutable, replayable patch records.</td>
+</tr>
+<tr>
+<td>TSD-VER-001</td>
+<td>Verification Engine</td>
+<td>SCAF-VER, SCAF-SEC, SCAF-TEL</td>
+<td>Policy gate, Pipeline</td>
+<td>Executes risk-based gates and produces evidence.</td>
+</tr>
+<tr>
+<td>TSD-VER-002</td>
+<td>Hardness/Profile Engine</td>
+<td>SCAF-VER, SCAF-SEC, SCAF-NFR</td>
+<td>Policy-as-code</td>
+<td>Loads domain/security/runtime hardness profiles.</td>
+</tr>
+<tr>
+<td>TSD-LAB-001</td>
+<td>Innovation Lab Architecture</td>
+<td>SCAF-LAB, SCAF-AGT, SCAF-MEM</td>
+<td>Sandbox, Stage Gate</td>
+<td>Isolates experimental capability engineering from promoted catalog assets.</td>
+</tr>
+<tr>
+<td>TSD-AGT-001</td>
+<td>AI Agent Governance</td>
+<td>SCAF-AGT, SCAF-MEM, SCAF-SEC</td>
+<td>Human-in-the-loop, Command</td>
+<td>Constrains agents to plan/verify/approve/apply workflows.</td>
+</tr>
+<tr>
+<td>TSD-MEM-001</td>
+<td>Architectural Memory System</td>
+<td>SCAF-MEM, SCAF-AGT</td>
+<td>Knowledge base, Policy context</td>
+<td>Stores intent, assumptions, invariants, tradeoffs, failures, and forbidden changes.</td>
+</tr>
+<tr>
+<td>TSD-DOM-001</td>
+<td>Domain Profile Architecture</td>
+<td>SCAF-DOM, SCAF-COMP, SCAF-UPG</td>
+<td>Strategy, Versioned Profile</td>
+<td>Specializes vocabulary, workflows, compliance, validation, telemetry.</td>
+</tr>
+<tr>
+<td>TSD-DAT-001</td>
+<td>Registry and State Architecture</td>
+<td>SCAF-DAT, SCAF-CAT, SCAF-LIN</td>
+<td>Event log, Repository</td>
+<td>Stores operations, snapshots, runs, catalog state, promotion/rollback history.</td>
+</tr>
+<tr>
+<td>TSD-FILE-001</td>
+<td>Declarative Asset Storage</td>
+<td>SCAF-FILE, SCAF-ASSET</td>
+<td>Source-of-truth repository</td>
+<td>Stores canonical assets in Git/files/package registries.</td>
+</tr>
+<tr>
+<td>TSD-DB-001</td>
+<td>Operational Intelligence Database</td>
+<td>SCAF-DB, SCAF-LIN, SCAF-DEP</td>
+<td>Read model, Materialized view</td>
+<td>Stores derived queryable intelligence and operational history.</td>
+</tr>
+<tr>
+<td>TSD-ART-001</td>
+<td>Artifact Storage Architecture</td>
+<td>SCAF-ART, SCAF-UPG</td>
+<td>Immutable artifact store</td>
+<td>Stores generated artifacts, reports, snapshots, rollback archives.</td>
+</tr>
+<tr>
+<td>TSD-TEL-001</td>
+<td>Telemetry and Observability Architecture</td>
+<td>SCAF-TEL, SCAF-OBS</td>
+<td>Observability, Correlation ID</td>
+<td>Defines operation, lifecycle, verification, promotion, rollback, and agent telemetry.</td>
+</tr>
+<tr>
+<td>TSD-UPG-001</td>
+<td>Upgrade and Rollback Architecture</td>
+<td>SCAF-UPG, SCAF-PAT, SCAF-ART</td>
+<td>Memento, Saga-like compensation</td>
+<td>Plans upgrades with dry-run, snapshot, apply, verify, promote, rollback.</td>
+</tr>
+<tr>
+<td>TSD-SEC-001</td>
+<td>Security Architecture</td>
+<td>SCAF-SEC, SCAF-AGT, SCAF-OPS</td>
+<td>Zero Trust, RBAC/ABAC</td>
+<td>Defines authN, authZ, secrets, signing, encryption, audit integrity, tenant isolation.</td>
+</tr>
+<tr>
+<td>TSD-UI-001</td>
+<td>CLI Specification</td>
+<td>SCAF-OPS, SCAF-GEN</td>
+<td>Command-line interface</td>
+<td>Defines CLI commands, JSON output, exit codes, dry-run/apply behavior.</td>
+</tr>
+<tr>
+<td>TSD-UI-002</td>
+<td>Web Control Plane Specification</td>
+<td>SCAF-OPS, SCAF-SEC, SCAF-TEL</td>
+<td>BFF, Dashboard</td>
+<td>Defines approval, history, diff, verification, promotion, rollback views.</td>
+</tr>
+<tr>
+<td>TSD-MCP-001</td>
+<td>MCP / Agent Interface</td>
+<td>SCAF-OPS, SCAF-AGT</td>
+<td>Tool gateway</td>
+<td>Defines bounded agent access to kernel functions.</td>
+</tr>
+<tr>
+<td>TSD-API-001</td>
+<td>API Gateway Capability Package</td>
+<td>SCAF-API</td>
+<td>API Gateway, Rate Limiter</td>
+<td>Reusable API governance, API keys, quotas, webhooks, analytics.</td>
+</tr>
+<tr>
+<td>TSD-EVT-001</td>
+<td>Event Platform Capability Package</td>
+<td>SCAF-EVT</td>
+<td>Pub/Sub, Queue, DLQ</td>
+<td>Reusable event bus, queues, DLQ, replay, schema registry.</td>
+</tr>
+<tr>
+<td>TSD-WKF-001</td>
+<td>Workflow Platform Capability Package</td>
+<td>SCAF-WKF</td>
+<td>State Machine, Saga</td>
+<td>Reusable long-running workflow, approvals, retries, compensation.</td>
+</tr>
+<tr>
+<td>TSD-OBS-001</td>
+<td>Observability Capability Package</td>
+<td>SCAF-OBS, SCAF-TEL</td>
+<td>OpenTelemetry-style Observability</td>
+<td>Reusable tracing, metrics, dashboards, alert routing, service maps.</td>
+</tr>
+<tr>
+<td>TSD-AI-001</td>
+<td>AI Capability Package</td>
+<td>SCAF-AI, SCAF-AGT, SCAF-MEM</td>
+<td>Provider Adapter, RAG</td>
+<td>Reusable model abstraction, prompt lifecycle, retrieval, tool runtime, memory.</td>
+</tr>
+<tr>
+<td>TSD-SEARCH-001</td>
+<td>Search Capability Package</td>
+<td>SCAF-SEARCH</td>
+<td>Search Projection, Indexing Pipeline</td>
+<td>Reusable full-text, vector, tenant-aware search and indexing.</td>
+</tr>
+<tr>
+<td>TSD-RT-001</td>
+<td>Real-Time Capability Package</td>
+<td>SCAF-RT, SCAF-EVT</td>
+<td>WebSocket, Pub/Sub, Backpressure</td>
+<td>Reusable subscriptions, presence, live sync, realtime distribution.</td>
+</tr>
+<tr>
+<td>TSD-ADMIN-001</td>
+<td>Admin and Support Capability Package</td>
+<td>SCAF-ADMIN, SCAF-SEC</td>
+<td>Privileged Operations, Audit</td>
+<td>Reusable admin console, support tooling, impersonation, tenant repair.</td>
+</tr>
+<tr>
+<td>TSD-CFG-001</td>
+<td>Secrets and Configuration Capability Package</td>
+<td>SCAF-CFG, SCAF-SEC, SCAF-OVR</td>
+<td>Config hierarchy, Secrets Vault</td>
+<td>Runtime configuration, secret lifecycle, env resolution, feature config.</td>
+</tr>
+<tr>
+<td>TSD-POL-001</td>
+<td>Policy Engine Capability Package</td>
+<td>SCAF-POL, SCAF-SEC, SCAF-VER</td>
+<td>Policy-as-code</td>
+<td>Runtime policy evaluation, registry, deployment enforcement, waivers.</td>
+</tr>
+<tr>
+<td>TSD-ANL-001</td>
+<td>Analytics Capability Package</td>
+<td>SCAF-ANL, SCAF-DB</td>
+<td>ETL, Materialized View</td>
+<td>Event analytics, reports, dashboards, tenant analytics, BI aggregation.</td>
+</tr>
+<tr>
+<td>TSD-NFR-001</td>
+<td>Non-Functional Architecture</td>
+<td>SCAF-NFR</td>
+<td>Quality Attribute Scenarios</td>
+<td>Defines determinism, scalability, performance, maintainability, recovery, compatibility budgets.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="5-core-data-and-interface-examples">5. Core Data and Interface Examples </h1>
+<h2 id="51-kernel-operation-record">5.1 Kernel Operation Record </h2>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"operationId"</span><span class="token operator">:</span> <span class="token string">"op-2026-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"actor"</span><span class="token operator">:</span> <span class="token string">"user:architect@example.com"</span><span class="token punctuation">,</span>
+  <span class="token property">"surface"</span><span class="token operator">:</span> <span class="token string">"cli|web|mcp"</span><span class="token punctuation">,</span>
+  <span class="token property">"command"</span><span class="token operator">:</span> <span class="token string">"asset.promote"</span><span class="token punctuation">,</span>
+  <span class="token property">"dryRun"</span><span class="token operator">:</span> <span class="token boolean">false</span><span class="token punctuation">,</span>
+  <span class="token property">"sourceAssets"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"auth-core@1.2.0"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"plannedChanges"</span><span class="token operator">:</span> <span class="token punctuation">{</span><span class="token property">"create"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">,</span> <span class="token property">"modify"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">,</span> <span class="token property">"delete"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"verificationRunId"</span><span class="token operator">:</span> <span class="token string">"ver-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"snapshotId"</span><span class="token operator">:</span> <span class="token string">"snap-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"result"</span><span class="token operator">:</span> <span class="token string">"success|failed|blocked|rolled_back"</span><span class="token punctuation">,</span>
+  <span class="token property">"timestamp"</span><span class="token operator">:</span> <span class="token string">"2026-05-26T00:00:00Z"</span>
+<span class="token punctuation">}</span>
+</code></pre><h2 id="52-factory-asset-manifest">5.2 Factory Asset Manifest </h2>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">asset</span><span class="token punctuation">:</span>
+  <span class="token key atrule">id</span><span class="token punctuation">:</span> auth<span class="token punctuation">-</span>core
+  <span class="token key atrule">version</span><span class="token punctuation">:</span> 1.2.0
+  <span class="token key atrule">owner</span><span class="token punctuation">:</span> identity<span class="token punctuation">-</span>platform
+  <span class="token key atrule">lifecycle</span><span class="token punctuation">:</span> promoted
+
+<span class="token key atrule">contracts</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> auth<span class="token punctuation">-</span>api<span class="token punctuation">:</span>v1
+  <span class="token punctuation">-</span> session<span class="token punctuation">-</span>management<span class="token punctuation">:</span>v1
+
+<span class="token key atrule">providers</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> <span class="token key atrule">id</span><span class="token punctuation">:</span> auth0<span class="token punctuation">-</span>provider
+    <span class="token key atrule">compatibleWith</span><span class="token punctuation">:</span> <span class="token string">"&gt;=1.0.0 &lt;2.0.0"</span>
+  <span class="token punctuation">-</span> <span class="token key atrule">id</span><span class="token punctuation">:</span> clerk<span class="token punctuation">-</span>provider
+    <span class="token key atrule">compatibleWith</span><span class="token punctuation">:</span> <span class="token string">"&gt;=1.0.0 &lt;2.0.0"</span>
+
+<span class="token key atrule">dependencies</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> tenant<span class="token punctuation">-</span>core@^1.0.0
+
+<span class="token key atrule">overlays</span><span class="token punctuation">:</span>
+  <span class="token key atrule">order</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>base<span class="token punctuation">,</span> provider<span class="token punctuation">,</span> environment<span class="token punctuation">,</span> policy<span class="token punctuation">]</span>
+
+<span class="token key atrule">materializers</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> nextjs<span class="token punctuation">-</span>materializer@1.1.0
+  <span class="token punctuation">-</span> terraform<span class="token punctuation">-</span>materializer@1.0.0
+
+<span class="token key atrule">verification</span><span class="token punctuation">:</span>
+  <span class="token key atrule">profiles</span><span class="token punctuation">:</span>
+    <span class="token punctuation">-</span> contract<span class="token punctuation">-</span>integrity
+    <span class="token punctuation">-</span> provider<span class="token punctuation">-</span>compatibility
+    <span class="token punctuation">-</span> upgrade<span class="token punctuation">-</span>safety
+
+<span class="token key atrule">telemetry</span><span class="token punctuation">:</span>
+  <span class="token key atrule">schemas</span><span class="token punctuation">:</span>
+    <span class="token punctuation">-</span> auth.events.v1
+    <span class="token punctuation">-</span> auth.metrics.v1
+
+<span class="token key atrule">upgradePolicies</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> semver<span class="token punctuation">-</span>rules
+  <span class="token punctuation">-</span> rollback<span class="token punctuation">-</span>required
+</code></pre><h2 id="53-composition-plan">5.3 Composition Plan </h2>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"compositionId"</span><span class="token operator">:</span> <span class="token string">"cmp-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"blueprintId"</span><span class="token operator">:</span> <span class="token string">"bp-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"assets"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span><span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"tenant-core"</span><span class="token punctuation">,</span> <span class="token property">"version"</span><span class="token operator">:</span> <span class="token string">"1.0.0"</span><span class="token punctuation">,</span> <span class="token property">"provider"</span><span class="token operator">:</span> <span class="token string">"postgres"</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span><span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"auth-core"</span><span class="token punctuation">,</span> <span class="token property">"version"</span><span class="token operator">:</span> <span class="token string">"1.2.0"</span><span class="token punctuation">,</span> <span class="token property">"provider"</span><span class="token operator">:</span> <span class="token string">"auth0"</span><span class="token punctuation">}</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"dependencyOrder"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"tenant-core"</span><span class="token punctuation">,</span> <span class="token string">"auth-core"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"overlays"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"base"</span><span class="token punctuation">,</span> <span class="token string">"provider"</span><span class="token punctuation">,</span> <span class="token string">"environment"</span><span class="token punctuation">,</span> <span class="token string">"policy"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"verificationProfiles"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"contract-integrity"</span><span class="token punctuation">,</span> <span class="token string">"dependency-safety"</span><span class="token punctuation">,</span> <span class="token string">"provider-compatibility"</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span>
+</code></pre><h2 id="54-verification-evidence">5.4 Verification Evidence </h2>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"verificationRunId"</span><span class="token operator">:</span> <span class="token string">"ver-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"operationId"</span><span class="token operator">:</span> <span class="token string">"op-2026-000001"</span><span class="token punctuation">,</span>
+  <span class="token property">"profile"</span><span class="token operator">:</span> <span class="token string">"contract-integrity"</span><span class="token punctuation">,</span>
+  <span class="token property">"result"</span><span class="token operator">:</span> <span class="token string">"passed"</span><span class="token punctuation">,</span>
+  <span class="token property">"gates"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token punctuation">{</span><span class="token property">"name"</span><span class="token operator">:</span> <span class="token string">"schema-validation"</span><span class="token punctuation">,</span> <span class="token property">"result"</span><span class="token operator">:</span> <span class="token string">"passed"</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span><span class="token property">"name"</span><span class="token operator">:</span> <span class="token string">"provider-compatibility"</span><span class="token punctuation">,</span> <span class="token property">"result"</span><span class="token operator">:</span> <span class="token string">"passed"</span><span class="token punctuation">}</span><span class="token punctuation">,</span>
+    <span class="token punctuation">{</span><span class="token property">"name"</span><span class="token operator">:</span> <span class="token string">"dependency-safety"</span><span class="token punctuation">,</span> <span class="token property">"result"</span><span class="token operator">:</span> <span class="token string">"passed"</span><span class="token punctuation">}</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"waivers"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"evidenceArtifacts"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"s3://factory-evidence/ver-000001/report.json"</span><span class="token punctuation">]</span>
+<span class="token punctuation">}</span>
+</code></pre><h2 id="55-upgrade-plan">5.5 Upgrade Plan </h2>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">upgrade</span><span class="token punctuation">:</span>
+  <span class="token key atrule">id</span><span class="token punctuation">:</span> upg<span class="token punctuation">-</span><span class="token number">000001</span>
+  <span class="token key atrule">from</span><span class="token punctuation">:</span> auth<span class="token punctuation">-</span>core@1.2.0
+  <span class="token key atrule">to</span><span class="token punctuation">:</span> auth<span class="token punctuation">-</span>core@1.3.0
+  <span class="token key atrule">mode</span><span class="token punctuation">:</span> dry<span class="token punctuation">-</span>run<span class="token punctuation">-</span>first
+  <span class="token key atrule">requiredGates</span><span class="token punctuation">:</span>
+    <span class="token punctuation">-</span> compatibility<span class="token punctuation">-</span>analysis
+    <span class="token punctuation">-</span> migration<span class="token punctuation">-</span>validation
+    <span class="token punctuation">-</span> rollback<span class="token punctuation">-</span>validation
+  <span class="token key atrule">snapshotRequired</span><span class="token punctuation">:</span> <span class="token boolean important">true</span>
+  <span class="token key atrule">rollbackPlan</span><span class="token punctuation">:</span>
+    <span class="token key atrule">strategy</span><span class="token punctuation">:</span> restore<span class="token punctuation">-</span>snapshot
+    <span class="token key atrule">verifyAfterRollback</span><span class="token punctuation">:</span> <span class="token boolean important">true</span>
+</code></pre><hr>
+<h1 id="6-detailed-technical-specifications">6. Detailed Technical Specifications </h1>
+<h2 id="tsd-arc-001--system-topology-and-single-kernel">TSD-ARC-001 — System Topology and Single Kernel </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-ARC, SCAF-KRN, SCAF-OPS<br>
+<strong>Primary patterns:</strong> Layered Architecture, Command pattern</p>
+<p><strong>Summary:</strong> Defines the single controlled mutation core and shared operator access path.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>arc<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>ARC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>KRN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Layered Architecture<span class="token punctuation">,</span> Command pattern<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-ARC-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-krn-001--kernel-api-and-service-boundary">TSD-KRN-001 — Kernel API and Service Boundary </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-KRN, SCAF-OPS, SCAF-SEC<br>
+<strong>Primary patterns:</strong> API Gateway, Facade</p>
+<p><strong>Summary:</strong> Defines canonical API for blueprint, compose, materialize, verify, promote, upgrade, rollback, inspect.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>krn<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>KRN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>API Gateway<span class="token punctuation">,</span> Facade<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-KRN-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-krn-002--blueprint-engine">TSD-KRN-002 — Blueprint Engine </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-KRN, SCAF-DOM, SCAF-COMP<br>
+<strong>Primary patterns:</strong> Builder, Template Method</p>
+<p><strong>Summary:</strong> Normalizes product intent into a versioned blueprint.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>krn<span class="token punctuation">-</span><span class="token number">002</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>KRN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>DOM<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>COMP<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Builder<span class="token punctuation">,</span> Template Method<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-KRN-002-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-krn-003--blueprint-validation-engine">TSD-KRN-003 — Blueprint Validation Engine </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-KRN, SCAF-VER<br>
+<strong>Primary patterns:</strong> Specification pattern</p>
+<p><strong>Summary:</strong> Validates blueprint schema, domain profile pinning, policy constraints, and required capabilities.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>krn<span class="token punctuation">-</span><span class="token number">003</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>KRN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>VER<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Specification pattern<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-KRN-003-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-comp-001--composition-engine">TSD-COMP-001 — Composition Engine </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-COMP, SCAF-DEP, SCAF-ASSET<br>
+<strong>Primary patterns:</strong> Dependency Resolver, DAG, Topological Sort</p>
+<p><strong>Summary:</strong> Resolves capability graph into deterministic composition plan.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>comp<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>COMP<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>DEP<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>ASSET<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Dependency Resolver<span class="token punctuation">,</span> DAG<span class="token punctuation">,</span> Topological Sort<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-COMP-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-asset-001--factory-asset-model">TSD-ASSET-001 — Factory Asset Model </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-ASSET, SCAF-PKG, SCAF-CAT<br>
+<strong>Primary patterns:</strong> Package-centric architecture</p>
+<p><strong>Summary:</strong> Defines reusable capability package structure.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>asset<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>ASSET<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>PKG<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>CAT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Package<span class="token punctuation">-</span>centric architecture<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-ASSET-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-con-001--contract-specification">TSD-CON-001 — Contract Specification </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-CON, SCAF-VER<br>
+<strong>Primary patterns:</strong> Contract-first design</p>
+<p><strong>Summary:</strong> Defines APIs, events, schemas, provider expectations, compatibility rules.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>con<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>CON<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>VER<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Contract<span class="token punctuation">-</span>first design<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-CON-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-man-001--manifest-specification">TSD-MAN-001 — Manifest Specification </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-MAN, SCAF-COMP, SCAF-DEP<br>
+<strong>Primary patterns:</strong> Manifest-driven composition</p>
+<p><strong>Summary:</strong> Defines dependencies, providers, overlays, materializers, telemetry, verification bindings.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>man<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>MAN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>COMP<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>DEP<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Manifest<span class="token punctuation">-</span>driven composition<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-MAN-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-prov-001--provider-adapter-architecture">TSD-PROV-001 — Provider Adapter Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-PROV, SCAF-CON<br>
+<strong>Primary patterns:</strong> Adapter, Ports and Adapters</p>
+<p><strong>Summary:</strong> Isolates providers behind contracts and compatibility matrices.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>prov<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>PROV<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>CON<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Adapter<span class="token punctuation">,</span> Ports and Adapters<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-PROV-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-mat-001--materializer-architecture">TSD-MAT-001 — Materializer Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-MAT, SCAF-FILE, SCAF-ART<br>
+<strong>Primary patterns:</strong> Deterministic generation, Builder</p>
+<p><strong>Summary:</strong> Generates artifacts only through plan/dry-run/apply workflow.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>mat<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>MAT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>FILE<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>ART<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Deterministic generation<span class="token punctuation">,</span> Builder<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-MAT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ovr-001--overlay-resolution-architecture">TSD-OVR-001 — Overlay Resolution Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-OVR, SCAF-CFG<br>
+<strong>Primary patterns:</strong> Layered configuration</p>
+<p><strong>Summary:</strong> Defines deterministic overlay order: base, provider, environment, policy, runtime override.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ovr<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>OVR<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>CFG<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Layered configuration<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-OVR-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-tpl-001--template-governance-architecture">TSD-TPL-001 — Template Governance Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-TPL, SCAF-MAT<br>
+<strong>Primary patterns:</strong> Template Method</p>
+<p><strong>Summary:</strong> Governs ownership, provider compatibility, environment support, semver compatibility.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>tpl<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>TPL<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>MAT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Template Method<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-TPL-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-pat-001--patch-management-architecture">TSD-PAT-001 — Patch Management Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-PAT, SCAF-UPG<br>
+<strong>Primary patterns:</strong> Command, Memento</p>
+<p><strong>Summary:</strong> Defines reversible, immutable, replayable patch records.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>pat<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>PAT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>UPG<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Command<span class="token punctuation">,</span> Memento<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-PAT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ver-001--verification-engine">TSD-VER-001 — Verification Engine </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-VER, SCAF-SEC, SCAF-TEL<br>
+<strong>Primary patterns:</strong> Policy gate, Pipeline</p>
+<p><strong>Summary:</strong> Executes risk-based gates and produces evidence.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ver<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>VER<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>TEL<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Policy gate<span class="token punctuation">,</span> Pipeline<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-VER-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ver-002--hardnessprofile-engine">TSD-VER-002 — Hardness/Profile Engine </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-VER, SCAF-SEC, SCAF-NFR<br>
+<strong>Primary patterns:</strong> Policy-as-code</p>
+<p><strong>Summary:</strong> Loads domain/security/runtime hardness profiles.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ver<span class="token punctuation">-</span><span class="token number">002</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>VER<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>NFR<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Policy<span class="token punctuation">-</span>as<span class="token punctuation">-</span>code<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-VER-002-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-lab-001--innovation-lab-architecture">TSD-LAB-001 — Innovation Lab Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-LAB, SCAF-AGT, SCAF-MEM<br>
+<strong>Primary patterns:</strong> Sandbox, Stage Gate</p>
+<p><strong>Summary:</strong> Isolates experimental capability engineering from promoted catalog assets.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>lab<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>LAB<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>MEM<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Sandbox<span class="token punctuation">,</span> Stage Gate<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-LAB-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-agt-001--ai-agent-governance">TSD-AGT-001 — AI Agent Governance </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-AGT, SCAF-MEM, SCAF-SEC<br>
+<strong>Primary patterns:</strong> Human-in-the-loop, Command</p>
+<p><strong>Summary:</strong> Constrains agents to plan/verify/approve/apply workflows.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>agt<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>MEM<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Human<span class="token punctuation">-</span>in<span class="token punctuation">-</span>the<span class="token punctuation">-</span>loop<span class="token punctuation">,</span> Command<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-AGT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-mem-001--architectural-memory-system">TSD-MEM-001 — Architectural Memory System </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-MEM, SCAF-AGT<br>
+<strong>Primary patterns:</strong> Knowledge base, Policy context</p>
+<p><strong>Summary:</strong> Stores intent, assumptions, invariants, tradeoffs, failures, and forbidden changes.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>mem<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>MEM<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Knowledge base<span class="token punctuation">,</span> Policy context<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-MEM-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-dom-001--domain-profile-architecture">TSD-DOM-001 — Domain Profile Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-DOM, SCAF-COMP, SCAF-UPG<br>
+<strong>Primary patterns:</strong> Strategy, Versioned Profile</p>
+<p><strong>Summary:</strong> Specializes vocabulary, workflows, compliance, validation, telemetry.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>dom<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>DOM<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>COMP<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>UPG<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Strategy<span class="token punctuation">,</span> Versioned Profile<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-DOM-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-dat-001--registry-and-state-architecture">TSD-DAT-001 — Registry and State Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-DAT, SCAF-CAT, SCAF-LIN<br>
+<strong>Primary patterns:</strong> Event log, Repository</p>
+<p><strong>Summary:</strong> Stores operations, snapshots, runs, catalog state, promotion/rollback history.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>dat<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>DAT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>CAT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>LIN<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Event log<span class="token punctuation">,</span> Repository<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-DAT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-file-001--declarative-asset-storage">TSD-FILE-001 — Declarative Asset Storage </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-FILE, SCAF-ASSET<br>
+<strong>Primary patterns:</strong> Source-of-truth repository</p>
+<p><strong>Summary:</strong> Stores canonical assets in Git/files/package registries.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>file<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>FILE<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>ASSET<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Source<span class="token punctuation">-</span>of<span class="token punctuation">-</span>truth repository<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-FILE-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-db-001--operational-intelligence-database">TSD-DB-001 — Operational Intelligence Database </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-DB, SCAF-LIN, SCAF-DEP<br>
+<strong>Primary patterns:</strong> Read model, Materialized view</p>
+<p><strong>Summary:</strong> Stores derived queryable intelligence and operational history.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>db<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>DB<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>LIN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>DEP<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Read model<span class="token punctuation">,</span> Materialized view<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-DB-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-art-001--artifact-storage-architecture">TSD-ART-001 — Artifact Storage Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-ART, SCAF-UPG<br>
+<strong>Primary patterns:</strong> Immutable artifact store</p>
+<p><strong>Summary:</strong> Stores generated artifacts, reports, snapshots, rollback archives.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>art<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>ART<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>UPG<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Immutable artifact store<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-ART-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-tel-001--telemetry-and-observability-architecture">TSD-TEL-001 — Telemetry and Observability Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-TEL, SCAF-OBS<br>
+<strong>Primary patterns:</strong> Observability, Correlation ID</p>
+<p><strong>Summary:</strong> Defines operation, lifecycle, verification, promotion, rollback, and agent telemetry.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>tel<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>TEL<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>OBS<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Observability<span class="token punctuation">,</span> Correlation ID<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-TEL-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-upg-001--upgrade-and-rollback-architecture">TSD-UPG-001 — Upgrade and Rollback Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-UPG, SCAF-PAT, SCAF-ART<br>
+<strong>Primary patterns:</strong> Memento, Saga-like compensation</p>
+<p><strong>Summary:</strong> Plans upgrades with dry-run, snapshot, apply, verify, promote, rollback.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>upg<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>UPG<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>PAT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>ART<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Memento<span class="token punctuation">,</span> Saga<span class="token punctuation">-</span>like compensation<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-UPG-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-sec-001--security-architecture">TSD-SEC-001 — Security Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-SEC, SCAF-AGT, SCAF-OPS<br>
+<strong>Primary patterns:</strong> Zero Trust, RBAC/ABAC</p>
+<p><strong>Summary:</strong> Defines authN, authZ, secrets, signing, encryption, audit integrity, tenant isolation.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>sec<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Zero Trust<span class="token punctuation">,</span> RBAC/ABAC<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-SEC-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ui-001--cli-specification">TSD-UI-001 — CLI Specification </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-OPS, SCAF-GEN<br>
+<strong>Primary patterns:</strong> Command-line interface</p>
+<p><strong>Summary:</strong> Defines CLI commands, JSON output, exit codes, dry-run/apply behavior.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ui<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>GEN<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Command<span class="token punctuation">-</span>line interface<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-UI-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ui-002--web-control-plane-specification">TSD-UI-002 — Web Control Plane Specification </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-OPS, SCAF-SEC, SCAF-TEL<br>
+<strong>Primary patterns:</strong> BFF, Dashboard</p>
+<p><strong>Summary:</strong> Defines approval, history, diff, verification, promotion, rollback views.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ui<span class="token punctuation">-</span><span class="token number">002</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>TEL<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>BFF<span class="token punctuation">,</span> Dashboard<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-UI-002-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-mcp-001--mcp--agent-interface">TSD-MCP-001 — MCP / Agent Interface </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-OPS, SCAF-AGT<br>
+<strong>Primary patterns:</strong> Tool gateway</p>
+<p><strong>Summary:</strong> Defines bounded agent access to kernel functions.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>mcp<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>OPS<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Tool gateway<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-MCP-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-api-001--api-gateway-capability-package">TSD-API-001 — API Gateway Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-API<br>
+<strong>Primary patterns:</strong> API Gateway, Rate Limiter</p>
+<p><strong>Summary:</strong> Reusable API governance, API keys, quotas, webhooks, analytics.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>api<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>API<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>API Gateway<span class="token punctuation">,</span> Rate Limiter<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-API-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-evt-001--event-platform-capability-package">TSD-EVT-001 — Event Platform Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-EVT<br>
+<strong>Primary patterns:</strong> Pub/Sub, Queue, DLQ</p>
+<p><strong>Summary:</strong> Reusable event bus, queues, DLQ, replay, schema registry.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>evt<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>EVT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Pub/Sub<span class="token punctuation">,</span> Queue<span class="token punctuation">,</span> DLQ<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-EVT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-wkf-001--workflow-platform-capability-package">TSD-WKF-001 — Workflow Platform Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-WKF<br>
+<strong>Primary patterns:</strong> State Machine, Saga</p>
+<p><strong>Summary:</strong> Reusable long-running workflow, approvals, retries, compensation.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>wkf<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>WKF<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>State Machine<span class="token punctuation">,</span> Saga<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-WKF-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-obs-001--observability-capability-package">TSD-OBS-001 — Observability Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-OBS, SCAF-TEL<br>
+<strong>Primary patterns:</strong> OpenTelemetry-style Observability</p>
+<p><strong>Summary:</strong> Reusable tracing, metrics, dashboards, alert routing, service maps.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>obs<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>OBS<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>TEL<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>OpenTelemetry<span class="token punctuation">-</span>style Observability<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-OBS-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-ai-001--ai-capability-package">TSD-AI-001 — AI Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-AI, SCAF-AGT, SCAF-MEM<br>
+<strong>Primary patterns:</strong> Provider Adapter, RAG</p>
+<p><strong>Summary:</strong> Reusable model abstraction, prompt lifecycle, retrieval, tool runtime, memory.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>ai<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>AI<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>AGT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>MEM<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Provider Adapter<span class="token punctuation">,</span> RAG<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-AI-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-search-001--search-capability-package">TSD-SEARCH-001 — Search Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-SEARCH<br>
+<strong>Primary patterns:</strong> Search Projection, Indexing Pipeline</p>
+<p><strong>Summary:</strong> Reusable full-text, vector, tenant-aware search and indexing.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>search<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>SEARCH<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Search Projection<span class="token punctuation">,</span> Indexing Pipeline<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-SEARCH-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-rt-001--real-time-capability-package">TSD-RT-001 — Real-Time Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-RT, SCAF-EVT<br>
+<strong>Primary patterns:</strong> WebSocket, Pub/Sub, Backpressure</p>
+<p><strong>Summary:</strong> Reusable subscriptions, presence, live sync, realtime distribution.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>rt<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>RT<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>EVT<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>WebSocket<span class="token punctuation">,</span> Pub/Sub<span class="token punctuation">,</span> Backpressure<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-RT-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-admin-001--admin-and-support-capability-package">TSD-ADMIN-001 — Admin and Support Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-ADMIN, SCAF-SEC<br>
+<strong>Primary patterns:</strong> Privileged Operations, Audit</p>
+<p><strong>Summary:</strong> Reusable admin console, support tooling, impersonation, tenant repair.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>admin<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>ADMIN<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Privileged Operations<span class="token punctuation">,</span> Audit<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-ADMIN-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-cfg-001--secrets-and-configuration-capability-package">TSD-CFG-001 — Secrets and Configuration Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-CFG, SCAF-SEC, SCAF-OVR<br>
+<strong>Primary patterns:</strong> Config hierarchy, Secrets Vault</p>
+<p><strong>Summary:</strong> Runtime configuration, secret lifecycle, env resolution, feature config.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>cfg<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>CFG<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>OVR<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Config hierarchy<span class="token punctuation">,</span> Secrets Vault<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-CFG-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-pol-001--policy-engine-capability-package">TSD-POL-001 — Policy Engine Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-POL, SCAF-SEC, SCAF-VER<br>
+<strong>Primary patterns:</strong> Policy-as-code</p>
+<p><strong>Summary:</strong> Runtime policy evaluation, registry, deployment enforcement, waivers.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>pol<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>POL<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>SEC<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>VER<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Policy<span class="token punctuation">-</span>as<span class="token punctuation">-</span>code<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-POL-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-anl-001--analytics-capability-package">TSD-ANL-001 — Analytics Capability Package </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-ANL, SCAF-DB<br>
+<strong>Primary patterns:</strong> ETL, Materialized View</p>
+<p><strong>Summary:</strong> Event analytics, reports, dashboards, tenant analytics, BI aggregation.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>anl<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>ANL<span class="token punctuation">,</span> SCAF<span class="token punctuation">-</span>DB<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>ETL<span class="token punctuation">,</span> Materialized View<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-ANL-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<h2 id="tsd-nfr-001--non-functional-architecture">TSD-NFR-001 — Non-Functional Architecture </h2>
+<p><strong>Maps to SRD domains:</strong> SCAF-NFR<br>
+<strong>Primary patterns:</strong> Quality Attribute Scenarios</p>
+<p><strong>Summary:</strong> Defines determinism, scalability, performance, maintainability, recovery, compatibility budgets.</p>
+<p><strong>Engineering problem solved:</strong> The associated requirements create a need for a bounded implementation structure that is deterministic, testable, traceable, and enforceable through kernel-mediated workflows.</p>
+<p><strong>Implementation specification:</strong></p>
+<ul>
+<li>Define a machine-readable schema or interface for this subsystem.</li>
+<li>Emit operation records for every state-changing action.</li>
+<li>Bind subsystem actions to verification gates and telemetry events.</li>
+<li>Preserve lineage to source assets, versions, providers, overlays, patches, and actors.</li>
+<li>Expose read models for CLI, Web Control Plane, and MCP where appropriate.</li>
+</ul>
+<p><strong>Example artifact:</strong></p>
+<pre data-role="codeBlock" data-info="yaml" class="language-yaml yaml"><code><span class="token key atrule">id</span><span class="token punctuation">:</span> tsd<span class="token punctuation">-</span>nfr<span class="token punctuation">-</span><span class="token number">001</span>
+<span class="token key atrule">owner</span><span class="token punctuation">:</span> platform<span class="token punctuation">-</span>architecture
+<span class="token key atrule">mapsTo</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>SCAF<span class="token punctuation">-</span>NFR<span class="token punctuation">]</span>
+<span class="token key atrule">patterns</span><span class="token punctuation">:</span> <span class="token punctuation">[</span>Quality Attribute Scenarios<span class="token punctuation">]</span>
+<span class="token key atrule">evidence</span><span class="token punctuation">:</span>
+  <span class="token punctuation">-</span> operation<span class="token punctuation">-</span>record
+  <span class="token punctuation">-</span> verification<span class="token punctuation">-</span>result
+  <span class="token punctuation">-</span> lineage<span class="token punctuation">-</span>entry
+</code></pre><p><strong>Verification evidence:</strong> TSD-NFR-001-VERIFICATION-REPORT, operation record, telemetry trace, and any required domain-specific evidence.</p>
+<hr>
+<h1 id="7-requirement-to-tsd-traceability-matrix">7. Requirement-to-TSD Traceability Matrix </h1>
+<table>
+<thead>
+<tr>
+<th>SRD Domain</th>
+<th>Primary TSD Sections</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCAF-GEN</td>
+<td>TSD-ARC-001, TSD-KRN-001, TSD-NFR-001</td>
+</tr>
+<tr>
+<td>SCAF-ARC</td>
+<td>TSD-ARC-001, TSD-KRN-001</td>
+</tr>
+<tr>
+<td>SCAF-KRN</td>
+<td>TSD-KRN-001, TSD-KRN-002, TSD-KRN-003</td>
+</tr>
+<tr>
+<td>SCAF-OPS</td>
+<td>TSD-UI-001, TSD-UI-002, TSD-MCP-001, TSD-TEL-001</td>
+</tr>
+<tr>
+<td>SCAF-ASSET</td>
+<td>TSD-ASSET-001, TSD-CON-001, TSD-MAN-001</td>
+</tr>
+<tr>
+<td>SCAF-CON</td>
+<td>TSD-CON-001, TSD-VER-001</td>
+</tr>
+<tr>
+<td>SCAF-MAN</td>
+<td>TSD-MAN-001, TSD-COMP-001</td>
+</tr>
+<tr>
+<td>SCAF-PROV</td>
+<td>TSD-PROV-001, TSD-VER-001</td>
+</tr>
+<tr>
+<td>SCAF-MAT</td>
+<td>TSD-MAT-001, TSD-OVR-001, TSD-TPL-001, TSD-PAT-001</td>
+</tr>
+<tr>
+<td>SCAF-OVR</td>
+<td>TSD-OVR-001, TSD-CFG-001</td>
+</tr>
+<tr>
+<td>SCAF-TPL</td>
+<td>TSD-TPL-001</td>
+</tr>
+<tr>
+<td>SCAF-PAT</td>
+<td>TSD-PAT-001, TSD-UPG-001</td>
+</tr>
+<tr>
+<td>SCAF-PKG</td>
+<td>TSD-ASSET-001, TSD-FILE-001, TSD-ART-001</td>
+</tr>
+<tr>
+<td>SCAF-COMP</td>
+<td>TSD-COMP-001, TSD-DEP-001 equivalent under TSD-COMP-001/TSD-DB-001</td>
+</tr>
+<tr>
+<td>SCAF-CAT</td>
+<td>TSD-ASSET-001, TSD-DAT-001, TSD-LAB-001</td>
+</tr>
+<tr>
+<td>SCAF-LAB</td>
+<td>TSD-LAB-001, TSD-AGT-001</td>
+</tr>
+<tr>
+<td>SCAF-DOM</td>
+<td>TSD-DOM-001</td>
+</tr>
+<tr>
+<td>SCAF-AGT</td>
+<td>TSD-AGT-001, TSD-MCP-001, TSD-MEM-001</td>
+</tr>
+<tr>
+<td>SCAF-MEM</td>
+<td>TSD-MEM-001</td>
+</tr>
+<tr>
+<td>SCAF-VER</td>
+<td>TSD-VER-001, TSD-VER-002</td>
+</tr>
+<tr>
+<td>SCAF-SEC</td>
+<td>TSD-SEC-001, TSD-POL-001</td>
+</tr>
+<tr>
+<td>SCAF-TEL</td>
+<td>TSD-TEL-001, TSD-OBS-001</td>
+</tr>
+<tr>
+<td>SCAF-UPG</td>
+<td>TSD-UPG-001, TSD-PAT-001, TSD-ART-001</td>
+</tr>
+<tr>
+<td>SCAF-DAT</td>
+<td>TSD-DAT-001, TSD-DB-001</td>
+</tr>
+<tr>
+<td>SCAF-FILE</td>
+<td>TSD-FILE-001</td>
+</tr>
+<tr>
+<td>SCAF-DB</td>
+<td>TSD-DB-001</td>
+</tr>
+<tr>
+<td>SCAF-LIN</td>
+<td>TSD-DB-001, TSD-DAT-001, TSD-TEL-001</td>
+</tr>
+<tr>
+<td>SCAF-DEP</td>
+<td>TSD-COMP-001, TSD-DB-001</td>
+</tr>
+<tr>
+<td>SCAF-ART</td>
+<td>TSD-ART-001</td>
+</tr>
+<tr>
+<td>SCAF-API</td>
+<td>TSD-API-001</td>
+</tr>
+<tr>
+<td>SCAF-EVT</td>
+<td>TSD-EVT-001</td>
+</tr>
+<tr>
+<td>SCAF-WKF</td>
+<td>TSD-WKF-001</td>
+</tr>
+<tr>
+<td>SCAF-OBS</td>
+<td>TSD-OBS-001, TSD-TEL-001</td>
+</tr>
+<tr>
+<td>SCAF-AI</td>
+<td>TSD-AI-001, TSD-AGT-001, TSD-MEM-001</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH</td>
+<td>TSD-SEARCH-001</td>
+</tr>
+<tr>
+<td>SCAF-RT</td>
+<td>TSD-RT-001</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN</td>
+<td>TSD-ADMIN-001</td>
+</tr>
+<tr>
+<td>SCAF-CFG</td>
+<td>TSD-CFG-001</td>
+</tr>
+<tr>
+<td>SCAF-POL</td>
+<td>TSD-POL-001</td>
+</tr>
+<tr>
+<td>SCAF-ANL</td>
+<td>TSD-ANL-001</td>
+</tr>
+<tr>
+<td>SCAF-NFR</td>
+<td>TSD-NFR-001</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="8-open-implementation-artifacts-required-after-v6">8. Open Implementation Artifacts Required After V6 </h1>
+<p>The previous reviews correctly identified that a TSD alone is not enough. The V6 baseline requires follow-on controlled implementation artifacts:</p>
+<table>
+<thead>
+<tr>
+<th>Artifact</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ICD — Interface Control Document</td>
+<td>Kernel API, CLI, Web, MCP, provider, and event interfaces</td>
+</tr>
+<tr>
+<td>DDD — Data Definition Document</td>
+<td>Registry, operation, snapshot, lineage, verification, telemetry schemas</td>
+</tr>
+<tr>
+<td>VDD — Verification Description Document</td>
+<td>Gate catalog, evidence, thresholds, waiver model, reports</td>
+</tr>
+<tr>
+<td>Security Architecture / Threat Model</td>
+<td>Trust boundaries, authorization, signing, secrets, audit integrity</td>
+</tr>
+<tr>
+<td>Component Manifest Specification</td>
+<td>Normative asset, contract, provider, materializer, telemetry, upgrade schema</td>
+</tr>
+<tr>
+<td>Runbook Set</td>
+<td>Backup, restore, rollback, incident, promotion, and operational procedures</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="9-final-technical-principle">9. Final Technical Principle </h1>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>The V6 implementation shall keep mutation centralized, assets declarative, generation deterministic, verification bounded, telemetry mandatory, lineage queryable, and promotion evidence-driven.
+</code></pre>
+      </div>
+      
+      
+    
+    
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "default"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('div.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+}
+</script>
+    
+    
+    
+  
+    </body></html>

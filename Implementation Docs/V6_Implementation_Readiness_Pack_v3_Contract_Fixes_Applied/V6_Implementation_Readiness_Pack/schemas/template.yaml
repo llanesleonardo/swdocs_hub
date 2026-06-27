@@ -1,0 +1,55 @@
+schemaVersion: scaf.template.v1
+template:
+  id: auth-login-page
+  asset: auth-core
+  version: 1.0.0
+  owner: auth-core
+  description: Login page template owned by auth-core.
+
+source:
+  gitRepo: git@example.com:factory-assets/auth-core.git
+  gitRef: main
+  filePath: factory-assets/auth-core/templates/template.yaml
+  contentHash: sha256:REPLACE_ME
+
+compatibility:
+  providers:
+    - clerk
+    - auth0
+    - local-auth
+  runtimes:
+    - nextjs
+  environments:
+    - development
+    - staging
+    - production
+  semver:
+    min: 1.0.0
+    maxExclusive: 2.0.0
+
+inputs:
+  required:
+    - providerBinding
+    - overlayEffectiveConfig
+    - contractRef
+  optional:
+    - themeConfig
+    - localizationConfig
+
+outputs:
+  generatedPaths:
+    - app/login/page.tsx
+    - src/auth/components/LoginForm.tsx
+
+governance:
+  unmanagedUseAllowed: false
+  requiresOwnerAsset: true
+  requiresLineageRecord: true
+  requiresDeterministicRendering: true
+
+verification:
+  requiredGates:
+    - schema-validation
+    - provider-compatibility
+    - deterministic-generation
+    - lineage-completeness

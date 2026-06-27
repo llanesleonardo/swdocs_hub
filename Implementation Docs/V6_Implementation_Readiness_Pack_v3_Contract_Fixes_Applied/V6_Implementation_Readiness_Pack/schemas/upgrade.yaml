@@ -1,0 +1,34 @@
+schemaVersion: scaf.upgrade.v1
+upgrade:
+  asset: auth-core
+  fromVersion: 1.0.0
+  toVersion: 1.1.0
+  compatibility: backward-compatible
+
+semver:
+  major:
+    migrationRequired: true
+    rollbackRequired: true
+  minor:
+    migrationRequired: false
+    rollbackRequired: true
+  patch:
+    migrationRequired: false
+    rollbackRequired: false
+
+migration:
+  steps: []
+  validation:
+    - contract-integrity
+    - provider-compatibility
+    - upgrade-safety
+
+rollback:
+  supported: true
+  requiredSnapshot: true
+  validation:
+    - rollback-safety
+
+deprecation:
+  replaces: []
+  replacedBy: null

@@ -1,0 +1,903 @@
+<!DOCTYPE html><html><head>
+      <title>Fair Technical Review of the SaaS Factory TSD</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.26-universal\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      <script type="text/javascript" src="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.26-universal\crossnote\dependencies\mermaid\mermaid.min.js" charset="UTF-8"></script>
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="fair-technical-review-of-the-saas-factory-tsd">Fair Technical Review of the SaaS Factory TSD </h1>
+<p>Downloadable copy: <a href="sandbox:/mnt/data/saas_factory_tsd_review_report.md">saas_factory_tsd_review_report.md</a></p>
+<h2 id="executive-summary">Executive summary </h2>
+<p>I reviewed the workspace copies of <code>SaaS_Factory_TSD.md</code>, <code>Pasted markdown.md</code>, <code>saas_factory_srd.md</code>, and <code>saas_factory_conops_vmodel.md</code>. The two markdown TSD files are substantively identical; I found no meaningful content differences between <code>SaaS_Factory_TSD.md</code> and <code>Pasted markdown.md</code>. The lowercase <code>saas_factory_tsd.md</code> referenced in earlier discussion was not present in the current workspace, so the review treats <code>SaaS_Factory_TSD.md</code> as the primary TSD source and <code>Pasted markdown.md</code> as a duplicate backup.</p>
+<p>Bottom line: the TSD is a <strong>good architecture narrative and a weak implementation-grade technical specification</strong>. It does a solid job of expressing the platform’s governing ideas: single-kernel control, deterministic product assembly, bounded AI, verification-first execution, promotion gates, and rollback awareness. Those ideas line up well with the SRD and CONOPS. The problem is that the document stops too early. It does not yet define the actual interfaces, schemas, state models, evidence formats, operator contracts, or data structures needed for two engineering teams to build the same system and remain interoperable. In its current state, it is closer to an <strong>early architecture design brief</strong> than to a build-ready TSD.</p>
+<p>The biggest blockers are not subtle. The traceability model is incomplete and internally inconsistent; major SRD categories remain unmapped. Core topology elements named in the TSD never receive their own technical sections. The document claims to define “technical interfaces required to implement” the platform, but it does not actually provide an interface catalog, schema set, ICD, component manifest format, or operation record format (<code>SaaS_Factory_TSD.md</code>, lines 13–22, 47–62, 453–461, 475–481, 547–569). The result is predictable: the architecture is understandable, but the implementation contract is still mostly implied.</p>
+<p>As a governance document, the TSD is directionally strong. As an implementation baseline, it is not ready. The highest-value next move is to turn the current conceptual sections into <strong>contractual technical artifacts</strong>: an ICD, component manifest specification, data definition document, verification description document, and explicit operator-surface contracts.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Judgment</th>
+<th>Severity of gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Completeness</td>
+<td>Broad concept coverage, missing critical implementation sections</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Traceability</td>
+<td>Incomplete and inconsistent</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Technical correctness</td>
+<td>Mostly sound, but some flow and boundary ambiguities</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Implementation readiness</td>
+<td>Not build-ready without interface and schema documents</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Security and compliance</td>
+<td>Strong intent, weak control design</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Verification and governance</td>
+<td>Good philosophy, weak execution detail</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Observability and telemetry</td>
+<td>Present as concept, under-specified as system contract</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Upgrade and rollback safety</td>
+<td>Good lifecycle intent, incomplete technical mechanism</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>CLI, UX, and operator surfaces</td>
+<td>CLI-only and skeletal; Web and MCP not specified</td>
+<td>High</td>
+</tr>
+<tr>
+<td>Documentation quality</td>
+<td>Readable and coherent, but too terse for a TSD</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<h2 id="source-basis-and-version-notes">Source basis and version notes </h2>
+<p>This review is grounded only in the workspace files. I treated <code>SaaS_Factory_TSD.md</code> and <code>saas_factory_srd.md</code> as the primary sources, and used <code>saas_factory_conops_vmodel.md</code> to cross-check architectural intent and expected operational behavior.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role in review</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SaaS_Factory_TSD.md</code></td>
+<td>Primary TSD source</td>
+<td>585-line markdown TSD under review</td>
+</tr>
+<tr>
+<td><code>Pasted markdown.md</code></td>
+<td>Secondary TSD copy</td>
+<td>Content-identical to <code>SaaS_Factory_TSD.md</code></td>
+</tr>
+<tr>
+<td><code>saas_factory_srd.md</code></td>
+<td>Primary requirements baseline</td>
+<td>Defines 142 explicit SRD requirements across GEN, ARC, KRN, LAB, CMP, DOM, AGT, VER, SEC, TEL, UI, UPG, DAT, and NFR categories</td>
+</tr>
+<tr>
+<td><code>saas_factory_conops_vmodel.md</code></td>
+<td>Intent and operational cross-check</td>
+<td>Useful for validating lifecycle, governance, operator surfaces, and recovery model</td>
+</tr>
+</tbody>
+</table>
+<p>The SRD is structurally clean and requirement-rich. It defines 142 explicit requirements in table form across 14 categories (<code>saas_factory_srd.md</code>, lines 75–311). The TSD defines 14 technical specification IDs across kernel, verification, lab, domain, AI, data, telemetry, upgrade, security, and CLI sections (<code>SaaS_Factory_TSD.md</code>, lines 97–569). That is not inherently a problem, but it raises the burden on traceability. The TSD must either map each broad section precisely to many SRD requirements, or explicitly state what remains deferred. Right now it does neither.</p>
+<p>A quantitative traceability pass shows the issue clearly. Using the section-level “Maps To” declarations in the TSD, the document explicitly covers <strong>89 of 142</strong> SRD requirements. <strong>53 SRD requirements remain unmapped</strong>. The highest uncovered clusters are Architecture, Components, General platform behavior, NFRs, and Operator Surfaces. That is why the TSD currently feels conceptually aligned but operationally unfinished.</p>
+<h2 id="what-the-documents-get-right">What the documents get right </h2>
+<p>The documents share a consistent systems view. The CONOPS describes the platform as a governed software manufacturing system with a single kernel, multiple operator surfaces, bounded AI, verification gates, and snapshot-backed rollback (<code>saas_factory_conops_vmodel.md</code>, lines 8–28, 124–156, 193–218, 356–370, 549–557). The SRD then expresses that vision as requirements, and the TSD preserves that core structure in its topology and subsystem chapters (<code>saas_factory_srd.md</code>, lines 40–49, 96–105, 113–124; <code>SaaS_Factory_TSD.md</code>, lines 38–96, 97–572). That cross-document consistency is a real strength.</p>
+<p>The architecture concept is also good. Routing CLI, Web, and MCP through a single Kernel API is the right high-level move for consistency, auditing, governance, and deterministic control (<code>SaaS_Factory_TSD.md</code>, lines 43–55, 72–92). The TSD’s decomposition into blueprint, composition, scaffold, verification, promotion, snapshot, registry, telemetry, and domain assets is directionally sound and fits the SRD’s category structure.</p>
+<p>The governance posture is stronger than average for an early design. AI is not treated as an all-powerful builder. The TSD explicitly forbids direct filesystem access, direct Git mutation, registry mutation, and direct promotion execution, and it routes agent behavior through plan, verify, approval, and apply stages (<code>SaaS_Factory_TSD.md</code>, lines 387–409). That lines up well with the CONOPS human gate and contract-validation concept (<code>saas_factory_conops_vmodel.md</code>, lines 203–217).</p>
+<p>The TSD also gets one important thing culturally right: it treats rollback and verification as first-class concerns rather than afterthoughts. The presence of a verification engine, hardness profiles, snapshot manager in topology, telemetry categories, and an explicit upgrade/rollback section all show the right instincts (<code>SaaS_Factory_TSD.md</code>, lines 47–55, 257–307, 467–522). Many documents never even get that far.</p>
+<h2 id="detailed-assessment-by-dimension">Detailed assessment by dimension </h2>
+<p><strong>Completeness</strong></p>
+<p>The TSD includes purpose, topology, subsystem overviews, a few flows, and small examples. That is enough to communicate intent. It is not enough to serve as a full TSD. The document has no explicit scope section, no assumptions or dependencies section, no interface catalog, no deployment model, no environment matrix, no configuration model, no error taxonomy, no concurrency model, no repository/module layout, and no glossary. It also lacks dedicated technical sections for named topology elements such as Kernel API, Promotion Engine, Snapshot Manager, Line Recipes, and Web/MCP operator surfaces (<code>SaaS_Factory_TSD.md</code>, lines 13–22, 47–62, 76–92, 547–569). That is a major completeness gap because those are not side topics; they are part of the core architecture.</p>
+<p><strong>Severity:</strong> High</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Add missing TSD core sections: scope, assumptions, external/internal interfaces, deployment/runtime model, error model, configuration model, and glossary</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Add dedicated technical chapters for Kernel API, Promotion Engine, Snapshot Manager, Web Control Plane, MCP layer, and Line Recipes</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Add an appendix identifying intentionally deferred items so absence does not masquerade as completion</td>
+<td>Quick</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 13–22, 38–96, 47–62, 545–569.</p>
+<p><strong>Traceability</strong></p>
+<p>This is the weakest part of the current package. The top-level traceability table in the TSD is incomplete and internally inconsistent with the section-level mappings. The table under “Traceability Model” lists only five TSD IDs (<code>TSD-KRN-001</code>, <code>TSD-KRN-002</code>, <code>TSD-AGT-001</code>, <code>TSD-VER-001</code>, <code>TSD-DOM-001</code>) and omits the other nine TSD IDs entirely (<code>SaaS_Factory_TSD.md</code>, lines 26–34). Worse, the content is wrong in at least two places. <code>TSD-KRN-001</code> is shown as mapping to <code>SRD-KRN-001</code> and <code>SRD-KRN-003</code>, but its own section actually maps to <code>SRD-KRN-001</code>, <code>SRD-KRN-002</code>, and <code>SRD-ARC-001</code> (<code>SaaS_Factory_TSD.md</code>, lines 28–34, 99–105). <code>TSD-KRN-002</code> is shown as mapping to <code>SRD-KRN-004</code> and <code>SRD-CMP-006</code>, but the section itself maps to <code>SRD-KRN-003</code>, <code>SRD-CMP-006</code>, and <code>SRD-VER-002</code> (<code>SaaS_Factory_TSD.md</code>, lines 28–34, 155–161). That is not a formatting issue; it is a traceability integrity problem.</p>
+<p>At requirement level, 53 of 142 SRD requirements have no explicit TSD mapping. Entire categories are largely or entirely uncovered: Architecture (9 unmapped), Components (9 unmapped), General platform behaviors (9 unmapped), NFRs (9 unmapped), and most Operator Surface requirements (9 unmapped). Some of these are partially implied by topology or wording, but “implied” is not traceability.</p>
+<p><strong>Severity:</strong> High</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Replace the current traceability table with a requirement-level matrix: <code>SRD requirement -&gt; TSD section -&gt; interface/schema -&gt; verification artifact</code></td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Fix the immediate mapping errors in TSD §2 so the top summary matches the section-level maps</td>
+<td>Quick</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Add reverse traceability from each TSD section to verification procedures and operational evidence</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 26–34, 99–105, 155–161; <code>saas_factory_srd.md</code>, lines 75–311.</p>
+<p><strong>Technical correctness</strong></p>
+<p>The major architectural choices look technically reasonable. A single kernel with blueprint, compose, scaffold, verify, promote, and snapshot responsibilities is consistent with the SRD and CONOPS (<code>saas_factory_conops_vmodel.md</code>, lines 136–156; <code>SaaS_Factory_TSD.md</code>, lines 47–55). The issue is not that the architecture is obviously wrong; the issue is that key technical boundaries are still too blurry.</p>
+<p>Several topology elements are named but never technically specified. <code>Promotion Engine</code>, <code>Snapshot Manager</code>, <code>Line Recipes</code>, <code>Kernel API</code>, and <code>Verification Profiles</code> all appear in the topology (<code>SaaS_Factory_TSD.md</code>, lines 47–62), but none receive a dedicated technical definition. That makes the decomposition look more complete than it is. The upgrade flow also falls short of the operational picture in CONOPS. The CONOPS shows <code>Plan -&gt; Snapshot -&gt; Dry Run -&gt; Apply -&gt; Verify -&gt; Promote</code>, with rollback triggered from verification (<code>saas_factory_conops_vmodel.md</code>, lines 483–495). The TSD compresses this to <code>Plan -&gt; Snapshot -&gt; Apply -&gt; Verify -&gt; Rollback</code> (<code>SaaS_Factory_TSD.md</code>, lines 502–515), dropping explicit dry-run and promotion states. That is a meaningful lifecycle mismatch.</p>
+<p>The verification model is also narrower than the CONOPS. CONOPS required gates include schema, determinism, snapshot, security, telemetry, audit, upgrade, and rollback (<code>saas_factory_conops_vmodel.md</code>, lines 397–408). The TSD verification table only lists contract, security, dependency, telemetry, deployment, upgrade, and rollback (<code>SaaS_Factory_TSD.md</code>, lines 267–277). Schema validation is only implied inside Blueprint Engine; audit and snapshot gates are missing as first-class gates; tenant isolation and build verification appear in the CONOPS verification concept but not in the TSD verification types (<code>saas_factory_conops_vmodel.md</code>, lines 419–425). There may be no actual design contradiction here, but there is boundary ambiguity about what is verified where.</p>
+<p><strong>Severity:</strong> Medium</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Add technical sections for every topology element currently named but unspecified</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Publish one authoritative lifecycle sequence and gate ownership model, then align TSD and CONOPS to it</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Normalize terminology around <code>verification profile</code> versus <code>hardness profile</code> and specify their exact relationship</td>
+<td>Quick</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 47–62, 127–131, 267–307, 502–515; <code>saas_factory_conops_vmodel.md</code>, lines 397–408, 412–425, 483–495.</p>
+<p><strong>Implementation readiness</strong></p>
+<p>This is where the document is furthest from completion. The TSD talks about interfaces and runtime behavior, but almost all interface-level detail is missing. The JSON and YAML snippets are illustrative only. They do not define schemas, required fields, optional fields, validation rules, versioning strategy, or backward-compatibility rules (<code>SaaS_Factory_TSD.md</code>, lines 113–133, 192–201, 293–301, 356–366, 475–481). There is no API definition for <code>CreateBlueprint</code>, <code>ComposeComponents</code>, <code>ScaffoldProduct</code>, <code>RunVerificationProfile</code>, <code>PromoteToVerified</code>, or <code>Rollback</code>, even though the CONOPS names those as kernel-owned services (<code>saas_factory_conops_vmodel.md</code>, lines 138–147).</p>
+<p>The absence of a component manifest/contract specification is the single most important implementation gap. The SRD makes components central and requires explicit contracts, boundaries, extension points, version identifiers, provider abstraction, verification binding, telemetry binding, upgrade policies, and rollback compatibility (<code>saas_factory_srd.md</code>, lines 149–158). The TSD does not specify the manifest format or contract grammar that would make those requirements real. Without that document, the composition engine cannot be built in a stable or interoperable way.</p>
+<p>The registry specification is similarly too thin for implementation. A five-row collection list is not a data model (<code>SaaS_Factory_TSD.md</code>, lines 453–461). There is no schema for operation records, snapshots, promotion history, rollback history, lineage graphs, or immutable identifiers, even though the SRD requires all of those (<code>saas_factory_srd.md</code>, lines 285–294).</p>
+<p><strong>Severity:</strong> High</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Create an ICD for all kernel and operator-surface interfaces</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Create a Component Manifest Specification defining contracts, boundaries, dependencies, provider adapters, verification bindings, telemetry bindings, and upgrade policy hooks</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Create a DDD covering blueprint schema, composition plans, operation records, snapshots, verification evidence, and lineage models</td>
+<td>Large</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 13–22, 113–133, 192–201, 453–461, 475–481, 556–562; <code>saas_factory_srd.md</code>, lines 149–158, 285–294; <code>saas_factory_conops_vmodel.md</code>, lines 138–147, 323–339, 462–474.</p>
+<p><strong>Security and compliance</strong></p>
+<p>The document uses the right words but does not yet define the mechanisms. The verification engine says “ASVS/SSDF checks,” the hardness profile includes <code>encrypted-storage</code>, <code>audit-logging</code>, <code>tenant-isolation</code>, and <code>signed-operation-records</code>, the domain profile example includes <code>HIPAA</code>, and architectural memory uses “HIPAA-safe” as an example (<code>SaaS_Factory_TSD.md</code>, lines 271–277, 293–301, 356–366, 433–440). That shows awareness. It does not amount to a security architecture or compliance design.</p>
+<p>What is missing is the part that matters: trust boundaries, threat model, agent trust model, operator identity model, artifact signing flow, key management, secret storage and injection, audit-log chaining or immutability mechanism, registry encryption mechanism, authorization model for promotion and rollback, tenancy enforcement points, and data-classification rules for PHI. The TSD’s security section is just a four-row table (<code>SaaS_Factory_TSD.md</code>, lines 534–541). That is too abstract to implement and far too abstract to support a HIPAA-adjacent claim.</p>
+<p>The honest assessment is this: the current TSD can support a future <strong>HIPAA-oriented technical control set</strong>, but it does <strong>not</strong> support a credible claim of HIPAA readiness or compliance. At present, “HIPAA” is a label in the examples, not a mapped control framework inside the design.</p>
+<p><strong>Severity:</strong> High</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Add a threat model and trust-boundary view covering operator surfaces, kernel, registry, telemetry, and generated products</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Define concrete security mechanisms for authN, authZ, secrets, signing, encryption, audit integrity, and tenant isolation</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Add a technical control mapping appendix for high-sensitivity profiles such as <code>hipaa-medium</code>; keep it explicitly scoped to technical controls and evidence</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 128–131, 271–277, 293–301, 356–366, 433–440, 534–541; <code>saas_factory_srd.md</code>, lines 217–226; <code>saas_factory_conops_vmodel.md</code>, lines 299–310, 521–533.</p>
+<p><strong>Verification and governance</strong></p>
+<p>Conceptually, this is one of the stronger areas. The TSD clearly prefers governed execution over free-form generation. The Innovation Lab has a lifecycle and promotion gates (<code>SaaS_Factory_TSD.md</code>, lines 323–342). AI execution is bounded and passes through plan, verify, approve, apply (<code>SaaS_Factory_TSD.md</code>, lines 394–409). Hardness profiles can block promotion on failure (<code>SaaS_Factory_TSD.md</code>, lines 303–307). Architectural memory introduces intent, invariants, failure history, and anti-patterns (<code>SaaS_Factory_TSD.md</code>, lines 422–440). All of that is smart and consistent with the CONOPS governance model.</p>
+<p>The downside is that none of the governance machinery is fully operationalized. There is no gate catalog with required inputs, tools, pass/fail thresholds, evidence outputs, or waiver handling. There is no approval model defining who can approve what, under which conditions, with what audit record. There is no replay format for deterministic reproduction of AI-assisted changes. There is no provenance treatment for agent context, prompt version, memory snapshot, or model choice. Those absences matter because the SRD explicitly requires auditable AI events, contract validation, human approval, bounded execution, and deterministic replay (<code>saas_factory_srd.md</code>, lines 183–192).</p>
+<p><strong>Severity:</strong> Medium</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Create a VDD that defines every gate, its inputs, tools, thresholds, evidence, and failure semantics</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Add an AI governance appendix specifying session identity, provenance, approval records, replay inputs, and bounded-execution policy</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Bind each SRD governance requirement to at least one concrete test or audit artifact</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 265–307, 321–342, 387–440, 575–584; <code>saas_factory_srd.md</code>, lines 183–192; <code>saas_factory_conops_vmodel.md</code>, lines 203–217, 397–408, 412–433.</p>
+<p><strong>Observability and telemetry</strong></p>
+<p>The telemetry story is present, but only at the slogan-and-example level. The TSD provides one event example and five broad categories (<code>SaaS_Factory_TSD.md</code>, lines 473–490). The SRD, meanwhile, requires lifecycle telemetry, operation telemetry, verification telemetry, upgrade telemetry, rollback telemetry, structured event schemas, OpenTelemetry-compatible semantics, component-level telemetry, agent activity telemetry, and retention policies (<code>saas_factory_srd.md</code>, lines 234–243). The gap between those two things is large.</p>
+<p>What is missing is the operational contract: required event fields, schema versioning, resource naming, trace/span/correlation strategy, actor identity, tenant tagging, sensitivity marking, redaction rules, aggregation rules, retention classes, and linkage between telemetry and operation history. The CONOPS says every action becomes an auditable operation and even shows an example operation record with actor, command, dry-run flag, and planned changes (<code>saas_factory_conops_vmodel.md</code>, lines 458–475). The TSD does not turn that into a formal schema.</p>
+<p><strong>Severity:</strong> Medium</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Define a telemetry schema catalog and an operation-record schema, including required identifiers and OTel field mapping</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Add retention, redaction, and sensitivity-class rules for logs, traces, metrics, and audit events</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Specify how telemetry correlates to snapshots, verification runs, approvals, and rollbacks</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 467–490; <code>saas_factory_srd.md</code>, lines 234–243; <code>saas_factory_conops_vmodel.md</code>, lines 447–475, 500–517.</p>
+<p><strong>Upgrade and rollback safety</strong></p>
+<p>This section has the right instinct and the wrong granularity. A planned sequence of snapshot, apply, verify, and rollback is good (<code>SaaS_Factory_TSD.md</code>, lines 502–522). The problem is that the TSD does not define the transaction boundaries that make rollback safe in practice. There is no snapshot format, no restore-validation protocol, no partial-failure model, no idempotency rules, no concurrency/locking model, no compatibility matrix, and no stated order-of-operations for multi-component upgrades.</p>
+<p>The mismatch with CONOPS also matters. The CONOPS explicitly inserts a Dry Run before Apply and includes Promote after successful verification (<code>saas_factory_conops_vmodel.md</code>, lines 483–495). The TSD upgrade flow omits both. Separately, the registry collections do not explicitly include promotion or rollback history, even though the SRD requires both (<code>saas_factory_srd.md</code>, lines 289–290; <code>SaaS_Factory_TSD.md</code>, lines 455–461). Those details are what turn “rollback-safe” from aspiration into system behavior.</p>
+<p><strong>Severity:</strong> Medium</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Define snapshot object model, mutation boundaries, restore semantics, and idempotency rules</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Align upgrade lifecycle across CONOPS and TSD, explicitly including dry-run, promote, and rollback verification</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Extend the state model and registry design to include promotion history, rollback history, and restore validation evidence</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 453–461, 500–522; <code>saas_factory_srd.md</code>, lines 268–277, 285–294; <code>saas_factory_conops_vmodel.md</code>, lines 483–495, 549–557.</p>
+<p><strong>CLI, UX, and operator surfaces</strong></p>
+<p>This gap is larger than it first appears. The system topology clearly includes CLI, Web Control Plane, and MCP / Agent Layer (<code>SaaS_Factory_TSD.md</code>, lines 43–45, 72–74). The SRD requires all operator surfaces to use shared kernel services and expose operation history, diff visibility, snapshot history, verification results, rollback actions, and promotion workflows (<code>saas_factory_srd.md</code>, lines 251–260). The CONOPS reinforces that expectation (<code>saas_factory_conops_vmodel.md</code>, lines 437–453). But the TSD’s actual UI content is only a small CLI subsection with five example commands and four behavior bullets (<code>SaaS_Factory_TSD.md</code>, lines 547–569).</p>
+<p>That means the TSD does not currently specify the web control plane at all, does not specify the MCP layer at all, and does not even fully specify the CLI. There are no command grammars, flag contracts, response schemas, error codes, interaction patterns, approval flows, diff formats, or history/snapshot views. For a platform that makes operator transparency a first-class concept, that is a major omission.</p>
+<p><strong>Severity:</strong> High</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Expand the CLI spec into a real interface contract with commands, arguments, output JSON schemas, error codes, and exit-code semantics</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Add Web Control Plane and MCP technical sections, including authentication, authorization, workflow state, and shared kernel-call model</td>
+<td>Large</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Define operator transparency artifacts: diff model, approval record, run-history view, snapshot browser, verification evidence view</td>
+<td>Moderate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 43–45, 72–74, 547–569; <code>saas_factory_srd.md</code>, lines 251–260; <code>saas_factory_conops_vmodel.md</code>, lines 437–475.</p>
+<p><strong>Documentation quality</strong></p>
+<p>The TSD is readable. The structure is logical, the diagrams are helpful, and the examples are easy to follow. That matters. If this document were purely an architectural briefing deck in markdown form, it would be effective.</p>
+<p>The quality problem is not readability; it is specification depth. The document often gives a noun list where a TSD should give a contract. “Telemetry categories,” “security layers,” “registry collections,” and “generated artifacts” are examples (<code>SaaS_Factory_TSD.md</code>, lines 244–250, 453–461, 484–490, 534–541). Those sections are fine as section openers, but they cannot be the section endpoint. Terminology also needs tightening. <code>verification profile</code>, <code>hardness profile</code>, <code>verification engine</code>, and <code>verification configs</code> are all used, but their boundaries are not sharply defined (<code>SaaS_Factory_TSD.md</code>, lines 127–131, 249–250, 254–307). The document also starts with two H1 titles, which is minor but suggests formatting immaturity rather than a controlled specification baseline (<code>SaaS_Factory_TSD.md</code>, lines 1–3).</p>
+<p><strong>Severity:</strong> Medium</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Recommendation</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Standardize terminology and add a glossary for core factory terms</td>
+<td>Quick</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Replace summary-list sections with normative subsections that define schema, behavior, and constraints</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>P3</td>
+<td>Add version history, decision log, and open-issues appendix to support change control</td>
+<td>Quick</td>
+</tr>
+</tbody>
+</table>
+<p><strong>References:</strong> <code>SaaS_Factory_TSD.md</code>, lines 1–3, 127–131, 244–250, 453–461, 484–490, 534–541.</p>
+<h2 id="canonical-checklist-and-traceability-tables">Canonical checklist and traceability tables </h2>
+<p>The table below compares the current TSD against a practical, canonical TSD checklist for a system like this.</p>
+<table>
+<thead>
+<tr>
+<th>Canonical TSD item</th>
+<th>Status</th>
+<th>Current evidence in TSD</th>
+<th>Review note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Document control</td>
+<td>Present</td>
+<td>Lines 5–7</td>
+<td>Basic metadata exists</td>
+</tr>
+<tr>
+<td>Purpose and derivation</td>
+<td>Present</td>
+<td>Lines 11–22</td>
+<td>Clear intent and source lineage</td>
+</tr>
+<tr>
+<td>Scope and assumptions</td>
+<td>Partial</td>
+<td>Purpose exists; no assumptions section</td>
+<td>Scope is implied, not explicit</td>
+</tr>
+<tr>
+<td>System context/topology</td>
+<td>Present</td>
+<td>Lines 38–93</td>
+<td>Strong conceptual topology</td>
+</tr>
+<tr>
+<td>Architectural principles/constraints</td>
+<td>Partial</td>
+<td>Lines 144–149, 575–584</td>
+<td>Principles exist, but not linked to design rules</td>
+</tr>
+<tr>
+<td>Subsystem decomposition</td>
+<td>Present</td>
+<td>Lines 97–569</td>
+<td>Major subsystems named and roughly described</td>
+</tr>
+<tr>
+<td>Runtime flows/state models</td>
+<td>Partial</td>
+<td>Lines 169–180, 229–242, 325–333, 396–409, 504–515</td>
+<td>Some flows exist, but not full lifecycle/state ownership</td>
+</tr>
+<tr>
+<td>Interface catalog</td>
+<td>Missing</td>
+<td>None</td>
+<td>No API inventory or endpoint catalog</td>
+</tr>
+<tr>
+<td>Message and payload schemas</td>
+<td>Partial</td>
+<td>Lines 113–133, 192–201, 293–301, 356–366, 475–481</td>
+<td>Example snippets are not contract-level schemas</td>
+</tr>
+<tr>
+<td>Component manifest/contract model</td>
+<td>Missing</td>
+<td>None</td>
+<td>Biggest implementation gap</td>
+</tr>
+<tr>
+<td>Data model and persistence design</td>
+<td>Partial</td>
+<td>Lines 453–461</td>
+<td>Collection list only; no schema or lifecycle</td>
+</tr>
+<tr>
+<td>Deployment/runtime environment</td>
+<td>Missing</td>
+<td>None</td>
+<td>Generated descriptors mentioned, not specified</td>
+</tr>
+<tr>
+<td>Configuration model</td>
+<td>Missing</td>
+<td>None</td>
+<td>No parameter/config source-of-truth model</td>
+</tr>
+<tr>
+<td>Error handling and failure semantics</td>
+<td>Partial</td>
+<td>Lines 517–522</td>
+<td>Failure bullets only; no taxonomy or retry/compensation rules</td>
+</tr>
+<tr>
+<td>Security architecture</td>
+<td>Partial</td>
+<td>Lines 260–261, 293–301, 534–541</td>
+<td>Intent present, mechanisms absent</td>
+</tr>
+<tr>
+<td>Observability architecture</td>
+<td>Partial</td>
+<td>Lines 467–490</td>
+<td>Event example present, schema and retention absent</td>
+</tr>
+<tr>
+<td>Verification procedures and evidence</td>
+<td>Partial</td>
+<td>Lines 267–307</td>
+<td>Gate types exist, but no procedures or evidence model</td>
+</tr>
+<tr>
+<td>Upgrade/migration/rollback design</td>
+<td>Partial</td>
+<td>Lines 496–522</td>
+<td>Useful flow, incomplete mechanics</td>
+</tr>
+<tr>
+<td>Operator surface specification</td>
+<td>Partial</td>
+<td>Lines 547–569</td>
+<td>CLI skeletal; Web/MCP missing</td>
+</tr>
+<tr>
+<td>NFR design response</td>
+<td>Missing</td>
+<td>None beyond NFR-010 linkage</td>
+<td>No performance, scale, availability, or concurrency treatment</td>
+</tr>
+<tr>
+<td>Operations/admin/runbooks</td>
+<td>Missing</td>
+<td>None</td>
+<td>No maintenance, backup, or incident procedures</td>
+</tr>
+<tr>
+<td>Glossary/acronyms/open issues</td>
+<td>Missing</td>
+<td>None</td>
+<td>Terminology still loose</td>
+</tr>
+<tr>
+<td>Traceability matrix</td>
+<td>Partial</td>
+<td>Lines 26–34 and section-level maps</td>
+<td>Incomplete and inconsistent</td>
+</tr>
+</tbody>
+</table>
+<p>Expanded section-level TSD-to-SRD traceability follows.</p>
+<table>
+<thead>
+<tr>
+<th>TSD ID</th>
+<th>TSD section</th>
+<th>Explicit SRD mapping in section</th>
+<th>Review note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TSD-KRN-001</td>
+<td>Blueprint Engine (<code>SaaS_Factory_TSD.md</code>, lines 97–149)</td>
+<td>SRD-KRN-001, SRD-KRN-002, SRD-ARC-001</td>
+<td>Section-level mapping disagrees with top matrix</td>
+</tr>
+<tr>
+<td>TSD-KRN-002</td>
+<td>Composition Engine (lines 153–202)</td>
+<td>SRD-KRN-003, SRD-CMP-006, SRD-VER-002</td>
+<td>Top matrix lists the wrong kernel requirement</td>
+</tr>
+<tr>
+<td>TSD-KRN-003</td>
+<td>Scaffold Engine (lines 206–250)</td>
+<td>SRD-KRN-004, SRD-KRN-010, SRD-UPG-003</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-VER-001</td>
+<td>Verification Engine (lines 254–277)</td>
+<td>SRD-VER-001..010, SRD-SEC-001..010</td>
+<td>Top matrix omits the SEC coverage</td>
+</tr>
+<tr>
+<td>TSD-VER-002</td>
+<td>Hardness Profiles (lines 281–307)</td>
+<td>SRD-VER-010, SRD-SEC-001, SRD-NFR-010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-LAB-001</td>
+<td>Innovation Lab (lines 311–342)</td>
+<td>SRD-LAB-001..010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-DOM-001</td>
+<td>Domain Profiles (lines 346–375)</td>
+<td>SRD-DOM-001..010</td>
+<td>Present in top matrix</td>
+</tr>
+<tr>
+<td>TSD-AGT-001</td>
+<td>AI Governance (lines 379–409)</td>
+<td>SRD-AGT-001..010</td>
+<td>Present in top matrix</td>
+</tr>
+<tr>
+<td>TSD-AGT-002</td>
+<td>Architectural Memory (lines 413–440)</td>
+<td>SRD-AGT-007, SRD-AGT-008</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-DAT-001</td>
+<td>Registry Specifications (lines 445–461)</td>
+<td>SRD-DAT-001..010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-TEL-001</td>
+<td>Telemetry Specifications (lines 465–490)</td>
+<td>SRD-TEL-001..010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-UPG-001</td>
+<td>Upgrade and Rollback (lines 494–522)</td>
+<td>SRD-UPG-001..010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-SEC-001</td>
+<td>Security Specifications (lines 526–541)</td>
+<td>SRD-SEC-001..010</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+<tr>
+<td>TSD-UI-001</td>
+<td>CLI Specifications (lines 545–569)</td>
+<td>SRD-UI-001, SRD-GEN-006</td>
+<td>Missing from top matrix entirely</td>
+</tr>
+</tbody>
+</table>
+<p>The unmapped SRD set is large enough to deserve its own table.</p>
+<table>
+<thead>
+<tr>
+<th>SRD category</th>
+<th>Unmapped requirements</th>
+<th>Why this matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General</td>
+<td>SRD-GEN-001..005, SRD-GEN-007..010</td>
+<td>Platform-wide behaviors are described conceptually but not technically implemented or traced</td>
+</tr>
+<tr>
+<td>Architecture</td>
+<td>SRD-ARC-002..010</td>
+<td>Single-kernel intent is covered, but layered separation, mutation control, isolation, snapshots, catalog versioning, provider extensibility, and domain specialization are not explicitly traced</td>
+</tr>
+<tr>
+<td>Kernel</td>
+<td>SRD-KRN-005..009, SRD-KRN-011..012</td>
+<td>Verification execution, promotion workflows, operation history, rollback, plan/apply mode, and invalid-graph rejection are under-traced or only implicit</td>
+</tr>
+<tr>
+<td>Components</td>
+<td>SRD-CMP-001..005, SRD-CMP-007..010</td>
+<td>No manifest/contract specification for the platform’s core compositional unit</td>
+</tr>
+<tr>
+<td>Operator surfaces</td>
+<td>SRD-UI-002..010</td>
+<td>Web control plane, MCP orchestration, shared service behavior, history/diff/snapshot/verification/rollback/promotion visibility are not specified</td>
+</tr>
+<tr>
+<td>Non-functional</td>
+<td>SRD-NFR-001..009</td>
+<td>Determinism, replayability, scalability, extensibility, maintainability, observability, recoverability, modular deployment, and long-term compatibility lack technical treatment</td>
+</tr>
+</tbody>
+</table>
+<p>In short: the current TSD explicitly maps only a little over sixty percent of the SRD requirement set. That is not fatal for a draft, but it is too weak for a baseline implementation document.</p>
+<h2 id="remediation-roadmap-next-documents-and-risk-register">Remediation roadmap, next documents, and risk register </h2>
+<p>The remediation order should be driven by leverage. Fix the artifacts that make independent implementation possible before polishing narrative detail.</p>
+<div class="mermaid">timeline
+    title Recommended remediation sequence
+    Week 1 : Repair TSD traceability table and section-level mapping integrity
+           : Freeze core terminology and glossary
+    Week 2 : Publish ICD skeleton for kernel, CLI, Web, and MCP interfaces
+           : Publish Component Manifest Specification skeleton
+    Week 3 : Publish DDD for blueprint, composition plan, operation record, snapshot, and verification evidence schemas
+    Week 4 : Publish VDD with gate catalog, thresholds, evidence, and replay rules
+    Week 5 : Add security architecture, trust boundaries, signing, secrets, and tenant-isolation design
+    Week 6 : Expand operator surfaces, rollout approval workflows, and transparency artifacts
+    Week 7+ : Backfill NFR design, deployment model, operations/runbooks, and architecture decisions
+</div><p>Actionable next steps, in the order I would execute them, are straightforward.</p>
+<ol>
+<li><strong>Repair traceability first.</strong> Fix the incorrect top-level mappings and create a requirement-level trace matrix. Until this is done, every other refinement risks drifting from the SRD.</li>
+<li><strong>Define the communication language of the factory.</strong> Produce the ICD and Component Manifest Specification together. Those two documents turn the factory from idea into interoperable system.</li>
+<li><strong>Define the data model.</strong> Produce a DDD for blueprints, plans, runs, snapshots, evidence, and lineage. Right now the registry is only a five-row concept table.</li>
+<li><strong>Operationalize verification.</strong> Produce a VDD that says exactly what each gate consumes, emits, and enforces.</li>
+<li><strong>Harden security honestly.</strong> Add threat model, trust boundaries, key/signing model, secret handling, and tenant-isolation enforcement points before using HIPAA-flavored labels too aggressively.</li>
+<li><strong>Specify the operator experience.</strong> The platform is multi-surface by requirement; the TSD must stop pretending that CLI alone is enough.</li>
+<li><strong>Backfill NFR and operations detail.</strong> Determinism, replayability, concurrency, recoverability, modular deployment, and runbook behavior still need concrete design responses.</li>
+</ol>
+<p>The next-document checklist should look like this.</p>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Purpose</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ICD</td>
+<td>Defines kernel APIs, operator-surface interfaces, message contracts, response schemas, error codes, and approval/operation protocols</td>
+<td>Critical</td>
+</tr>
+<tr>
+<td>CMP</td>
+<td>Defines component manifest format, contracts, boundaries, dependencies, provider adapters, bindings, and lifecycle metadata</td>
+<td>Critical</td>
+</tr>
+<tr>
+<td>DDD</td>
+<td>Defines data structures and persistence for blueprints, plans, runs, snapshots, evidence, lineage, and registry records</td>
+<td>High</td>
+</tr>
+<tr>
+<td>VDD</td>
+<td>Defines verification gates, tools, evidence, thresholds, replay rules, waivers, and promotion criteria</td>
+<td>High</td>
+</tr>
+<tr>
+<td>OPS</td>
+<td>Defines runbooks, backup/restore, incident response, approval operations, routine maintenance, and change procedures</td>
+<td>High</td>
+</tr>
+<tr>
+<td>ADD</td>
+<td>Captures major architectural decisions, trade-offs, and rationale to prevent silent drift</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>STD</td>
+<td>Defines coding, packaging, contribution, naming, schema-versioning, and testing standards for components and kernel code</td>
+<td>Medium</td>
+</tr>
+</tbody>
+</table>
+<p>The top five risks are below.</p>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Consequence</th>
+<th>Likelihood</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interface ambiguity between teams</td>
+<td>Parallel implementations will diverge and become non-interoperable</td>
+<td>High</td>
+<td>Publish ICD and CMP immediately</td>
+</tr>
+<tr>
+<td>Requirement loss due to weak traceability</td>
+<td>SRD obligations will silently disappear during implementation</td>
+<td>High</td>
+<td>Create requirement-level trace matrix and connect it to VDD</td>
+</tr>
+<tr>
+<td>Compliance overstatement</td>
+<td>Teams may assume HIPAA/security readiness that the design does not actually support</td>
+<td>Medium</td>
+<td>Add explicit threat model and technical control mapping; avoid premature compliance claims</td>
+</tr>
+<tr>
+<td>Rollback failure under partial mutation</td>
+<td>“Rollback-safe” promise may fail in real upgrade scenarios</td>
+<td>Medium</td>
+<td>Define snapshot semantics, transaction boundaries, idempotency, and restore validation</td>
+</tr>
+<tr>
+<td>Surface drift between CLI, Web, and MCP</td>
+<td>Operator behavior and audit records will become inconsistent across surfaces</td>
+<td>High</td>
+<td>Put all surfaces behind the same ICD and operation-record model</td>
+</tr>
+</tbody>
+</table>
+<p>The candid verdict is simple: <strong>the TSD is good enough to align architects, but not good enough to guide implementation without major interpretation.</strong> If the goal is to start building now, the missing documents are not optional polish. They are the real specification.</p>
+
+      </div>
+      
+      
+    
+    
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "default"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('div.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+}
+</script>
+    
+    
+    
+  
+    </body></html>

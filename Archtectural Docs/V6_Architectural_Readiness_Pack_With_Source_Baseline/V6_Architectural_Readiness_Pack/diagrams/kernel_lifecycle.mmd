@@ -1,0 +1,15 @@
+flowchart LR
+    BP["Load Blueprint"]
+    VB["Validate Blueprint"]
+    MAN["Resolve Manifests"]
+    DEP["Resolve Dependencies"]
+    PROV["Bind Providers"]
+    OVR["Apply Overlays"]
+    PLAN["Plan Composition"]
+    SNAP["Create Snapshot"]
+    MAT["Execute Materializers"]
+    VER["Run Verification"]
+    REC["Record Lineage"]
+    PROM["Promote / Rollback"]
+
+    BP --> VB --> MAN --> DEP --> PROV --> OVR --> PLAN --> SNAP --> MAT --> VER --> REC --> PROM

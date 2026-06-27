@@ -1,0 +1,32 @@
+schemaVersion: scaf.recipe.v1
+recipe:
+  id: auth-core-default
+  asset: auth-core
+  version: 1.0.0
+  description: Default composition recipe for auth-core.
+
+steps:
+  - id: resolve-contract
+    type: contract
+    input: contracts/contract.yaml
+  - id: bind-provider
+    type: provider
+    input: providers/{provider}.provider.yaml
+  - id: apply-overlays
+    type: overlay
+    order:
+      - base
+      - provider
+      - environment
+      - policy
+  - id: run-materializer
+    type: materializer
+    input: materializers/{runtime}.materializer.yaml
+  - id: verify
+    type: verification
+    input: verification/verification.yaml
+
+outputs:
+  - application-files
+  - telemetry-events
+  - lineage-records

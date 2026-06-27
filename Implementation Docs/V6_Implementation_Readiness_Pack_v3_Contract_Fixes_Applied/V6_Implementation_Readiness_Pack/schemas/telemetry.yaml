@@ -1,0 +1,50 @@
+schemaVersion: scaf.telemetry.v1
+telemetry:
+  asset: auth-core
+  version: 1.0.0
+  semanticConvention: scaf.v1
+
+requiredAttributes:
+  - traceId
+  - operationId
+  - runId
+  - actorId
+  - actorType
+  - surface
+  - assetId
+  - assetVersion
+  - environment
+  - status
+
+events:
+  - name: factory.operation.started
+    category: operation
+  - name: factory.operation.completed
+    category: operation
+  - name: dependency.graph.resolved
+    category: composition
+  - name: provider.bound
+    category: composition
+  - name: overlay.applied
+    category: composition
+  - name: materializer.completed
+    category: generation
+  - name: verification.gate.completed
+    category: verification
+  - name: promotion.completed
+    category: governance
+  - name: rollback.completed
+    category: recovery
+
+retention:
+  operationEvents: 365d
+  verificationEvidence: 365d
+  debugLogs: 30d
+  auditEvents: 7y
+
+redaction:
+  forbiddenFields:
+    - secret
+    - token
+    - password
+    - privateKey

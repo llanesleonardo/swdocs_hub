@@ -1,0 +1,3346 @@
+<!DOCTYPE html><html><head>
+      <title>V6_SRD</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.27-universal\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="system-requirements-document-srd--unified-saas-capability-asset-factory-v6">System Requirements Document (SRD) — Unified SaaS Capability Asset Factory V6 </h1>
+<p><strong>Document ID:</strong> SRD-SCAF-006<br>
+<strong>Version:</strong> 6.0.0<br>
+<strong>Status:</strong> Draft Baseline Candidate<br>
+<strong>Parent CONOPS:</strong> CONOPS-SCAF-006</p>
+<hr>
+<h1 id="1-purpose">1. Purpose </h1>
+<p>This SRD defines the complete V6 requirements baseline for the Unified SaaS Capability Asset Factory.</p>
+<p>It preserves and merges the previous CLI-first SaaS Factory, SaaS Capability Asset Factory, Factory Asset Architecture V3, Governance V4, Hybrid Operational Intelligence V5, Innovation Lab, missing platform component, and alignment review requirements into one canonical requirement structure.</p>
+<hr>
+<h1 id="2-source-documents-incorporated">2. Source Documents Incorporated </h1>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>File</th>
+<th>V6 Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CONOPS-SF-001</td>
+<td>saas_factory_conops_vmodel.html</td>
+<td>CLI-first V-Model CONOPS: single kernel, operator surfaces, Innovation Lab, AI governance, domain profiles, verification, snapshot rollback.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>saas_factory_srd.html</td>
+<td>Original CLI-first SaaS Factory SRD with 142 system requirements.</td>
+</tr>
+<tr>
+<td>TSD-SF-001</td>
+<td>SaaS_Factory_TSD.html</td>
+<td>Original CLI-first SaaS Factory TSD with kernel, blueprint, composition, scaffold, verification, lab, domain, AI, telemetry, upgrade, security, CLI.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_CONOPS.html</td>
+<td>Component-centric product-line operating system CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_SRD.html</td>
+<td>Reusable SaaS capability asset SRD: package-centric capabilities, API, events, workflow, AI, observability.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_TSD.html</td>
+<td>SaaS capability asset factory TSD: package engine, capability assets, API/event/workflow/observability/AI platforms.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-003</td>
+<td>V3_Factory_Asset_CONOPS.md</td>
+<td>Factory asset manufacturing model: assets as governed capability packages.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>V3_Factory_Asset_SRD.md</td>
+<td>Factory asset architecture requirements: assets, contracts, manifests, providers, materializers, verification, telemetry, upgrade, composition, catalog.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-003</td>
+<td>V3_Factory_Asset_TSD.md</td>
+<td>Factory asset architecture implementation topology.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-004</td>
+<td>V4_Factory_Asset_CONOPS.md</td>
+<td>Operational governance addendum: materializer governance, overlays, templates, patches, pragmatic verification.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>V4_Factory_Asset_SRD.md</td>
+<td>Governance requirements for materializers, overlays, templates, patches, verification, governance.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-004</td>
+<td>V4_Factory_Asset_TSD.md</td>
+<td>Materializer and overlay architecture with bounded verification.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-005</td>
+<td>V5_Factory_Asset_CONOPS.md</td>
+<td>Hybrid asset + operational intelligence CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>V5_Factory_Asset_SRD.md</td>
+<td>Hybrid storage, operational DB, lineage, dependency intelligence, artifact storage, innovation lab requirements.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-005</td>
+<td>V5_Factory_Asset_TSD.md</td>
+<td>Hybrid storage topology, Postgres operational intelligence, object storage, dependency graph, Innovation Lab isolation.</td>
+</tr>
+<tr>
+<td>GAP-SAAS-001</td>
+<td>Missing_SaaS_Platform_Components.html</td>
+<td>Gap analysis and implementation backlog for missing SaaS platform capabilities.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-001</td>
+<td>SRD and TSD Alignment Assessment for the SaaS Factory.html</td>
+<td>Alignment assessment: conceptually aligned but not baseline-ready; traceability and implementation gaps.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-002</td>
+<td>Alignment Assessment of the SaaS Factory Documents.html</td>
+<td>Alignment assessment with specific breakdowns of strong and weak alignment.</td>
+</tr>
+<tr>
+<td>REVIEW-TSD-001</td>
+<td>Fair Technical Review of the SaaS Factory TSD.html</td>
+<td>Technical review: TSD is good architecture narrative but weak implementation-grade spec; needs ICD, schemas, manifest spec, VDD.</td>
+</tr>
+<tr>
+<td>LAB-GOV-001</td>
+<td>innovation_lab_governance_architecture.html</td>
+<td>Innovation Lab governance architecture: intent/knowledge, contracts, execution, verification, promotion, architectural memory.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="3-v6-requirement-categories">3. V6 Requirement Categories </h1>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCAF-GEN</td>
+<td>General manufacturing system</td>
+</tr>
+<tr>
+<td>SCAF-ARC</td>
+<td>Architecture and boundaries</td>
+</tr>
+<tr>
+<td>SCAF-KRN</td>
+<td>Factory kernel</td>
+</tr>
+<tr>
+<td>SCAF-OPS</td>
+<td>Operator surfaces and operations</td>
+</tr>
+<tr>
+<td>SCAF-ASSET</td>
+<td>Factory assets</td>
+</tr>
+<tr>
+<td>SCAF-CON</td>
+<td>Contracts</td>
+</tr>
+<tr>
+<td>SCAF-MAN</td>
+<td>Manifests</td>
+</tr>
+<tr>
+<td>SCAF-PROV</td>
+<td>Provider adapters</td>
+</tr>
+<tr>
+<td>SCAF-MAT</td>
+<td>Materializers</td>
+</tr>
+<tr>
+<td>SCAF-OVR</td>
+<td>Overlays</td>
+</tr>
+<tr>
+<td>SCAF-TPL</td>
+<td>Templates</td>
+</tr>
+<tr>
+<td>SCAF-PAT</td>
+<td>Patches</td>
+</tr>
+<tr>
+<td>SCAF-PKG</td>
+<td>Package management</td>
+</tr>
+<tr>
+<td>SCAF-COMP</td>
+<td>Composition</td>
+</tr>
+<tr>
+<td>SCAF-CAT</td>
+<td>Catalog</td>
+</tr>
+<tr>
+<td>SCAF-LAB</td>
+<td>Innovation Lab</td>
+</tr>
+<tr>
+<td>SCAF-DOM</td>
+<td>Domain profiles</td>
+</tr>
+<tr>
+<td>SCAF-AGT</td>
+<td>AI governance</td>
+</tr>
+<tr>
+<td>SCAF-MEM</td>
+<td>Architectural memory</td>
+</tr>
+<tr>
+<td>SCAF-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SCAF-SEC</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>SCAF-TEL</td>
+<td>Telemetry and observability</td>
+</tr>
+<tr>
+<td>SCAF-UPG</td>
+<td>Upgrade and rollback</td>
+</tr>
+<tr>
+<td>SCAF-DAT</td>
+<td>Registry and state</td>
+</tr>
+<tr>
+<td>SCAF-FILE</td>
+<td>Declarative file assets</td>
+</tr>
+<tr>
+<td>SCAF-DB</td>
+<td>Operational intelligence database</td>
+</tr>
+<tr>
+<td>SCAF-LIN</td>
+<td>Lineage</td>
+</tr>
+<tr>
+<td>SCAF-DEP</td>
+<td>Dependency intelligence</td>
+</tr>
+<tr>
+<td>SCAF-ART</td>
+<td>Artifact storage</td>
+</tr>
+<tr>
+<td>SCAF-API</td>
+<td>API gateway platform</td>
+</tr>
+<tr>
+<td>SCAF-EVT</td>
+<td>Event platform</td>
+</tr>
+<tr>
+<td>SCAF-WKF</td>
+<td>Workflow/process platform</td>
+</tr>
+<tr>
+<td>SCAF-OBS</td>
+<td>Observability platform</td>
+</tr>
+<tr>
+<td>SCAF-AI</td>
+<td>AI capability platform</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH</td>
+<td>Search platform</td>
+</tr>
+<tr>
+<td>SCAF-RT</td>
+<td>Real-time platform</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN</td>
+<td>Admin/support platform</td>
+</tr>
+<tr>
+<td>SCAF-CFG</td>
+<td>Secrets and configuration</td>
+</tr>
+<tr>
+<td>SCAF-POL</td>
+<td>Policy engine</td>
+</tr>
+<tr>
+<td>SCAF-ANL</td>
+<td>Analytics</td>
+</tr>
+<tr>
+<td>SCAF-NFR</td>
+<td>Non-functional requirements</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="4-canonical-v6-requirements">4. Canonical V6 Requirements </h1>
+<p>The following requirements are the V6 canonical baseline. Legacy IDs are preserved in Appendix A and shall be treated as imported source requirements unless explicitly superseded during future baselining.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+<th>Source Legacy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCAF-GEN-001</td>
+<td>Operate as a governed software manufacturing system</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-GEN-002</td>
+<td>Manufacture reusable SaaS capability assets as primary products</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-GEN-003</td>
+<td>Support deterministic assembly of generated applications from governed assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-GEN-004</td>
+<td>Maintain auditability, reproducibility, and rollback safety for all lifecycle operations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-GEN-005</td>
+<td>Support CLI, Web Control Plane, and MCP/agent-assisted workflows through the same kernel</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ARC-001</td>
+<td>Implement a single-kernel architecture for all mutations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ARC-002</td>
+<td>Separate operator surfaces from lifecycle execution</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ARC-003</td>
+<td>Separate declarative asset source-of-truth from operational intelligence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ARC-004</td>
+<td>Isolate Innovation Lab workflows from promoted catalog workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ARC-005</td>
+<td>Support layered separation of concerns across assets, kernel, state, and generated products</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-KRN-001</td>
+<td>Provide blueprint creation and validation services</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-KRN-002</td>
+<td>Compose capability graphs deterministically</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-KRN-003</td>
+<td>Execute materializers only through controlled plan/apply workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-KRN-004</td>
+<td>Execute verification profiles and promotion gates</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-KRN-005</td>
+<td>Record operation history, snapshots, lineage, and rollback evidence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OPS-001</td>
+<td>Provide CLI workflows for engineering operations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OPS-002</td>
+<td>Provide Web Control Plane workflows for approvals, history, diffs, and evidence review</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OPS-003</td>
+<td>Provide MCP/agent workflow entry points without bypassing the kernel</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OPS-004</td>
+<td>Expose operation history, diff visibility, snapshots, verification results, rollback actions, and promotion workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OPS-005</td>
+<td>Generate operation records for every dry-run, apply, verification, promotion, upgrade, rollback, and agent-assisted action</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ASSET-001</td>
+<td>Define factory assets as reusable governed capability packages</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ASSET-002</td>
+<td>Support standalone usage and composability</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ASSET-003</td>
+<td>Support semantic versioning and dependency resolution</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ASSET-004</td>
+<td>Support upgrade safety and rollback compatibility</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ASSET-005</td>
+<td>Preserve ownership, lifecycle state, verification evidence, and promotion status</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CON-001</td>
+<td>Define explicit public contracts for each asset</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CON-002</td>
+<td>Define APIs, events, schemas, configuration contracts, and provider expectations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CON-003</td>
+<td>Support version negotiation and compatibility rules</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CON-004</td>
+<td>Define allowed boundaries and extension points</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CON-005</td>
+<td>Bind contract verification procedures</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAN-001</td>
+<td>Define asset manifests containing dependencies, providers, overlays, policies, materializers, telemetry, and verification bindings</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAN-002</td>
+<td>Support deterministic graph ordering and cycle detection</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAN-003</td>
+<td>Support provider binding metadata and conflict detection</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAN-004</td>
+<td>Support composition metadata and policy overrides</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAN-005</td>
+<td>Support lineage keys and promotion metadata</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PROV-001</td>
+<td>Abstract external/service/provider implementations behind contracts</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PROV-002</td>
+<td>Support interchangeable providers through compatibility matrices</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PROV-003</td>
+<td>Validate provider version and configuration compatibility</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PROV-004</td>
+<td>Support provider-specific runtime configuration without leaking into core contracts</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PROV-005</td>
+<td>Support upgrade validation and rollback-safe provider migration</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAT-001</td>
+<td>Perform deterministic generation of artifacts</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAT-002</td>
+<td>Support dry-run, diff, apply, and replay modes</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAT-003</td>
+<td>Generate source code, infrastructure manifests, runtime bindings, environment files, CI/CD configuration, and verification configs</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAT-004</td>
+<td>Preserve lineage metadata for every generated artifact</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MAT-005</td>
+<td>Avoid uncontrolled runtime mutation and unmanaged freeform code generation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OVR-001</td>
+<td>Support explicit environment, provider, policy, and configuration overlays</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OVR-002</td>
+<td>Apply overlays in deterministic order</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OVR-003</td>
+<td>Avoid recursive inheritance chains and uncontrolled environment forks</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OVR-004</td>
+<td>Support reversible replay and lineage tracking</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OVR-005</td>
+<td>Surface overlay diffs before apply</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TPL-001</td>
+<td>Define template ownership by capability asset</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TPL-002</td>
+<td>Declare compatible providers and supported environments</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TPL-003</td>
+<td>Declare semantic version compatibility</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TPL-004</td>
+<td>Support upgrade compatibility validation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TPL-005</td>
+<td>Avoid unmanaged freeform templates</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PAT-001</td>
+<td>Support reversible patch operations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PAT-002</td>
+<td>Maintain immutable patch history</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PAT-003</td>
+<td>Support deterministic patch replay</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PAT-004</td>
+<td>Support diff visibility and upgrade compatibility validation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PAT-005</td>
+<td>Record patch lineage in operational intelligence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PKG-001</td>
+<td>Support package-centric architecture</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PKG-002</td>
+<td>Support semantic versioning, package publishing, and package promotion</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PKG-003</td>
+<td>Support provider abstraction and dependency graph metadata</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PKG-004</td>
+<td>Support package upgrade validation and rollback safety</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-PKG-005</td>
+<td>Support telemetry and verification integration at package level</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-COMP-001</td>
+<td>Resolve capability intent into deterministic component plans</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-COMP-002</td>
+<td>Resolve dependencies, versions, providers, overlays, and policies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-COMP-003</td>
+<td>Reject invalid graphs, cycles, incompatible providers, and illegal dependencies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-COMP-004</td>
+<td>Produce composition plans that are reproducible and auditable</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-COMP-005</td>
+<td>Bind composition outputs to verification and materialization plans</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CAT-001</td>
+<td>Maintain a governed asset catalog</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CAT-002</td>
+<td>Store asset versions, compatibility metadata, verification evidence, upgrade policies, promotion status, and dependency lineage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CAT-003</td>
+<td>Separate experimental assets from promoted assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CAT-004</td>
+<td>Support catalog query, dependency traversal, and impact analysis</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CAT-005</td>
+<td>Block unverified or unauthorized promotion</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LAB-001</td>
+<td>Support isolated experimental capability engineering</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LAB-002</td>
+<td>Support contract-first asset development</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LAB-003</td>
+<td>Support provider adapter, domain profile, materializer, telemetry, verification, and upgrade-policy creation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LAB-004</td>
+<td>Support promotion from Experimental to Candidate to Verified to Promoted to Deprecated</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LAB-005</td>
+<td>Support reversible rejection and isolated telemetry</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DOM-001</td>
+<td>Support vertical specialization without creating separate factories</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DOM-002</td>
+<td>Define vocabulary, workflow models, compliance mappings, validation constraints, and telemetry semantics</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DOM-003</td>
+<td>Support immutable domain profile versions pinned by products/assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DOM-004</td>
+<td>Support provider overrides and migration rules</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DOM-005</td>
+<td>Support domain verification and upgrade validation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AGT-001</td>
+<td>Require AI agents to operate only through approved kernel/MCP workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AGT-002</td>
+<td>Prohibit direct repository, filesystem, registry, and promotion mutation by agents</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AGT-003</td>
+<td>Record all AI operations as auditable events</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AGT-004</td>
+<td>Require contract validation, verification gates, and human approval where policy requires</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AGT-005</td>
+<td>Support bounded execution, anti-pattern constraints, and deterministic replay</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MEM-001</td>
+<td>Preserve architectural intent, assumptions, invariants, tradeoffs, forbidden changes, and failure history</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MEM-002</td>
+<td>Inject relevant memory into agent planning contexts</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MEM-003</td>
+<td>Support approved patterns and anti-pattern constraints</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MEM-004</td>
+<td>Version architectural memory with assets and domain profiles</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-MEM-005</td>
+<td>Treat memory as governance evidence, not informal notes</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-VER-001</td>
+<td>Verify contracts, dependencies, providers, schemas, security, tenant isolation, telemetry, scaffold output, deployment readiness, upgrade safety, rollback safety, domain profiles, and hardness profiles</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-VER-002</td>
+<td>Remain proportional to operational risk</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-VER-003</td>
+<td>Avoid recursive validation explosion and governance paralysis</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-VER-004</td>
+<td>Produce durable verification evidence and waiver records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-VER-005</td>
+<td>Block promotion when required gates fail</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEC-001</td>
+<td>Enforce operator authentication and authorization</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEC-002</td>
+<td>Support secure secret management and configuration injection</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEC-003</td>
+<td>Support encrypted registry/operational storage and artifact integrity</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEC-004</td>
+<td>Support signed promotions and immutable audit records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEC-005</td>
+<td>Support policy enforcement, tenant isolation validation, and technical control mapping for sensitive profiles</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TEL-001</td>
+<td>Record lifecycle, operation, composition, verification, deployment, upgrade, rollback, promotion, and agent telemetry</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TEL-002</td>
+<td>Support structured event schemas and OpenTelemetry-compatible semantics</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TEL-003</td>
+<td>Support trace correlation across kernel operations and generated artifacts</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TEL-004</td>
+<td>Define retention, redaction, and sensitivity rules</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-TEL-005</td>
+<td>Link telemetry to operation records, lineage, snapshots, and verification evidence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-UPG-001</td>
+<td>Support planned upgrades with dry-run simulation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-UPG-002</td>
+<td>Create snapshots before mutation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-UPG-003</td>
+<td>Validate compatibility, migration, and rollback plans before apply</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-UPG-004</td>
+<td>Execute verification-gated upgrades and promotion</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-UPG-005</td>
+<td>Support rollback execution, restore validation, and rollback evidence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DAT-001</td>
+<td>Maintain registry/state for assets, versions, products, runs, snapshots, operations, verification evidence, promotions, rollbacks, and lineage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DAT-002</td>
+<td>Support immutable operation records and replayable histories</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DAT-003</td>
+<td>Support transaction boundaries for mutation workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DAT-004</td>
+<td>Support queryable read models for operator surfaces</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DAT-005</td>
+<td>Support backup, restore, and state integrity validation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-FILE-001</td>
+<td>Keep canonical asset definitions as file-based declarative assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-FILE-002</td>
+<td>Support Git workflows, semantic versioning, diffs, reproducible builds, provider portability, and rollback compatibility</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-FILE-003</td>
+<td>Store contracts, manifests, recipes, providers, materializers, verification profiles, telemetry schemas, prompts, policies, templates, and upgrade policies as governed assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-FILE-004</td>
+<td>Avoid storing canonical asset definitions in the operational database</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-FILE-005</td>
+<td>Support package registry and artifact store publication</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DB-001</td>
+<td>Store operational execution records, verification history, dependency graph intelligence, telemetry, upgrade lineage, rollback history, promotion history, execution logs, provider compatibility results, and analytics</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DB-002</td>
+<td>Support operational querying and indexed read models</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DB-003</td>
+<td>Avoid becoming the canonical asset definition system</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DB-004</td>
+<td>Support recursive dependency and impact queries</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DB-005</td>
+<td>Preserve derived operational intelligence from factory execution</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LIN-001</td>
+<td>Maintain immutable operational lineage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LIN-002</td>
+<td>Support dependency traversal and upgrade impact analysis</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LIN-003</td>
+<td>Support provider compatibility and rollback lineage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LIN-004</td>
+<td>Link generated artifacts to assets, versions, overlays, patches, materializers, verification evidence, and operation records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-LIN-005</td>
+<td>Support reproducibility audits</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DEP-001</td>
+<td>Maintain dependency graphs in operational storage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DEP-002</td>
+<td>Support recursive dependency queries, compatibility analysis, composition impact analysis, and provider dependency resolution</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DEP-003</td>
+<td>Block illegal, cyclic, and incompatible dependencies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DEP-004</td>
+<td>Support dependency-diff reporting across versions</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-DEP-005</td>
+<td>Support dependency evidence in verification reports</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ART-001</td>
+<td>Support immutable object storage for generated artifacts, logs, reports, snapshots, rollback archives, telemetry exports, and verification evidence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ART-002</td>
+<td>Support artifact promotion lineage and integrity checks</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ART-003</td>
+<td>Support rollback recovery from promoted artifacts and snapshots</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ART-004</td>
+<td>Support retention policies and access controls</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ART-005</td>
+<td>Support large artifact storage outside Git where appropriate</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-API-001</td>
+<td>Provide reusable API gateway capability packages</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-API-002</td>
+<td>Support API key management, rate limiting, tenant-aware quotas, webhook management, API analytics, API versioning, request governance, and access policies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-API-003</td>
+<td>Support api-gateway-core, api-key-manager, rate-limiter, webhook-platform, and api-analytics assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-API-004</td>
+<td>Treat API gateway capabilities as factory assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-API-005</td>
+<td>Verify API policies and tenant isolation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-EVT-001</td>
+<td>Provide reusable event bus, queue, dead-letter queue, schema registry, replay, and asynchronous orchestration capabilities</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-EVT-002</td>
+<td>Support event schemas and event replay policies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-EVT-003</td>
+<td>Support pub/sub and producer-consumer patterns</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-EVT-004</td>
+<td>Support failure recovery through DLQ and retry policies</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-EVT-005</td>
+<td>Verify event compatibility and replay safety</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-WKF-001</td>
+<td>Provide long-running workflow, approval flow, retry orchestration, state-machine, compensation, and saga capabilities</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-WKF-002</td>
+<td>Support workflow-engine, state-machine-engine, approval-workflows, and saga-engine assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-WKF-003</td>
+<td>Support human gates and operational approvals</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-WKF-004</td>
+<td>Support workflow telemetry and evidence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-WKF-005</td>
+<td>Verify workflow state transitions and compensation behavior</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OBS-001</td>
+<td>Provide reusable tracing, metrics, dashboards, alert routing, service map, and operational visibility capabilities</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OBS-002</td>
+<td>Support OpenTelemetry-compatible instrumentation</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OBS-003</td>
+<td>Support runtime topology and service health visibility</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OBS-004</td>
+<td>Support alert routing and evidence collection</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-OBS-005</td>
+<td>Support observability as both generated product capability and factory internal capability</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AI-001</td>
+<td>Provide reusable AI provider abstraction, prompt orchestration, memory injection, tool runtime, retrieval pipelines, and AI execution governance</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AI-002</td>
+<td>Support vector search and retrieval integration</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AI-003</td>
+<td>Support model/provider portability</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AI-004</td>
+<td>Support prompt/version/provenance records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-AI-005</td>
+<td>Verify AI capability boundaries and policy constraints</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH-001</td>
+<td>Provide reusable full-text search, indexing pipeline, vector search, tenant-aware search, relevance, and filtering abstractions</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH-002</td>
+<td>Support postgres, elastic/open search, and vector search providers</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH-003</td>
+<td>Support indexing-engine assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH-004</td>
+<td>Support search security and tenant boundaries</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-SEARCH-005</td>
+<td>Verify index schemas and rebuild/replay behavior</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-RT-001</td>
+<td>Provide reusable websocket, subscription, presence, live synchronization, and realtime event distribution capabilities</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-RT-002</td>
+<td>Support realtime-websocket, pubsub-core, presence-engine, and live-sync assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-RT-003</td>
+<td>Support tenant-aware realtime channels</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-RT-004</td>
+<td>Support backpressure and disconnection recovery</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-RT-005</td>
+<td>Verify subscription authorization and replay rules</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN-001</td>
+<td>Provide admin console, support tooling, impersonation, tenant repair, and operational override capabilities</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN-002</td>
+<td>Enforce high-assurance authorization and audit records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN-003</td>
+<td>Support safe operational repair workflows</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN-004</td>
+<td>Support break-glass and approval policies where required</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ADMIN-005</td>
+<td>Verify all privileged operations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CFG-001</td>
+<td>Provide centralized runtime configuration and secret lifecycle management</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CFG-002</td>
+<td>Support config inheritance, environment propagation, feature configuration, and runtime overrides</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CFG-003</td>
+<td>Support env-resolution and secrets-manager assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CFG-004</td>
+<td>Enforce secret redaction in telemetry and logs</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-CFG-005</td>
+<td>Verify configuration overlay resolution and secret injection boundaries</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-POL-001</td>
+<td>Provide runtime policy evaluation, policy-as-code, deployment policy enforcement, compliance policies, policy registry, and policy runtime assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-POL-002</td>
+<td>Bind policies to verification and runtime enforcement points</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-POL-003</td>
+<td>Support policy versioning and waivers</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-POL-004</td>
+<td>Support policy evidence in operation records</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-POL-005</td>
+<td>Verify policy effect before promotion</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ANL-001</td>
+<td>Provide event analytics, reporting, dashboards, tenant analytics, BI aggregation, and product/factory intelligence</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ANL-002</td>
+<td>Support analytics-core, reporting-engine, dashboard-builder, and tenant-analytics assets</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ANL-003</td>
+<td>Separate analytics read models from operational mutation paths</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ANL-004</td>
+<td>Support retention and privacy controls</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-ANL-005</td>
+<td>Verify analytics schemas and data lineage</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-NFR-001</td>
+<td>Support determinism, reproducibility, replayability, maintainability, extensibility, scalability, observability, recoverability, compatibility, audit integrity, bounded verification complexity, and operational cost control</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-NFR-002</td>
+<td>Support future runtime families without forking the kernel</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-NFR-003</td>
+<td>Support modular deployment and capability evolution</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-NFR-004</td>
+<td>Support performance budgets for composition, materialization, verification, and query operations</td>
+<td>merged</td>
+</tr>
+<tr>
+<td>SCAF-NFR-005</td>
+<td>Support architecture governance without overengineering or recursive control systems</td>
+<td>merged</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="5-requirement-to-verification-strategy">5. Requirement-to-Verification Strategy </h1>
+<table>
+<thead>
+<tr>
+<th>Requirement Domain</th>
+<th>Verification Method</th>
+<th>Evidence Artifact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SCAF-GEN</td>
+<td>Lifecycle scenario validation</td>
+<td>Operational validation report</td>
+</tr>
+<tr>
+<td>SCAF-ARC</td>
+<td>Architecture review + topology validation</td>
+<td>Architecture decision record + topology evidence</td>
+</tr>
+<tr>
+<td>SCAF-KRN</td>
+<td>Kernel API/unit/integration tests</td>
+<td>Kernel service test reports</td>
+</tr>
+<tr>
+<td>SCAF-OPS</td>
+<td>CLI/Web/MCP workflow tests</td>
+<td>Operator workflow evidence</td>
+</tr>
+<tr>
+<td>SCAF-ASSET / CON / MAN</td>
+<td>Schema and contract validation</td>
+<td>Asset contract verification report</td>
+</tr>
+<tr>
+<td>SCAF-PROV</td>
+<td>Provider compatibility tests</td>
+<td>Provider matrix and test result</td>
+</tr>
+<tr>
+<td>SCAF-MAT / OVR / TPL / PAT</td>
+<td>Determinism, diff, replay, and rollback tests</td>
+<td>Materialization evidence bundle</td>
+</tr>
+<tr>
+<td>SCAF-COMP / DEP</td>
+<td>Graph validation and impact analysis</td>
+<td>Composition plan and dependency report</td>
+</tr>
+<tr>
+<td>SCAF-LAB / CAT</td>
+<td>Promotion gate validation</td>
+<td>Promotion evidence package</td>
+</tr>
+<tr>
+<td>SCAF-DOM</td>
+<td>Domain profile migration and validation tests</td>
+<td>Domain profile verification report</td>
+</tr>
+<tr>
+<td>SCAF-AGT / MEM</td>
+<td>Agent constraint and replay tests</td>
+<td>AI operation provenance record</td>
+</tr>
+<tr>
+<td>SCAF-VER</td>
+<td>Gate execution tests</td>
+<td>Verification run evidence</td>
+</tr>
+<tr>
+<td>SCAF-SEC</td>
+<td>Security control validation</td>
+<td>Security verification report</td>
+</tr>
+<tr>
+<td>SCAF-TEL / OBS</td>
+<td>Telemetry schema and trace validation</td>
+<td>Telemetry conformance report</td>
+</tr>
+<tr>
+<td>SCAF-UPG</td>
+<td>Upgrade dry-run, migration, rollback tests</td>
+<td>Upgrade/rollback evidence bundle</td>
+</tr>
+<tr>
+<td>SCAF-DAT / DB / LIN</td>
+<td>State integrity and lineage query tests</td>
+<td>Data integrity and lineage report</td>
+</tr>
+<tr>
+<td>SCAF-ART</td>
+<td>Artifact immutability and recovery tests</td>
+<td>Artifact integrity report</td>
+</tr>
+<tr>
+<td>SCAF-API / EVT / WKF / AI / SEARCH / RT / ADMIN / CFG / POL / ANL</td>
+<td>Capability-specific contract tests</td>
+<td>Capability verification profile result</td>
+</tr>
+<tr>
+<td>SCAF-NFR</td>
+<td>Non-functional test suite</td>
+<td>NFR validation report</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="6-engineering-problem-and-pattern-traceability">6. Engineering Problem and Pattern Traceability </h1>
+<table>
+<thead>
+<tr>
+<th>Engineering Problem Extracted from Requirements</th>
+<th>Primary V6 Requirement Domains</th>
+<th>Pattern / Architectural Response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Operator and agent surfaces could mutate state inconsistently</td>
+<td>SCAF-ARC, SCAF-KRN, SCAF-OPS, SCAF-AGT</td>
+<td>Single Kernel, API Gateway-like Kernel API, Command pattern</td>
+</tr>
+<tr>
+<td>Reusable SaaS capabilities need portability</td>
+<td>SCAF-ASSET, SCAF-CON, SCAF-PROV, SCAF-PKG</td>
+<td>Package-centric architecture, Contract-first design, Adapter pattern</td>
+</tr>
+<tr>
+<td>Generated outputs can drift</td>
+<td>SCAF-MAT, SCAF-OVR, SCAF-TPL, SCAF-PAT</td>
+<td>Deterministic materializer, Overlay governance, Patch replay</td>
+</tr>
+<tr>
+<td>Verification can become unbounded</td>
+<td>SCAF-VER, SCAF-GOV, SCAF-NFR</td>
+<td>Risk-based verification, bounded gate catalog</td>
+</tr>
+<tr>
+<td>Operational history needs queryability without making DB canonical</td>
+<td>SCAF-FILE, SCAF-DB, SCAF-LIN</td>
+<td>Hybrid file + operational intelligence architecture</td>
+</tr>
+<tr>
+<td>Upgrades can break generated systems</td>
+<td>SCAF-UPG, SCAF-DEP, SCAF-ART</td>
+<td>Snapshot, dry-run, compatibility checks, rollback pattern</td>
+</tr>
+<tr>
+<td>AI can drift or bypass architecture</td>
+<td>SCAF-AGT, SCAF-MEM, SCAF-SEC</td>
+<td>Agent constraint model, human-in-the-loop, architectural memory</td>
+</tr>
+<tr>
+<td>SaaS capabilities are missing from platform baseline</td>
+<td>SCAF-API, SCAF-EVT, SCAF-WKF, SCAF-OBS, SCAF-AI, SCAF-SEARCH, SCAF-RT, SCAF-ADMIN, SCAF-CFG, SCAF-POL, SCAF-ANL</td>
+<td>Capability asset roadmap and reusable platform primitives</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="7-legacy-requirement-category-inventory">7. Legacy Requirement Category Inventory </h1>
+<p>The following category prefixes were imported from previous documents.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Prefix</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN</td>
+<td>General</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC</td>
+<td>Architecture</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN</td>
+<td>Factory Kernel</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB</td>
+<td>Innovation Lab</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP</td>
+<td>Components</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM</td>
+<td>Domain Profiles</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT</td>
+<td>AI Governance</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL</td>
+<td>Telemetry</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-OPS</td>
+<td>Operations</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI</td>
+<td>Operator Surfaces</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG</td>
+<td>Upgrade &amp; Rollback</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT</td>
+<td>Registry &amp; State</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR</td>
+<td>Non-Functional</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN</td>
+<td>General</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP</td>
+<td>Capability Assets</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG</td>
+<td>Package Management</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API</td>
+<td>API Infrastructure</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT</td>
+<td>Event Infrastructure</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI</td>
+<td>AI Infrastructure</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS</td>
+<td>Observability</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF</td>
+<td>Workflow Infrastructure</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-SEC</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET</td>
+<td>Factory Assets</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON</td>
+<td>Contracts</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN</td>
+<td>Manifests</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV</td>
+<td>Provider Adapters</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT</td>
+<td>Materializers</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE</td>
+<td>Telemetry</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG</td>
+<td>Upgrade Policies</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP</td>
+<td>Composition</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT</td>
+<td>Asset Catalog</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT</td>
+<td>Materializers</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR</td>
+<td>Overlays</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL</td>
+<td>Templates</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT</td>
+<td>Patches</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV</td>
+<td>Governance</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE</td>
+<td>File Assets</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB</td>
+<td>Operational Database</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN</td>
+<td>Lineage</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP</td>
+<td>Dependency Intelligence</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-OPS</td>
+<td>Operational Records</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART</td>
+<td>Artifact Storage</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV</td>
+<td>Innovation Lab</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="appendix-a--legacy-requirement-register-preserved">Appendix A — Legacy Requirement Register Preserved </h1>
+<p>The following table preserves all source requirement IDs and requirement statements extracted from the previously supplied SRD documents. Duplicate IDs across versions are intentionally preserved with their source document because some prefixes were reused across V3/V4/V5 with evolved meaning.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-001</td>
+<td>The platform shall operate as a software manufacturing system.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-002</td>
+<td>The platform shall support reusable software capability components.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-003</td>
+<td>The platform shall support deterministic product assembly.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-004</td>
+<td>The platform shall support auditability of all operations.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-005</td>
+<td>The platform shall support rollback-safe lifecycle execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-006</td>
+<td>The platform shall support CLI operation workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-007</td>
+<td>The platform shall support Web control plane workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-008</td>
+<td>The platform shall support AI-assisted workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-009</td>
+<td>The platform shall support snapshot-backed operations.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-GEN-010</td>
+<td>The platform shall support future runtime families.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-001</td>
+<td>The system shall implement a single-kernel architecture.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-002</td>
+<td>The kernel shall centralize lifecycle execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-003</td>
+<td>Operator surfaces shall not directly mutate products.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-004</td>
+<td>All product mutations shall pass through kernel orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-005</td>
+<td>The architecture shall support layered separation of concerns.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-006</td>
+<td>The architecture shall isolate Innovation Lab workflows from production assembly workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-007</td>
+<td>The architecture shall support immutable snapshots.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-008</td>
+<td>The architecture shall support versioned component catalogs.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-009</td>
+<td>The architecture shall support extensible provider adapters.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-ARC-010</td>
+<td>The architecture shall support domain profile specialization.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-001</td>
+<td>The kernel shall provide blueprint generation services.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-002</td>
+<td>The kernel shall validate blueprint structures.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-003</td>
+<td>The kernel shall compose components deterministically.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-004</td>
+<td>The kernel shall scaffold products from composition plans.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-005</td>
+<td>The kernel shall execute verification profiles.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-006</td>
+<td>The kernel shall manage promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-007</td>
+<td>The kernel shall maintain operation history.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-008</td>
+<td>The kernel shall support rollback operations.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-009</td>
+<td>The kernel shall generate operation records for every lifecycle event.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-010</td>
+<td>The kernel shall support dry-run execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-011</td>
+<td>The kernel shall support plan/apply execution modes.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-KRN-012</td>
+<td>The kernel shall reject invalid component graphs.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-001</td>
+<td>The Innovation Lab shall support capability experimentation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-002</td>
+<td>The Innovation Lab shall support contract-first component development.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-003</td>
+<td>The Innovation Lab shall support provider adapter creation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-004</td>
+<td>The Innovation Lab shall support materializer development.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-005</td>
+<td>The Innovation Lab shall support telemetry contract creation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-006</td>
+<td>The Innovation Lab shall support verification profile creation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-007</td>
+<td>The Innovation Lab shall support upgrade policy creation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-008</td>
+<td>The Innovation Lab shall support promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-009</td>
+<td>The Innovation Lab shall support experimental component states.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-LAB-010</td>
+<td>The Innovation Lab shall isolate experimental assets from promoted assets.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-001</td>
+<td>Components shall declare explicit contracts.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-002</td>
+<td>Components shall define allowed boundaries.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-003</td>
+<td>Components shall define extension points.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-004</td>
+<td>Components shall declare version identifiers.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-005</td>
+<td>Components shall support provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-006</td>
+<td>Components shall support dependency declaration.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-007</td>
+<td>Components shall support verification binding.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-008</td>
+<td>Components shall support telemetry binding.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-009</td>
+<td>Components shall support upgrade policies.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-CMP-010</td>
+<td>Components shall support rollback compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-001</td>
+<td>Domain profiles shall support vertical specialization.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-002</td>
+<td>Domain profiles shall define vocabulary sets.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-003</td>
+<td>Domain profiles shall define workflow models.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-004</td>
+<td>Domain profiles shall define compliance mappings.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-005</td>
+<td>Domain profiles shall support immutable versioning.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-006</td>
+<td>Products shall reference explicit domain profile versions.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-007</td>
+<td>Domain profiles shall support provider overrides.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-008</td>
+<td>Domain profiles shall support validation constraints.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-009</td>
+<td>Domain profiles shall support telemetry specialization.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DOM-010</td>
+<td>Domain profiles shall support upgrade migration rules.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-001</td>
+<td>AI agents shall operate through the kernel only.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-002</td>
+<td>AI agents shall not directly modify repositories.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-003</td>
+<td>AI operations shall be recorded as auditable events.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-004</td>
+<td>AI changes shall pass contract validation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-005</td>
+<td>AI changes shall pass verification gates.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-006</td>
+<td>AI changes shall support human approval workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-007</td>
+<td>AI context shall support architectural memory injection.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-008</td>
+<td>AI workflows shall support anti-pattern constraints.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-009</td>
+<td>AI workflows shall support bounded execution policies.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-AGT-010</td>
+<td>AI workflows shall support deterministic replay.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-001</td>
+<td>The system shall support contract verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-002</td>
+<td>The system shall support dependency verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-003</td>
+<td>The system shall support security verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-004</td>
+<td>The system shall support scaffold verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-005</td>
+<td>The system shall support telemetry verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-006</td>
+<td>The system shall support deployment verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-007</td>
+<td>The system shall support upgrade verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-008</td>
+<td>The system shall support rollback verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-009</td>
+<td>The system shall support domain profile verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-VER-010</td>
+<td>The system shall support hardness profile execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-001</td>
+<td>The system shall align with NIST SSDF principles.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-002</td>
+<td>The system shall support OWASP ASVS validation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-003</td>
+<td>The system shall enforce operator authorization.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-004</td>
+<td>The system shall enforce tenant isolation validation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-005</td>
+<td>The system shall support encrypted registry storage.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-006</td>
+<td>The system shall support audit log integrity.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-007</td>
+<td>The system shall support immutable operation records.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-008</td>
+<td>The system shall support signed component promotion.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-009</td>
+<td>The system shall support secure secret management.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-SEC-010</td>
+<td>The system shall reject unverified component promotion.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-001</td>
+<td>The system shall record lifecycle telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-002</td>
+<td>The system shall record operation telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-003</td>
+<td>The system shall record verification telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-004</td>
+<td>The system shall record upgrade telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-005</td>
+<td>The system shall record rollback telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-006</td>
+<td>The system shall support structured event schemas.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-007</td>
+<td>The system shall support OpenTelemetry-compatible semantics.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-008</td>
+<td>The system shall support component-level telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-009</td>
+<td>The system shall support agent activity telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-TEL-010</td>
+<td>The system shall support telemetry retention policies.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-001</td>
+<td>The system shall provide a CLI surface.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-002</td>
+<td>The system shall provide a web control plane.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-003</td>
+<td>The system shall support MCP orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-004</td>
+<td>Operator surfaces shall use shared kernel services.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-005</td>
+<td>Operator surfaces shall expose operation history.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-006</td>
+<td>Operator surfaces shall expose diff visibility.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-007</td>
+<td>Operator surfaces shall expose snapshot history.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-008</td>
+<td>Operator surfaces shall expose verification results.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-009</td>
+<td>Operator surfaces shall expose rollback actions.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UI-010</td>
+<td>Operator surfaces shall expose promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-001</td>
+<td>The system shall support planned upgrades.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-002</td>
+<td>The system shall create snapshots before mutation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-003</td>
+<td>The system shall support dry-run upgrade simulation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-004</td>
+<td>The system shall support rollback-safe upgrades.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-005</td>
+<td>The system shall support verification-gated upgrades.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-006</td>
+<td>The system shall support migration validation.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-007</td>
+<td>The system shall support component compatibility checks.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-008</td>
+<td>The system shall support rollback execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-009</td>
+<td>The system shall support rollback verification.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-UPG-010</td>
+<td>The system shall support snapshot restoration.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-001</td>
+<td>The system shall maintain a component registry.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-002</td>
+<td>The system shall maintain product snapshots.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-003</td>
+<td>The system shall maintain operation records.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-004</td>
+<td>The system shall maintain verification records.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-005</td>
+<td>The system shall maintain promotion history.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-006</td>
+<td>The system shall maintain rollback history.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-007</td>
+<td>The system shall support immutable registry identifiers.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-008</td>
+<td>The system shall support historical replay.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-009</td>
+<td>The system shall support lineage tracking.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-DAT-010</td>
+<td>The system shall support state recovery.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-001</td>
+<td>The system shall support deterministic execution.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-002</td>
+<td>The system shall support replayable operations.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-003</td>
+<td>The system shall support horizontal scalability.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-004</td>
+<td>The system shall support extensibility.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-005</td>
+<td>The system shall support maintainability.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-006</td>
+<td>The system shall support observability.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-007</td>
+<td>The system shall support recoverability.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-008</td>
+<td>The system shall support modular deployment.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-009</td>
+<td>The system shall support long-term version compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>SRD-NFR-010</td>
+<td>The system shall support high audit integrity.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN-001</td>
+<td>The platform shall manufacture reusable SaaS capability assets.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN-002</td>
+<td>The platform shall support package-centric architecture.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN-003</td>
+<td>The platform shall support reusable infrastructure primitives.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN-004</td>
+<td>The platform shall support capability composition.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-GEN-005</td>
+<td>The platform shall support provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-001</td>
+<td>Capability assets shall define explicit contracts.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-002</td>
+<td>Capability assets shall define APIs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-003</td>
+<td>Capability assets shall define event schemas.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-004</td>
+<td>Capability assets shall define telemetry contracts.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-005</td>
+<td>Capability assets shall define upgrade policies.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-006</td>
+<td>Capability assets shall define rollback compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-007</td>
+<td>Capability assets shall support standalone usage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-CAP-008</td>
+<td>Capability assets shall support composability.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-001</td>
+<td>Packages shall support semantic versioning.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-002</td>
+<td>Packages shall support provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-003</td>
+<td>Packages shall support dependency graphs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-004</td>
+<td>Packages shall support upgrade validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-005</td>
+<td>Packages shall support rollback safety.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-PKG-006</td>
+<td>Packages shall support telemetry integration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API-001</td>
+<td>The platform shall support API gateway capabilities.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API-002</td>
+<td>The platform shall support API key management.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API-003</td>
+<td>The platform shall support rate limiting.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API-004</td>
+<td>The platform shall support webhook orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-API-005</td>
+<td>The platform shall support API analytics.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT-001</td>
+<td>The platform shall support event buses.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT-002</td>
+<td>The platform shall support dead-letter queues.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT-003</td>
+<td>The platform shall support event replay.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT-004</td>
+<td>The platform shall support event schemas.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-EVT-005</td>
+<td>The platform shall support asynchronous orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF-001</td>
+<td>The platform shall support long-running workflows.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF-002</td>
+<td>The platform shall support approval workflows.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF-003</td>
+<td>The platform shall support saga orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF-004</td>
+<td>The platform shall support state-machine execution.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-WKF-005</td>
+<td>The platform shall support retry orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS-001</td>
+<td>The platform shall support distributed tracing.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS-002</td>
+<td>The platform shall support metrics aggregation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS-003</td>
+<td>The platform shall support service maps.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS-004</td>
+<td>The platform shall support runtime dashboards.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-OBS-005</td>
+<td>The platform shall support alert routing.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI-001</td>
+<td>The platform shall support AI provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI-002</td>
+<td>The platform shall support prompt orchestration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI-003</td>
+<td>The platform shall support retrieval systems.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI-004</td>
+<td>The platform shall support AI memory injection.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>SCAF-AI-005</td>
+<td>The platform shall support AI execution governance.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-001</td>
+<td>Factory assets shall be reusable capability packages.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-002</td>
+<td>Factory assets shall support standalone usage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-003</td>
+<td>Factory assets shall support composability.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-004</td>
+<td>Factory assets shall support semantic versioning.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-005</td>
+<td>Factory assets shall support dependency resolution.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-006</td>
+<td>Factory assets shall support upgrade safety.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-ASSET-007</td>
+<td>Factory assets shall support rollback compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON-001</td>
+<td>Assets shall define explicit contracts.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON-002</td>
+<td>Contracts shall define public APIs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON-003</td>
+<td>Contracts shall define event schemas.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON-004</td>
+<td>Contracts shall define provider compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CON-005</td>
+<td>Contracts shall support version negotiation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN-001</td>
+<td>Assets shall define manifests.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN-002</td>
+<td>Manifests shall define dependency graphs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN-003</td>
+<td>Manifests shall define provider bindings.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN-004</td>
+<td>Manifests shall define configuration overlays.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAN-005</td>
+<td>Manifests shall support composition metadata.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV-001</td>
+<td>Assets shall support provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV-002</td>
+<td>Assets shall support interchangeable providers.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV-003</td>
+<td>Providers shall define compatibility matrices.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV-004</td>
+<td>Providers shall support upgrade validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-PROV-005</td>
+<td>Providers shall support runtime configuration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT-001</td>
+<td>Assets shall define materializers.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT-002</td>
+<td>Materializers shall generate runtime artifacts.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT-003</td>
+<td>Materializers shall support environment overlays.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT-004</td>
+<td>Materializers shall support deterministic generation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-MAT-005</td>
+<td>Materializers shall support rollback safety.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER-001</td>
+<td>Assets shall define verification profiles.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER-002</td>
+<td>Verification profiles shall support provider validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER-003</td>
+<td>Verification profiles shall support dependency validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER-004</td>
+<td>Verification profiles shall support upgrade validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-VER-005</td>
+<td>Verification profiles shall support rollback validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE-001</td>
+<td>Assets shall define telemetry contracts.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE-002</td>
+<td>Telemetry contracts shall define structured events.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE-003</td>
+<td>Telemetry contracts shall define metrics schemas.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE-004</td>
+<td>Telemetry contracts shall support trace correlation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-TELE-005</td>
+<td>Telemetry contracts shall support operational evidence collection.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG-001</td>
+<td>Assets shall define upgrade policies.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG-002</td>
+<td>Upgrade policies shall define migration paths.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG-003</td>
+<td>Upgrade policies shall define compatibility rules.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG-004</td>
+<td>Upgrade policies shall define rollback procedures.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-UPG-005</td>
+<td>Upgrade policies shall define deprecation policies.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP-001</td>
+<td>Blueprints shall compose factory assets.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP-002</td>
+<td>The kernel shall resolve provider bindings.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP-003</td>
+<td>The composition engine shall resolve dependency graphs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP-004</td>
+<td>Composition shall support policy overlays.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-COMP-005</td>
+<td>Composition shall support environment overlays.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT-001</td>
+<td>The platform shall maintain a governed asset catalog.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT-002</td>
+<td>The asset catalog shall store verification evidence.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT-003</td>
+<td>The asset catalog shall store compatibility metadata.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT-004</td>
+<td>The asset catalog shall store upgrade policies.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>SCAF-CAT-005</td>
+<td>The asset catalog shall support dependency lineage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-001</td>
+<td>Materializers shall support deterministic generation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-002</td>
+<td>Materializers shall support reproducible outputs.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-003</td>
+<td>Materializers shall define ownership metadata.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-004</td>
+<td>Materializers shall support provider compatibility validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-005</td>
+<td>Materializers shall support rollback-safe generation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-006</td>
+<td>Materializers shall support traceable artifact generation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-MAT-007</td>
+<td>Materializers shall avoid uncontrolled runtime mutation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR-001</td>
+<td>Overlays shall support environment-scoped configuration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR-002</td>
+<td>Overlays shall remain reversible.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR-003</td>
+<td>Overlays shall support lineage tracking.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR-004</td>
+<td>Overlays shall avoid recursive inheritance chains.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-OVR-005</td>
+<td>Overlays shall support deterministic replay.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL-001</td>
+<td>Templates shall define owning capability assets.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL-002</td>
+<td>Templates shall define compatible providers.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL-003</td>
+<td>Templates shall define supported environments.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL-004</td>
+<td>Templates shall support semantic version compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-TPL-005</td>
+<td>Templates shall support upgrade compatibility validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT-001</td>
+<td>Patches shall support reversibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT-002</td>
+<td>Patches shall support immutable history tracking.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT-003</td>
+<td>Patches shall support deterministic replay.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT-004</td>
+<td>Patches shall support upgrade compatibility validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-PAT-005</td>
+<td>Patches shall support diff visibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-001</td>
+<td>Verification shall remain proportional to operational risk.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-002</td>
+<td>Verification shall prioritize contract integrity validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-003</td>
+<td>Verification shall prioritize provider compatibility validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-004</td>
+<td>Verification shall prioritize dependency integrity validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-005</td>
+<td>Verification shall support upgrade safety validation.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-006</td>
+<td>Verification systems shall avoid recursive validation explosion.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-VER-007</td>
+<td>Verification systems shall avoid excessive governance layering.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV-001</td>
+<td>The factory shall maintain deterministic generation governance.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV-002</td>
+<td>The factory shall maintain immutable operational lineage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV-003</td>
+<td>The factory shall support reproducible builds.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV-004</td>
+<td>The factory shall support transparent diff visibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>SCAF-GOV-005</td>
+<td>The factory shall avoid uncontrolled generation entropy.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-001</td>
+<td>Factory assets shall remain file-based declarative assets.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-002</td>
+<td>File assets shall support semantic versioning.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-003</td>
+<td>File assets shall support diff visibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-004</td>
+<td>File assets shall support reproducible builds.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-005</td>
+<td>File assets shall support provider portability.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-006</td>
+<td>File assets shall support Git-based workflows.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-FILE-007</td>
+<td>File assets shall support rollback compatibility.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-001</td>
+<td>The platform shall maintain operational execution records in a database.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-002</td>
+<td>The platform shall maintain verification history records.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-003</td>
+<td>The platform shall maintain dependency graph intelligence.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-004</td>
+<td>The platform shall maintain operational telemetry records.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-005</td>
+<td>The platform shall maintain upgrade lineage records.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-006</td>
+<td>The platform shall support operational querying.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DB-007</td>
+<td>The platform shall avoid storing canonical asset definitions in the database.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN-001</td>
+<td>The platform shall maintain immutable operational lineage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN-002</td>
+<td>The platform shall support dependency traversal.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN-003</td>
+<td>The platform shall support upgrade impact analysis.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN-004</td>
+<td>The platform shall support provider compatibility lineage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-LIN-005</td>
+<td>The platform shall support rollback lineage tracking.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP-001</td>
+<td>The platform shall maintain dependency graphs in operational storage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP-002</td>
+<td>The platform shall support recursive dependency queries.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP-003</td>
+<td>The platform shall support compatibility analysis.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP-004</td>
+<td>The platform shall support composition impact analysis.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-DEP-005</td>
+<td>The platform shall support provider dependency resolution.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART-001</td>
+<td>Large artifacts shall support object storage integration.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART-002</td>
+<td>Generated artifacts shall support immutable storage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART-003</td>
+<td>Artifact storage shall support promotion lineage.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART-004</td>
+<td>Artifact storage shall support verification evidence retention.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-ART-005</td>
+<td>Artifact storage shall support rollback recovery.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV-001</td>
+<td>The platform shall support isolated experimental capability assets.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV-002</td>
+<td>Experimental assets shall support controlled verification.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV-003</td>
+<td>Experimental assets shall support promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV-004</td>
+<td>Experimental assets shall support isolated telemetry.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>SCAF-INNOV-005</td>
+<td>Experimental assets shall support reversible rejection.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="appendix-b--baseline-closure-rules">Appendix B — Baseline Closure Rules </h1>
+<ol>
+<li>No legacy requirement may be deleted from the V6 baseline without a supersession note.</li>
+<li>Every V6 canonical requirement shall map to at least one TSD implementation section.</li>
+<li>Every TSD implementation section shall map to at least one verification artifact.</li>
+<li>Duplicate legacy IDs shall be resolved by source document and context, not by blind string matching.</li>
+<li>Capability backlog items are formal V6 requirements, not optional notes.</li>
+<li>Alignment review findings are accepted as V6 remediation requirements.</li>
+</ol>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

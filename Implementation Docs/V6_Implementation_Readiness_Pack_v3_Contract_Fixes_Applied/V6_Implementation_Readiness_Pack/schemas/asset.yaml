@@ -1,0 +1,80 @@
+schemaVersion: scaf.asset.v1
+asset:
+  id: auth-core
+  name: Authentication Core
+  version: 1.0.0
+  status: experimental
+  category: foundation
+  description: Reusable authentication capability asset.
+  owner: platform-team
+
+source:
+  gitRepo: git@example.com:factory-assets/auth-core.git
+  gitRef: main
+  filePath: factory-assets/auth-core/asset.yaml
+  contentHash: sha256:REPLACE_ME
+
+lifecycle:
+  stage: experimental
+  promotionPolicy: verification-required
+  deprecationPolicy: semver-major-only
+
+boundaries:
+  owns:
+    - authentication
+    - session-management
+  doesNotOwn:
+    - tenant-lifecycle
+    - billing
+    - authorization-policy
+  extensionPoints:
+    - provider-auth
+    - session-store
+    - login-ui
+
+compatibility:
+  semver: true
+  minFactoryVersion: 0.1.0
+  supportedRuntimes:
+    - nextjs
+    - go-api
+
+requiredArtifacts:
+  contracts:
+    - contracts/contract.yaml
+  manifests:
+    - manifests/manifest.yaml
+  providers:
+    - providers/clerk.provider.yaml
+    - providers/auth0.provider.yaml
+  materializers:
+    - materializers/nextjs.materializer.yaml
+    - materializers/go.materializer.yaml
+  overlays:
+    - overlays/base.yaml
+    - overlays/provider.clerk.yaml
+    - overlays/environment.production.yaml
+    - overlays/policy.default.yaml
+  telemetry:
+    - telemetry/telemetry.yaml
+  verification:
+    - verification/verification.yaml
+  recipes:
+    - recipes/default.recipe.yaml
+  upgradePolicies:
+    - upgrade-policies/upgrade.yaml
+  templates:
+    - templates/template.yaml
+  patches:
+    - patches/patch.yaml
+
+optionalArtifacts:
+  patches: required
+  templates: required
+  upgradePolicies: required
+
+governance:
+  immutableAfterPromotion: true
+  requiresPromotionRecord: true
+  requiresVerificationEvidence: true
+  requiresOperationRecord: true

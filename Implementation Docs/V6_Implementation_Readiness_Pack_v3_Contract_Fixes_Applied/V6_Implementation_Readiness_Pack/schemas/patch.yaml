@@ -1,0 +1,57 @@
+schemaVersion: scaf.patch.v1
+patch:
+  id: auth-core-session-cookie-update
+  asset: auth-core
+  version: 1.0.0
+  description: Update generated session cookie configuration.
+  type: generated-artifact-patch
+
+source:
+  gitRepo: git@example.com:factory-assets/auth-core.git
+  gitRef: main
+  filePath: factory-assets/auth-core/patches/patch.yaml
+  contentHash: sha256:REPLACE_ME
+
+applicability:
+  assetVersions:
+    - ">=1.0.0 <2.0.0"
+  providers:
+    - clerk
+    - auth0
+  runtimes:
+    - nextjs
+  environments:
+    - production
+
+operations:
+  - id: update-cookie-security
+    op: replace
+    target: src/auth/session.ts
+    selector: session.cookie.secure
+    value: true
+
+reversibility:
+  supported: true
+  reverseOperations:
+    - id: revert-cookie-security
+      op: replace
+      target: src/auth/session.ts
+      selector: session.cookie.secure
+      value: false
+
+governance:
+  deterministicReplay: true
+  immutableHistoryRequired: true
+  diffVisibilityRequired: true
+  upgradeCompatibilityRequired: true
+  rollbackCompatibilityRequired: true
+  executionRecordLocation: database
+  evidenceLocation: object-storage
+
+verification:
+  requiredGates:
+    - schema-validation
+    - deterministic-generation
+    - upgrade-safety
+    - rollback-safety
+    - lineage-completeness

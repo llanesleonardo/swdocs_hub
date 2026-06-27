@@ -1,0 +1,914 @@
+<!DOCTYPE html><html><head>
+      <title>saas_factory_srd</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.26-universal\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="system-requirements-document-srd">System Requirements Document (SRD) </h1>
+<h1 id="cli-first-saas-factory-platform">CLI-First SaaS Factory Platform </h1>
+<p>Document ID: SRD-SF-001<br>
+Version: 1.0.0<br>
+Status: Draft</p>
+<hr>
+<h1 id="1-purpose">1. Purpose </h1>
+<p>This System Requirements Document (SRD) defines the system-level requirements for the CLI‑First SaaS Factory Platform.</p>
+<p>The SRD establishes:</p>
+<ul>
+<li>functional requirements</li>
+<li>architectural requirements</li>
+<li>operational requirements</li>
+<li>governance requirements</li>
+<li>verification requirements</li>
+<li>AI governance requirements</li>
+<li>domain profile requirements</li>
+<li>upgrade and rollback requirements</li>
+<li>telemetry requirements</li>
+<li>security requirements</li>
+<li>non-functional requirements</li>
+</ul>
+<p>The SRD supports:</p>
+<ul>
+<li>systems engineering traceability</li>
+<li>V‑Model verification alignment</li>
+<li>implementation planning</li>
+<li>architecture governance</li>
+<li>lifecycle management</li>
+</ul>
+<hr>
+<h1 id="2-scope">2. Scope </h1>
+<p>The SaaS Factory Platform shall operate as a governed software manufacturing system capable of:</p>
+<ul>
+<li>composing products from reusable components</li>
+<li>generating deterministic scaffolds</li>
+<li>managing component evolution</li>
+<li>governing AI-assisted engineering</li>
+<li>enforcing verification pipelines</li>
+<li>promoting verified components</li>
+<li>supporting rollback-safe lifecycle execution</li>
+<li>maintaining auditable operational history</li>
+</ul>
+<hr>
+<h1 id="3-requirement-categories">3. Requirement Categories </h1>
+<table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Category</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-GEN</td>
+<td>General</td>
+</tr>
+<tr>
+<td>SRD-ARC</td>
+<td>Architecture</td>
+</tr>
+<tr>
+<td>SRD-KRN</td>
+<td>Factory Kernel</td>
+</tr>
+<tr>
+<td>SRD-LAB</td>
+<td>Innovation Lab</td>
+</tr>
+<tr>
+<td>SRD-CMP</td>
+<td>Components</td>
+</tr>
+<tr>
+<td>SRD-DOM</td>
+<td>Domain Profiles</td>
+</tr>
+<tr>
+<td>SRD-AGT</td>
+<td>AI Governance</td>
+</tr>
+<tr>
+<td>SRD-VER</td>
+<td>Verification</td>
+</tr>
+<tr>
+<td>SRD-SEC</td>
+<td>Security</td>
+</tr>
+<tr>
+<td>SRD-TEL</td>
+<td>Telemetry</td>
+</tr>
+<tr>
+<td>SRD-OPS</td>
+<td>Operations</td>
+</tr>
+<tr>
+<td>SRD-UI</td>
+<td>Operator Surfaces</td>
+</tr>
+<tr>
+<td>SRD-UPG</td>
+<td>Upgrade &amp; Rollback</td>
+</tr>
+<tr>
+<td>SRD-DAT</td>
+<td>Registry &amp; State</td>
+</tr>
+<tr>
+<td>SRD-NFR</td>
+<td>Non-Functional</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="4-general-requirements">4. General Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-GEN-001</td>
+<td>The platform shall operate as a software manufacturing system.</td>
+</tr>
+<tr>
+<td>SRD-GEN-002</td>
+<td>The platform shall support reusable software capability components.</td>
+</tr>
+<tr>
+<td>SRD-GEN-003</td>
+<td>The platform shall support deterministic product assembly.</td>
+</tr>
+<tr>
+<td>SRD-GEN-004</td>
+<td>The platform shall support auditability of all operations.</td>
+</tr>
+<tr>
+<td>SRD-GEN-005</td>
+<td>The platform shall support rollback-safe lifecycle execution.</td>
+</tr>
+<tr>
+<td>SRD-GEN-006</td>
+<td>The platform shall support CLI operation workflows.</td>
+</tr>
+<tr>
+<td>SRD-GEN-007</td>
+<td>The platform shall support Web control plane workflows.</td>
+</tr>
+<tr>
+<td>SRD-GEN-008</td>
+<td>The platform shall support AI-assisted workflows.</td>
+</tr>
+<tr>
+<td>SRD-GEN-009</td>
+<td>The platform shall support snapshot-backed operations.</td>
+</tr>
+<tr>
+<td>SRD-GEN-010</td>
+<td>The platform shall support future runtime families.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="5-architecture-requirements">5. Architecture Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-ARC-001</td>
+<td>The system shall implement a single-kernel architecture.</td>
+</tr>
+<tr>
+<td>SRD-ARC-002</td>
+<td>The kernel shall centralize lifecycle execution.</td>
+</tr>
+<tr>
+<td>SRD-ARC-003</td>
+<td>Operator surfaces shall not directly mutate products.</td>
+</tr>
+<tr>
+<td>SRD-ARC-004</td>
+<td>All product mutations shall pass through kernel orchestration.</td>
+</tr>
+<tr>
+<td>SRD-ARC-005</td>
+<td>The architecture shall support layered separation of concerns.</td>
+</tr>
+<tr>
+<td>SRD-ARC-006</td>
+<td>The architecture shall isolate Innovation Lab workflows from production assembly workflows.</td>
+</tr>
+<tr>
+<td>SRD-ARC-007</td>
+<td>The architecture shall support immutable snapshots.</td>
+</tr>
+<tr>
+<td>SRD-ARC-008</td>
+<td>The architecture shall support versioned component catalogs.</td>
+</tr>
+<tr>
+<td>SRD-ARC-009</td>
+<td>The architecture shall support extensible provider adapters.</td>
+</tr>
+<tr>
+<td>SRD-ARC-010</td>
+<td>The architecture shall support domain profile specialization.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="6-factory-kernel-requirements">6. Factory Kernel Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-KRN-001</td>
+<td>The kernel shall provide blueprint generation services.</td>
+</tr>
+<tr>
+<td>SRD-KRN-002</td>
+<td>The kernel shall validate blueprint structures.</td>
+</tr>
+<tr>
+<td>SRD-KRN-003</td>
+<td>The kernel shall compose components deterministically.</td>
+</tr>
+<tr>
+<td>SRD-KRN-004</td>
+<td>The kernel shall scaffold products from composition plans.</td>
+</tr>
+<tr>
+<td>SRD-KRN-005</td>
+<td>The kernel shall execute verification profiles.</td>
+</tr>
+<tr>
+<td>SRD-KRN-006</td>
+<td>The kernel shall manage promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-KRN-007</td>
+<td>The kernel shall maintain operation history.</td>
+</tr>
+<tr>
+<td>SRD-KRN-008</td>
+<td>The kernel shall support rollback operations.</td>
+</tr>
+<tr>
+<td>SRD-KRN-009</td>
+<td>The kernel shall generate operation records for every lifecycle event.</td>
+</tr>
+<tr>
+<td>SRD-KRN-010</td>
+<td>The kernel shall support dry-run execution.</td>
+</tr>
+<tr>
+<td>SRD-KRN-011</td>
+<td>The kernel shall support plan/apply execution modes.</td>
+</tr>
+<tr>
+<td>SRD-KRN-012</td>
+<td>The kernel shall reject invalid component graphs.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="7-innovation-lab-requirements">7. Innovation Lab Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-LAB-001</td>
+<td>The Innovation Lab shall support capability experimentation.</td>
+</tr>
+<tr>
+<td>SRD-LAB-002</td>
+<td>The Innovation Lab shall support contract-first component development.</td>
+</tr>
+<tr>
+<td>SRD-LAB-003</td>
+<td>The Innovation Lab shall support provider adapter creation.</td>
+</tr>
+<tr>
+<td>SRD-LAB-004</td>
+<td>The Innovation Lab shall support materializer development.</td>
+</tr>
+<tr>
+<td>SRD-LAB-005</td>
+<td>The Innovation Lab shall support telemetry contract creation.</td>
+</tr>
+<tr>
+<td>SRD-LAB-006</td>
+<td>The Innovation Lab shall support verification profile creation.</td>
+</tr>
+<tr>
+<td>SRD-LAB-007</td>
+<td>The Innovation Lab shall support upgrade policy creation.</td>
+</tr>
+<tr>
+<td>SRD-LAB-008</td>
+<td>The Innovation Lab shall support promotion workflows.</td>
+</tr>
+<tr>
+<td>SRD-LAB-009</td>
+<td>The Innovation Lab shall support experimental component states.</td>
+</tr>
+<tr>
+<td>SRD-LAB-010</td>
+<td>The Innovation Lab shall isolate experimental assets from promoted assets.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="8-component-requirements">8. Component Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-CMP-001</td>
+<td>Components shall declare explicit contracts.</td>
+</tr>
+<tr>
+<td>SRD-CMP-002</td>
+<td>Components shall define allowed boundaries.</td>
+</tr>
+<tr>
+<td>SRD-CMP-003</td>
+<td>Components shall define extension points.</td>
+</tr>
+<tr>
+<td>SRD-CMP-004</td>
+<td>Components shall declare version identifiers.</td>
+</tr>
+<tr>
+<td>SRD-CMP-005</td>
+<td>Components shall support provider abstraction.</td>
+</tr>
+<tr>
+<td>SRD-CMP-006</td>
+<td>Components shall support dependency declaration.</td>
+</tr>
+<tr>
+<td>SRD-CMP-007</td>
+<td>Components shall support verification binding.</td>
+</tr>
+<tr>
+<td>SRD-CMP-008</td>
+<td>Components shall support telemetry binding.</td>
+</tr>
+<tr>
+<td>SRD-CMP-009</td>
+<td>Components shall support upgrade policies.</td>
+</tr>
+<tr>
+<td>SRD-CMP-010</td>
+<td>Components shall support rollback compatibility.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="9-domain-profile-requirements">9. Domain Profile Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-DOM-001</td>
+<td>Domain profiles shall support vertical specialization.</td>
+</tr>
+<tr>
+<td>SRD-DOM-002</td>
+<td>Domain profiles shall define vocabulary sets.</td>
+</tr>
+<tr>
+<td>SRD-DOM-003</td>
+<td>Domain profiles shall define workflow models.</td>
+</tr>
+<tr>
+<td>SRD-DOM-004</td>
+<td>Domain profiles shall define compliance mappings.</td>
+</tr>
+<tr>
+<td>SRD-DOM-005</td>
+<td>Domain profiles shall support immutable versioning.</td>
+</tr>
+<tr>
+<td>SRD-DOM-006</td>
+<td>Products shall reference explicit domain profile versions.</td>
+</tr>
+<tr>
+<td>SRD-DOM-007</td>
+<td>Domain profiles shall support provider overrides.</td>
+</tr>
+<tr>
+<td>SRD-DOM-008</td>
+<td>Domain profiles shall support validation constraints.</td>
+</tr>
+<tr>
+<td>SRD-DOM-009</td>
+<td>Domain profiles shall support telemetry specialization.</td>
+</tr>
+<tr>
+<td>SRD-DOM-010</td>
+<td>Domain profiles shall support upgrade migration rules.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="10-ai-governance-requirements">10. AI Governance Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-AGT-001</td>
+<td>AI agents shall operate through the kernel only.</td>
+</tr>
+<tr>
+<td>SRD-AGT-002</td>
+<td>AI agents shall not directly modify repositories.</td>
+</tr>
+<tr>
+<td>SRD-AGT-003</td>
+<td>AI operations shall be recorded as auditable events.</td>
+</tr>
+<tr>
+<td>SRD-AGT-004</td>
+<td>AI changes shall pass contract validation.</td>
+</tr>
+<tr>
+<td>SRD-AGT-005</td>
+<td>AI changes shall pass verification gates.</td>
+</tr>
+<tr>
+<td>SRD-AGT-006</td>
+<td>AI changes shall support human approval workflows.</td>
+</tr>
+<tr>
+<td>SRD-AGT-007</td>
+<td>AI context shall support architectural memory injection.</td>
+</tr>
+<tr>
+<td>SRD-AGT-008</td>
+<td>AI workflows shall support anti-pattern constraints.</td>
+</tr>
+<tr>
+<td>SRD-AGT-009</td>
+<td>AI workflows shall support bounded execution policies.</td>
+</tr>
+<tr>
+<td>SRD-AGT-010</td>
+<td>AI workflows shall support deterministic replay.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="11-verification-requirements">11. Verification Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-VER-001</td>
+<td>The system shall support contract verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-002</td>
+<td>The system shall support dependency verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-003</td>
+<td>The system shall support security verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-004</td>
+<td>The system shall support scaffold verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-005</td>
+<td>The system shall support telemetry verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-006</td>
+<td>The system shall support deployment verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-007</td>
+<td>The system shall support upgrade verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-008</td>
+<td>The system shall support rollback verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-009</td>
+<td>The system shall support domain profile verification.</td>
+</tr>
+<tr>
+<td>SRD-VER-010</td>
+<td>The system shall support hardness profile execution.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="12-security-requirements">12. Security Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-SEC-001</td>
+<td>The system shall align with NIST SSDF principles.</td>
+</tr>
+<tr>
+<td>SRD-SEC-002</td>
+<td>The system shall support OWASP ASVS validation.</td>
+</tr>
+<tr>
+<td>SRD-SEC-003</td>
+<td>The system shall enforce operator authorization.</td>
+</tr>
+<tr>
+<td>SRD-SEC-004</td>
+<td>The system shall enforce tenant isolation validation.</td>
+</tr>
+<tr>
+<td>SRD-SEC-005</td>
+<td>The system shall support encrypted registry storage.</td>
+</tr>
+<tr>
+<td>SRD-SEC-006</td>
+<td>The system shall support audit log integrity.</td>
+</tr>
+<tr>
+<td>SRD-SEC-007</td>
+<td>The system shall support immutable operation records.</td>
+</tr>
+<tr>
+<td>SRD-SEC-008</td>
+<td>The system shall support signed component promotion.</td>
+</tr>
+<tr>
+<td>SRD-SEC-009</td>
+<td>The system shall support secure secret management.</td>
+</tr>
+<tr>
+<td>SRD-SEC-010</td>
+<td>The system shall reject unverified component promotion.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="13-telemetry-requirements">13. Telemetry Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-TEL-001</td>
+<td>The system shall record lifecycle telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-002</td>
+<td>The system shall record operation telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-003</td>
+<td>The system shall record verification telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-004</td>
+<td>The system shall record upgrade telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-005</td>
+<td>The system shall record rollback telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-006</td>
+<td>The system shall support structured event schemas.</td>
+</tr>
+<tr>
+<td>SRD-TEL-007</td>
+<td>The system shall support OpenTelemetry-compatible semantics.</td>
+</tr>
+<tr>
+<td>SRD-TEL-008</td>
+<td>The system shall support component-level telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-009</td>
+<td>The system shall support agent activity telemetry.</td>
+</tr>
+<tr>
+<td>SRD-TEL-010</td>
+<td>The system shall support telemetry retention policies.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="14-operator-surface-requirements">14. Operator Surface Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-UI-001</td>
+<td>The system shall provide a CLI surface.</td>
+</tr>
+<tr>
+<td>SRD-UI-002</td>
+<td>The system shall provide a web control plane.</td>
+</tr>
+<tr>
+<td>SRD-UI-003</td>
+<td>The system shall support MCP orchestration.</td>
+</tr>
+<tr>
+<td>SRD-UI-004</td>
+<td>Operator surfaces shall use shared kernel services.</td>
+</tr>
+<tr>
+<td>SRD-UI-005</td>
+<td>Operator surfaces shall expose operation history.</td>
+</tr>
+<tr>
+<td>SRD-UI-006</td>
+<td>Operator surfaces shall expose diff visibility.</td>
+</tr>
+<tr>
+<td>SRD-UI-007</td>
+<td>Operator surfaces shall expose snapshot history.</td>
+</tr>
+<tr>
+<td>SRD-UI-008</td>
+<td>Operator surfaces shall expose verification results.</td>
+</tr>
+<tr>
+<td>SRD-UI-009</td>
+<td>Operator surfaces shall expose rollback actions.</td>
+</tr>
+<tr>
+<td>SRD-UI-010</td>
+<td>Operator surfaces shall expose promotion workflows.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="15-upgrade--rollback-requirements">15. Upgrade &amp; Rollback Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-UPG-001</td>
+<td>The system shall support planned upgrades.</td>
+</tr>
+<tr>
+<td>SRD-UPG-002</td>
+<td>The system shall create snapshots before mutation.</td>
+</tr>
+<tr>
+<td>SRD-UPG-003</td>
+<td>The system shall support dry-run upgrade simulation.</td>
+</tr>
+<tr>
+<td>SRD-UPG-004</td>
+<td>The system shall support rollback-safe upgrades.</td>
+</tr>
+<tr>
+<td>SRD-UPG-005</td>
+<td>The system shall support verification-gated upgrades.</td>
+</tr>
+<tr>
+<td>SRD-UPG-006</td>
+<td>The system shall support migration validation.</td>
+</tr>
+<tr>
+<td>SRD-UPG-007</td>
+<td>The system shall support component compatibility checks.</td>
+</tr>
+<tr>
+<td>SRD-UPG-008</td>
+<td>The system shall support rollback execution.</td>
+</tr>
+<tr>
+<td>SRD-UPG-009</td>
+<td>The system shall support rollback verification.</td>
+</tr>
+<tr>
+<td>SRD-UPG-010</td>
+<td>The system shall support snapshot restoration.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="16-registry--state-requirements">16. Registry &amp; State Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-DAT-001</td>
+<td>The system shall maintain a component registry.</td>
+</tr>
+<tr>
+<td>SRD-DAT-002</td>
+<td>The system shall maintain product snapshots.</td>
+</tr>
+<tr>
+<td>SRD-DAT-003</td>
+<td>The system shall maintain operation records.</td>
+</tr>
+<tr>
+<td>SRD-DAT-004</td>
+<td>The system shall maintain verification records.</td>
+</tr>
+<tr>
+<td>SRD-DAT-005</td>
+<td>The system shall maintain promotion history.</td>
+</tr>
+<tr>
+<td>SRD-DAT-006</td>
+<td>The system shall maintain rollback history.</td>
+</tr>
+<tr>
+<td>SRD-DAT-007</td>
+<td>The system shall support immutable registry identifiers.</td>
+</tr>
+<tr>
+<td>SRD-DAT-008</td>
+<td>The system shall support historical replay.</td>
+</tr>
+<tr>
+<td>SRD-DAT-009</td>
+<td>The system shall support lineage tracking.</td>
+</tr>
+<tr>
+<td>SRD-DAT-010</td>
+<td>The system shall support state recovery.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="17-non-functional-requirements">17. Non-Functional Requirements </h1>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRD-NFR-001</td>
+<td>The system shall support deterministic execution.</td>
+</tr>
+<tr>
+<td>SRD-NFR-002</td>
+<td>The system shall support replayable operations.</td>
+</tr>
+<tr>
+<td>SRD-NFR-003</td>
+<td>The system shall support horizontal scalability.</td>
+</tr>
+<tr>
+<td>SRD-NFR-004</td>
+<td>The system shall support extensibility.</td>
+</tr>
+<tr>
+<td>SRD-NFR-005</td>
+<td>The system shall support maintainability.</td>
+</tr>
+<tr>
+<td>SRD-NFR-006</td>
+<td>The system shall support observability.</td>
+</tr>
+<tr>
+<td>SRD-NFR-007</td>
+<td>The system shall support recoverability.</td>
+</tr>
+<tr>
+<td>SRD-NFR-008</td>
+<td>The system shall support modular deployment.</td>
+</tr>
+<tr>
+<td>SRD-NFR-009</td>
+<td>The system shall support long-term version compatibility.</td>
+</tr>
+<tr>
+<td>SRD-NFR-010</td>
+<td>The system shall support high audit integrity.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="18-traceability-principle">18. Traceability Principle </h1>
+<p>Every requirement in this SRD shall:</p>
+<ul>
+<li>map to architectural behavior</li>
+<li>map to verification activities</li>
+<li>support operational traceability</li>
+<li>support lifecycle governance</li>
+<li>support rollback-safe execution</li>
+</ul>
+<hr>
+<h1 id="19-final-principle">19. Final Principle </h1>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>The SaaS Factory Platform shall operate as a governed,
+deterministic, auditable software manufacturing system.
+
+The platform shall prioritize:
+- bounded AI execution
+- verification-first lifecycle management
+- immutable operational history
+- component governance
+- domain-aware specialization
+- recoverable execution
+- scalable capability engineering
+</code></pre>
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

@@ -1,0 +1,26 @@
+flowchart TB
+    HUMAN["Human Architect / Operator"]
+    AGENT["AI Agent"]
+    CLI["CLI"]
+    WEB["Web Control Plane"]
+    MCP["MCP / Agent Interface"]
+    KERNEL["Factory Kernel"]
+    ASSETS["Git-Based Factory Assets"]
+    PKG["Package Registry"]
+    DB["Operational PostgreSQL"]
+    OBJ["Object Storage"]
+    ROP["Runtime Operations Platform"]
+    APPS["Generated SaaS Applications"]
+
+    HUMAN --> CLI
+    HUMAN --> WEB
+    AGENT --> MCP
+    CLI --> KERNEL
+    WEB --> KERNEL
+    MCP --> KERNEL
+    KERNEL --> ASSETS
+    KERNEL --> PKG
+    KERNEL --> DB
+    KERNEL --> OBJ
+    KERNEL --> APPS
+    APPS --> ROP

@@ -1,0 +1,46 @@
+schemaVersion: scaf.provider.v1
+provider:
+  id: clerk
+  asset: auth-core
+  version: 1.0.0
+  implements:
+    - contract: auth-api
+      version: ">=1.0.0 <2.0.0"
+
+source:
+  gitRepo: git@example.com:factory-assets/auth-core.git
+  gitRef: main
+  filePath: factory-assets/auth-core/providers/clerk.provider.yaml
+  contentHash: sha256:REPLACE_ME
+
+configuration:
+  requiredSecrets:
+    - CLERK_SECRET_KEY
+  requiredEnv:
+    - NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY
+  runtimeConfig:
+    sessionMode: jwt
+
+capabilities:
+  supports:
+    - password-auth
+    - social-login
+    - mfa
+    - session-validation
+  doesNotSupport:
+    - local-password-storage
+
+compatibility:
+  factoryVersion: ">=0.1.0"
+  runtimes:
+    - nextjs
+  environments:
+    - development
+    - staging
+    - production
+
+verification:
+  requiredGates:
+    - provider-compatibility
+    - secret-resolution
+    - contract-integrity

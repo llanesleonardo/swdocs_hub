@@ -1,0 +1,51 @@
+schemaVersion: scaf.materializer.v1
+materializer:
+  id: auth-core-nextjs
+  asset: auth-core
+  version: 1.0.0
+  runtime: nextjs
+  deterministic: true
+
+inputs:
+  required:
+    - asset.yaml
+    - manifests/manifest.yaml
+    - contracts/contract.yaml
+    - providers/{provider}.provider.yaml
+    - overlays/effective.yaml
+  forbidden:
+    - network-access
+    - wall-clock-time
+    - random-without-seed
+
+outputs:
+  types:
+    - application-files
+    - route-handlers
+    - ui-components
+    - environment-template
+  paths:
+    - src/auth/
+    - app/api/auth/
+    - .env.example
+
+execution:
+  entrypoint: materializers/auth_core_nextjs.py
+  mode: plan-then-apply
+  replaySafe: true
+  idempotent: true
+
+lineage:
+  emit:
+    - input-hash
+    - output-hash
+    - generated-files
+    - provider-binding
+    - overlay-hash
+
+telemetry:
+  events:
+    - materializer.started
+    - materializer.file.generated
+    - materializer.completed
+    - materializer.failed

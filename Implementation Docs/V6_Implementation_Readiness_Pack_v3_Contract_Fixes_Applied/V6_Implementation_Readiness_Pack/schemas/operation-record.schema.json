@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/scaf/operation-record.schema.json",
+  "title": "SCAF Operation Record",
+  "type": "object",
+  "required": [
+    "operationId",
+    "runId",
+    "operationType",
+    "mode",
+    "status",
+    "actor",
+    "surface",
+    "createdAt",
+    "request",
+    "immutability"
+  ],
+  "properties": {
+    "operationId": {
+      "type": "string"
+    },
+    "runId": {
+      "type": "string"
+    },
+    "operationType": {
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "plan",
+        "dry-run",
+        "apply"
+      ]
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "succeeded",
+        "failed",
+        "blocked"
+      ]
+    },
+    "actor": {
+      "type": "object",
+      "required": [
+        "type",
+        "id"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "human",
+            "agent",
+            "system"
+          ]
+        },
+        "id": {
+          "type": "string"
+        }
+      }
+    },
+    "surface": {
+      "enum": [
+        "cli",
+        "web",
+        "mcp",
+        "system"
+      ]
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completedAt": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "request": {
+      "type": "object"
+    },
+    "response": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "plannedChanges": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "appliedChanges": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "inputHash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outputHash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidenceRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "snapshotRefs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "immutability": {
+      "type": "object",
+      "required": [
+        "appendOnly",
+        "signed"
+      ],
+      "properties": {
+        "appendOnly": {
+          "type": "boolean"
+        },
+        "signed": {
+          "type": "boolean"
+        },
+        "signatureRef": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

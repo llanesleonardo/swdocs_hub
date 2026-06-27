@@ -1,0 +1,121 @@
+openapi: 3.1.0
+info:
+  title: SaaS Capability Asset Factory Kernel API
+  version: 1.0.0
+paths:
+  /kernel/blueprints:
+    post:
+      operationId: CreateBlueprint
+      summary: Create a blueprint from declared application intent.
+  /kernel/blueprints/validate:
+    post:
+      operationId: ValidateBlueprint
+      summary: Validate blueprint schema and constraints.
+  /kernel/manifests/resolve:
+    post:
+      operationId: ResolveManifests
+      summary: Resolve manifests for selected capabilities.
+  /kernel/dependencies/resolve:
+    post:
+      operationId: ResolveDependencies
+      summary: Build deterministic dependency graph.
+  /kernel/providers/bind:
+    post:
+      operationId: BindProviders
+      summary: Bind providers to contracts and capabilities.
+  /kernel/overlays/apply:
+    post:
+      operationId: ApplyOverlays
+      summary: Compute effective overlays in deterministic order.
+  /kernel/compositions/plan:
+    post:
+      operationId: PlanComposition
+      summary: Create a composition plan without mutation.
+  /kernel/materializers/execute:
+    post:
+      operationId: ExecuteMaterializers
+      summary: Execute deterministic materializers.
+  /kernel/verification/run:
+    post:
+      operationId: RunVerificationProfile
+      summary: Run verification gates and persist evidence.
+  /kernel/promotions/assets:
+    post:
+      operationId: PromoteAsset
+      summary: Promote a verified factory asset.
+  /kernel/promotions/products:
+    post:
+      operationId: PromoteProduct
+      summary: Promote a generated product.
+  /kernel/snapshots:
+    post:
+      operationId: CreateSnapshot
+      summary: Create snapshot before mutation.
+  /kernel/rollbacks:
+    post:
+      operationId: RollbackOperation
+      summary: Roll back to a previous snapshot or operation.
+  /kernel/runs/{operationId}:
+    get:
+      operationId: InspectRunHistory
+      summary: Inspect operation and run history.
+  /kernel/lineage/{artifactId}:
+    get:
+      operationId: InspectLineage
+      summary: Inspect artifact or asset lineage.
+components:
+  schemas:
+    OperationEnvelope:
+      type: object
+      required: [requestId, actor, surface, operation, mode]
+      properties:
+        requestId:
+          type: string
+        actor:
+          type: object
+          required: [type, id]
+          properties:
+            type:
+              enum: [human, agent, system]
+            id:
+              type: string
+        surface:
+          enum: [cli, web, mcp, system]
+        operation:
+          type: string
+        mode:
+          enum: [plan, apply, dry-run]
+        blueprintRef:
+          type: string
+        inputRefs:
+          type: array
+          items:
+            type: string
+        metadata:
+          type: object
+    OperationResponse:
+      type: object
+      required: [operationId, status]
+      properties:
+        operationId:
+          type: string
+        status:
+          enum: [planned, succeeded, failed, blocked]
+        summary:
+          type: string
+        artifacts:
+          type: array
+          items:
+            type: object
+        evidence:
+          type: array
+          items:
+            type: object
+        warnings:
+          type: array
+          items:
+            type: string
+        errors:
+          type: array
+          items:
+            type: object

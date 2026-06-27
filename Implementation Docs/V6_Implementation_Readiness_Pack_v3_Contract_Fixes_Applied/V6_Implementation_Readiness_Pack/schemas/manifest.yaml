@@ -1,0 +1,49 @@
+schemaVersion: scaf.manifest.v1
+manifest:
+  asset: auth-core
+  version: 1.0.0
+  description: Composition manifest for auth-core.
+
+dependencies:
+  - asset: tenant-core
+    version: ">=1.0.0 <2.0.0"
+    required: true
+  - asset: audit-core
+    version: ">=1.0.0 <2.0.0"
+    required: true
+
+providers:
+  allowed:
+    - clerk
+    - auth0
+    - local-auth
+  default: clerk
+  bindingMode: blueprint-selected
+
+overlays:
+  order:
+    - base
+    - provider
+    - environment
+    - policy
+  files:
+    base: overlays/base.yaml
+    provider: overlays/provider.{provider}.yaml
+    environment: overlays/environment.{environment}.yaml
+    policy: overlays/policy.{policy}.yaml
+
+composition:
+  materializers:
+    - materializers/nextjs.materializer.yaml
+    - materializers/go.materializer.yaml
+  outputs:
+    - application-files
+    - api-files
+    - infra-files
+    - ci-config
+
+upgrade:
+  compatibility: semver
+  migrationRequiredOn:
+    - major
+  rollbackSupported: true

@@ -1,0 +1,617 @@
+<!DOCTYPE html><html><head>
+      <title>V6_CONOPS</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.27-universal\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      <script type="text/javascript" src="file:///c:\Users\lllanes\.cursor\extensions\shd101wyy.markdown-preview-enhanced-0.8.27-universal\crossnote\dependencies\mermaid\mermaid.min.js" charset="UTF-8"></script>
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="conops--unified-saas-capability-asset-factory-v6">CONOPS — Unified SaaS Capability Asset Factory V6 </h1>
+<p><strong>Document ID:</strong> CONOPS-SCAF-006<br>
+<strong>Version:</strong> 6.0.0<br>
+<strong>Status:</strong> Draft Baseline Candidate<br>
+<strong>Scope:</strong> Unified CLI-first SaaS Factory + SaaS Capability Asset Factory + Factory Asset Governance + Hybrid Operational Intelligence</p>
+<hr>
+<h1 id="1-purpose">1. Purpose </h1>
+<p>This Concept of Operations defines how the V6 SaaS Capability Asset Factory operates as a governed software manufacturing ecosystem.</p>
+<p>The V6 architecture merges all previous document lines into one coherent operating model:</p>
+<ul>
+<li>CLI-first SaaS Factory operating model</li>
+<li>component-centric SaaS Capability Factory</li>
+<li>factory asset manufacturing model</li>
+<li>deterministic materializer governance</li>
+<li>hybrid file-based assets plus operational intelligence</li>
+<li>Innovation Lab governance</li>
+<li>missing SaaS platform component backlog</li>
+<li>alignment and technical review findings</li>
+</ul>
+<p>The factory is not merely a code generator. It is a <strong>governed product-line operating system</strong> for manufacturing reusable capability assets and assembling verified products from those assets.</p>
+<hr>
+<h1 id="2-source-documents-incorporated">2. Source Documents Incorporated </h1>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>File</th>
+<th>V6 Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CONOPS-SF-001</td>
+<td>saas_factory_conops_vmodel.html</td>
+<td>CLI-first V-Model CONOPS: single kernel, operator surfaces, Innovation Lab, AI governance, domain profiles, verification, snapshot rollback.</td>
+</tr>
+<tr>
+<td>SRD-SF-001</td>
+<td>saas_factory_srd.html</td>
+<td>Original CLI-first SaaS Factory SRD with 142 system requirements.</td>
+</tr>
+<tr>
+<td>TSD-SF-001</td>
+<td>SaaS_Factory_TSD.html</td>
+<td>Original CLI-first SaaS Factory TSD with kernel, blueprint, composition, scaffold, verification, lab, domain, AI, telemetry, upgrade, security, CLI.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_CONOPS.html</td>
+<td>Component-centric product-line operating system CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_SRD.html</td>
+<td>Reusable SaaS capability asset SRD: package-centric capabilities, API, events, workflow, AI, observability.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-002</td>
+<td>UPDATED_SaaS_Capability_Factory_TSD.html</td>
+<td>SaaS capability asset factory TSD: package engine, capability assets, API/event/workflow/observability/AI platforms.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-003</td>
+<td>V3_Factory_Asset_CONOPS.md</td>
+<td>Factory asset manufacturing model: assets as governed capability packages.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-003</td>
+<td>V3_Factory_Asset_SRD.md</td>
+<td>Factory asset architecture requirements: assets, contracts, manifests, providers, materializers, verification, telemetry, upgrade, composition, catalog.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-003</td>
+<td>V3_Factory_Asset_TSD.md</td>
+<td>Factory asset architecture implementation topology.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-004</td>
+<td>V4_Factory_Asset_CONOPS.md</td>
+<td>Operational governance addendum: materializer governance, overlays, templates, patches, pragmatic verification.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-004</td>
+<td>V4_Factory_Asset_SRD.md</td>
+<td>Governance requirements for materializers, overlays, templates, patches, verification, governance.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-004</td>
+<td>V4_Factory_Asset_TSD.md</td>
+<td>Materializer and overlay architecture with bounded verification.</td>
+</tr>
+<tr>
+<td>CONOPS-SCAF-005</td>
+<td>V5_Factory_Asset_CONOPS.md</td>
+<td>Hybrid asset + operational intelligence CONOPS.</td>
+</tr>
+<tr>
+<td>SRD-SCAF-005</td>
+<td>V5_Factory_Asset_SRD.md</td>
+<td>Hybrid storage, operational DB, lineage, dependency intelligence, artifact storage, innovation lab requirements.</td>
+</tr>
+<tr>
+<td>TSD-SCAF-005</td>
+<td>V5_Factory_Asset_TSD.md</td>
+<td>Hybrid storage topology, Postgres operational intelligence, object storage, dependency graph, Innovation Lab isolation.</td>
+</tr>
+<tr>
+<td>GAP-SAAS-001</td>
+<td>Missing_SaaS_Platform_Components.html</td>
+<td>Gap analysis and implementation backlog for missing SaaS platform capabilities.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-001</td>
+<td>SRD and TSD Alignment Assessment for the SaaS Factory.html</td>
+<td>Alignment assessment: conceptually aligned but not baseline-ready; traceability and implementation gaps.</td>
+</tr>
+<tr>
+<td>ASSESS-ALIGN-002</td>
+<td>Alignment Assessment of the SaaS Factory Documents.html</td>
+<td>Alignment assessment with specific breakdowns of strong and weak alignment.</td>
+</tr>
+<tr>
+<td>REVIEW-TSD-001</td>
+<td>Fair Technical Review of the SaaS Factory TSD.html</td>
+<td>Technical review: TSD is good architecture narrative but weak implementation-grade spec; needs ICD, schemas, manifest spec, VDD.</td>
+</tr>
+<tr>
+<td>LAB-GOV-001</td>
+<td>innovation_lab_governance_architecture.html</td>
+<td>Innovation Lab governance architecture: intent/knowledge, contracts, execution, verification, promotion, architectural memory.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="3-v6-operating-principle">3. V6 Operating Principle </h1>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>Canonical capability assets remain file-based, versioned, diffable, reviewable, and reproducible.
+Operational databases store derived execution intelligence: runs, lineage, telemetry, verification history, dependency graphs, promotions, rollback history, and analytics.
+The kernel is the only mutation authority.
+Operator surfaces and agents never bypass the kernel.
+</code></pre><hr>
+<h1 id="4-strategic-intent">4. Strategic Intent </h1>
+<p>The factory exists to:</p>
+<ol>
+<li>Manufacture reusable SaaS capability assets.</li>
+<li>Assemble generated applications from governed assets.</li>
+<li>Preserve traceability from concept to requirement to technical implementation to verification evidence.</li>
+<li>Prevent agent drift, materializer entropy, template fragmentation, and uncontrolled runtime mutation.</li>
+<li>Support continuous evolution through versioned assets, controlled promotion, reversible upgrades, and rollback-safe operations.</li>
+</ol>
+<hr>
+<h1 id="5-system-identity">5. System Identity </h1>
+<p>The V6 system is a <strong>single-kernel, multi-surface, asset-driven manufacturing platform</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Concept</th>
+<th>V6 Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Factory Kernel</td>
+<td>Controlled lifecycle execution core</td>
+</tr>
+<tr>
+<td>Factory Asset</td>
+<td>Reusable governed capability package</td>
+</tr>
+<tr>
+<td>Operator Surface</td>
+<td>CLI, Web Control Plane, or MCP/Agent access path</td>
+</tr>
+<tr>
+<td>Innovation Lab</td>
+<td>Isolated capability engineering and experimentation zone</td>
+</tr>
+<tr>
+<td>Asset Catalog</td>
+<td>Promoted capability inventory with versions and evidence</td>
+</tr>
+<tr>
+<td>Operational Intelligence</td>
+<td>Database-backed lineage, telemetry, verification, analytics, and dependency graph records</td>
+</tr>
+<tr>
+<td>Generated Product</td>
+<td>Application or platform system assembled from verified assets</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="6-operational-layers">6. Operational Layers </h1>
+<div class="mermaid">flowchart TB
+    OPS["Operator Surfaces: CLI / Web / MCP"]
+    KERNEL["Factory Kernel"]
+    LAB["Innovation Lab"]
+    FILES["Declarative File Assets"]
+    DB["Operational Intelligence DB"]
+    OBJ["Object Storage / Artifact Store"]
+    CAT["Asset Catalog"]
+    PROD["Generated Products"]
+
+    OPS --&gt; KERNEL
+    LAB --&gt; FILES
+    LAB --&gt; CAT
+    KERNEL --&gt; FILES
+    KERNEL --&gt; DB
+    KERNEL --&gt; OBJ
+    KERNEL --&gt; CAT
+    KERNEL --&gt; PROD
+</div><hr>
+<h1 id="7-v-model-alignment">7. V-Model Alignment </h1>
+<div class="mermaid">flowchart TB
+    subgraph LEFT["Definition and Decomposition"]
+        C1["Business / Product-Line Need"]
+        C2["CONOPS"]
+        C3["SRD Requirements"]
+        C4["Asset Contracts + Manifests"]
+        C5["Provider Adapters + Materializers"]
+        C6["Generated Product / Capability Package"]
+    end
+
+    subgraph RIGHT["Integration and Verification"]
+        V1["Operational Validation"]
+        V2["Requirements Verification"]
+        V3["Contract Verification"]
+        V4["Provider + Integration Verification"]
+        V5["Scaffold / Materialization Verification"]
+        V6["Runtime / Promotion Validation"]
+    end
+
+    C1 --&gt; C2 --&gt; C3 --&gt; C4 --&gt; C5 --&gt; C6
+    C1 -. validates against .-&gt; V1
+    C2 -. validates against .-&gt; V1
+    C3 -. validates against .-&gt; V2
+    C4 -. validates against .-&gt; V3
+    C5 -. validates against .-&gt; V4
+    C5 -. validates against .-&gt; V5
+    C6 -. validates against .-&gt; V6
+</div><hr>
+<h1 id="8-core-lifecycle">8. Core Lifecycle </h1>
+<h2 id="81-product-assembly-lifecycle">8.1 Product Assembly Lifecycle </h2>
+<div class="mermaid">flowchart LR
+    BP["Create Blueprint"] --&gt; VAL["Validate Blueprint"]
+    VAL --&gt; COMP["Compose Assets"]
+    COMP --&gt; PLAN["Materialization Plan"]
+    PLAN --&gt; DRY["Dry Run + Diff"]
+    DRY --&gt; SNAP["Snapshot"]
+    SNAP --&gt; APPLY["Apply"]
+    APPLY --&gt; VER["Verification"]
+    VER --&gt; PROM["Promote"]
+    VER --&gt; RB["Rollback if failed"]
+</div><h2 id="82-factory-asset-lifecycle">8.2 Factory Asset Lifecycle </h2>
+<div class="mermaid">flowchart LR
+    IDEA["Capability Idea"] --&gt; CONTRACT["Contract"]
+    CONTRACT --&gt; MANIFEST["Manifest"]
+    MANIFEST --&gt; PROVIDER["Provider Adapter"]
+    PROVIDER --&gt; MAT["Materializer"]
+    MAT --&gt; TELE["Telemetry Contract"]
+    TELE --&gt; VERIFY["Verification Profile"]
+    VERIFY --&gt; CAND["Candidate"]
+    CAND --&gt; PROM["Promoted Catalog Asset"]
+</div><h2 id="83-innovation-lab-lifecycle">8.3 Innovation Lab Lifecycle </h2>
+<div class="mermaid">stateDiagram-v2
+    [*] --&gt; Experimental
+    Experimental --&gt; Candidate
+    Candidate --&gt; Verified
+    Verified --&gt; Promoted
+    Promoted --&gt; Deprecated
+    Candidate --&gt; Rejected
+    Experimental --&gt; Rejected
+</div><hr>
+<h1 id="9-operator-model">9. Operator Model </h1>
+<p>All operator surfaces call the same Kernel API.</p>
+<table>
+<thead>
+<tr>
+<th>Surface</th>
+<th>Purpose</th>
+<th>Mutation Authority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLI</td>
+<td>Engineering operations, automation, local workflows</td>
+<td>No direct mutation; kernel-mediated</td>
+</tr>
+<tr>
+<td>Web Control Plane</td>
+<td>Visualization, approvals, history, evidence review</td>
+<td>No direct mutation; kernel-mediated</td>
+</tr>
+<tr>
+<td>MCP / Agent Layer</td>
+<td>Bounded AI-assisted engineering</td>
+<td>No direct mutation; kernel-mediated</td>
+</tr>
+</tbody>
+</table>
+<p>All surfaces must produce operation records, telemetry, lineage updates, and verification evidence.</p>
+<hr>
+<h1 id="10-ai-and-agent-operating-concept">10. AI and Agent Operating Concept </h1>
+<p>AI agents are bounded engineering actors.</p>
+<p>Agents may:</p>
+<ul>
+<li>propose plans</li>
+<li>draft assets</li>
+<li>generate candidate patches</li>
+<li>explain tradeoffs</li>
+<li>assist with verification evidence preparation</li>
+</ul>
+<p>Agents shall not:</p>
+<ul>
+<li>mutate repositories directly</li>
+<li>write generated products directly</li>
+<li>bypass verification</li>
+<li>self-promote assets</li>
+<li>alter registry state directly</li>
+<li>silently change architecture memory</li>
+</ul>
+<div class="mermaid">flowchart LR
+    AGENT["AI Agent"] --&gt; PLAN["Proposed Plan"]
+    PLAN --&gt; CONTRACT["Contract Check"]
+    CONTRACT --&gt; VERIFY["Verification"]
+    VERIFY --&gt; HUMAN["Human Gate"]
+    HUMAN --&gt; APPLY["Kernel Apply"]
+    CONTRACT --&gt; BLOCK["Blocked"]
+    VERIFY --&gt; BLOCK
+    HUMAN --&gt; REJECT["Rejected"]
+</div><hr>
+<h1 id="11-asset-and-intelligence-separation">11. Asset and Intelligence Separation </h1>
+<table>
+<thead>
+<tr>
+<th>Concern</th>
+<th>Source of Truth</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Declarative Assets</td>
+<td>Git / package registry / artifact store</td>
+<td>contracts, manifests, recipes, providers, materializers, templates, prompts, policies, verification profiles, telemetry schemas</td>
+</tr>
+<tr>
+<td>Operational Intelligence</td>
+<td>Database / telemetry store / object storage</td>
+<td>runs, verification results, lineage, dependency graphs, telemetry events, logs, promotion history, rollback history, analytics</td>
+</tr>
+</tbody>
+</table>
+<p>The operational database supports the factory. It must not become the factory.</p>
+<hr>
+<h1 id="12-missing-platform-capability-backlog-incorporated">12. Missing Platform Capability Backlog Incorporated </h1>
+<p>The V6 baseline includes missing platform components as requirement domains rather than informal backlog notes.</p>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Priority</th>
+<th>V6 Domain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>API Gateway Platform</td>
+<td>Critical</td>
+<td>SCAF-API</td>
+</tr>
+<tr>
+<td>Workflow and Process Platform</td>
+<td>Critical</td>
+<td>SCAF-WKF</td>
+</tr>
+<tr>
+<td>Secrets and Configuration Platform</td>
+<td>Critical</td>
+<td>SCAF-CFG</td>
+</tr>
+<tr>
+<td>Search Platform</td>
+<td>High</td>
+<td>SCAF-SEARCH</td>
+</tr>
+<tr>
+<td>Real-Time Platform</td>
+<td>High</td>
+<td>SCAF-RT</td>
+</tr>
+<tr>
+<td>Admin and Support Platform</td>
+<td>High</td>
+<td>SCAF-ADMIN</td>
+</tr>
+<tr>
+<td>Observability Platform</td>
+<td>High</td>
+<td>SCAF-OBS</td>
+</tr>
+<tr>
+<td>Policy Engine Platform</td>
+<td>High</td>
+<td>SCAF-POL</td>
+</tr>
+<tr>
+<td>AI Capability Platform</td>
+<td>High</td>
+<td>SCAF-AI</td>
+</tr>
+<tr>
+<td>Analytics Platform</td>
+<td>Medium</td>
+<td>SCAF-ANL</td>
+</tr>
+<tr>
+<td>Multi-Region Runtime Platform</td>
+<td>Future</td>
+<td>Future extension</td>
+</tr>
+<tr>
+<td>Plugin and Extension Platform</td>
+<td>Future</td>
+<td>Future extension</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="13-governance-rules">13. Governance Rules </h1>
+<ol>
+<li>The kernel owns all mutation workflows.</li>
+<li>All materialization shall be deterministic, replayable, and diff-visible.</li>
+<li>All templates shall have ownership, compatibility, and version metadata.</li>
+<li>All overlays shall be explicit, reversible, traceable, and bounded.</li>
+<li>All patches shall be reversible and recorded immutably.</li>
+<li>Verification shall be proportional to operational risk.</li>
+<li>The system shall avoid recursive verification explosion.</li>
+<li>Promotion shall require evidence.</li>
+<li>Rollback shall be validated, not assumed.</li>
+<li>Architectural memory shall constrain agents and future implementers.</li>
+</ol>
+<hr>
+<h1 id="14-operational-roles">14. Operational Roles </h1>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architect</td>
+<td>Defines boundaries, invariants, and pattern decisions</td>
+</tr>
+<tr>
+<td>Component Engineer</td>
+<td>Builds capability assets, contracts, providers, materializers</td>
+</tr>
+<tr>
+<td>Platform Engineer</td>
+<td>Maintains kernel, registry, operational DB, artifact stores</td>
+</tr>
+<tr>
+<td>Security Engineer</td>
+<td>Defines controls, policies, gates, and trust boundaries</td>
+</tr>
+<tr>
+<td>Reviewer</td>
+<td>Reviews contracts, diffs, verification, and promotion evidence</td>
+</tr>
+<tr>
+<td>Operator</td>
+<td>Executes lifecycle workflows through CLI/Web</td>
+</tr>
+<tr>
+<td>Approver</td>
+<td>Authorizes promotion, high-risk changes, and rollbacks</td>
+</tr>
+<tr>
+<td>AI Agent</td>
+<td>Accelerates bounded implementation under kernel control</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="15-conops-to-srd-traceability">15. CONOPS-to-SRD Traceability </h1>
+<table>
+<thead>
+<tr>
+<th>Operational Need</th>
+<th>SRD Domain(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Governed software manufacturing system</td>
+<td>SCAF-GEN, SCAF-ARC, SCAF-KRN</td>
+</tr>
+<tr>
+<td>Single kernel controlling lifecycle mutation</td>
+<td>SCAF-ARC, SCAF-KRN, SCAF-OPS</td>
+</tr>
+<tr>
+<td>Reusable capability asset manufacturing</td>
+<td>SCAF-ASSET, SCAF-CON, SCAF-MAN, SCAF-PROV, SCAF-MAT, SCAF-PKG</td>
+</tr>
+<tr>
+<td>Deterministic generation and materializer governance</td>
+<td>SCAF-MAT, SCAF-OVR, SCAF-TPL, SCAF-PAT, SCAF-VER</td>
+</tr>
+<tr>
+<td>Hybrid files + operational intelligence</td>
+<td>SCAF-FILE, SCAF-DB, SCAF-LIN, SCAF-DEP, SCAF-ART</td>
+</tr>
+<tr>
+<td>Innovation Lab isolation and promotion</td>
+<td>SCAF-LAB, SCAF-CAT, SCAF-VER</td>
+</tr>
+<tr>
+<td>AI containment and architectural memory</td>
+<td>SCAF-AGT, SCAF-MEM, SCAF-SEC</td>
+</tr>
+<tr>
+<td>Domain profile specialization</td>
+<td>SCAF-DOM, SCAF-COMP, SCAF-UPG</td>
+</tr>
+<tr>
+<td>Missing SaaS platform capability backlog</td>
+<td>SCAF-API, SCAF-EVT, SCAF-WKF, SCAF-OBS, SCAF-AI, SCAF-SEARCH, SCAF-RT, SCAF-ADMIN, SCAF-CFG, SCAF-POL, SCAF-ANL</td>
+</tr>
+<tr>
+<td>Verification, promotion, rollback, telemetry</td>
+<td>SCAF-VER, SCAF-UPG, SCAF-TEL, SCAF-DAT</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h1 id="16-final-operational-principle">16. Final Operational Principle </h1>
+<pre data-role="codeBlock" data-info="text" class="language-text text"><code>The V6 SaaS Capability Asset Factory operates as a governed, traceable, deterministic capability manufacturing ecosystem where reusable assets are the engineering product, generated systems are verified compositions, and operational intelligence provides visibility without replacing declarative source control.
+</code></pre>
+      </div>
+      
+      
+    
+    
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "default"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('div.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+}
+</script>
+    
+    
+    
+  
+    </body></html>

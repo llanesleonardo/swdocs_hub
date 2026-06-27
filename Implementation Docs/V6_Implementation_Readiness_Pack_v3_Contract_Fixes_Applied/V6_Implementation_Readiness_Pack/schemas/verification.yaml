@@ -1,0 +1,105 @@
+schemaVersion: scaf.verification.v1
+verification:
+  profile: auth-core-default
+  version: 1.0.0
+  riskLevel: medium
+
+source:
+  gitRepo: git@example.com:factory-assets/auth-core.git
+  gitRef: main
+  filePath: factory-assets/auth-core/verification/verification.yaml
+  contentHash: sha256:REPLACE_ME
+
+gates:
+  - id: schema-validation
+    priority: critical
+    blocking: true
+    inputs:
+      - asset.yaml
+      - manifests/manifest.yaml
+      - contracts/contract.yaml
+      - providers/{provider}.provider.yaml
+      - materializers/{runtime}.materializer.yaml
+      - telemetry/telemetry.yaml
+      - recipes/default.recipe.yaml
+      - upgrade-policies/upgrade.yaml
+      - templates/template.yaml
+      - patches/patch.yaml
+
+  - id: contract-integrity
+    priority: critical
+    blocking: true
+    inputs:
+      - contracts/contract.yaml
+
+  - id: provider-compatibility
+    priority: critical
+    blocking: true
+    inputs:
+      - providers/{provider}.provider.yaml
+      - contracts/contract.yaml
+
+  - id: secret-resolution
+    priority: critical
+    blocking: true
+    inputs:
+      - providers/{provider}.provider.yaml
+    checks:
+      - requiredSecretsDeclared
+      - requiredEnvDeclared
+      - noSecretValuesInFiles
+
+  - id: dependency-safety
+    priority: high
+    blocking: true
+    inputs:
+      - manifests/manifest.yaml
+
+  - id: overlay-determinism
+    priority: high
+    blocking: true
+    inputs:
+      - overlays/base.yaml
+      - overlays/provider.{provider}.yaml
+      - overlays/environment.{environment}.yaml
+      - overlays/policy.{policy}.yaml
+
+  - id: deterministic-generation
+    priority: high
+    blocking: true
+    inputs:
+      - materializer-output
+
+  - id: lineage-completeness
+    priority: high
+    blocking: true
+    inputs:
+      - operation-record
+      - artifact-lineage
+
+  - id: telemetry-contract
+    priority: medium
+    blocking: false
+    inputs:
+      - telemetry/telemetry.yaml
+
+  - id: upgrade-safety
+    priority: high
+    blocking: true
+    inputs:
+      - upgrade-policies/upgrade.yaml
+
+  - id: rollback-safety
+    priority: high
+    blocking: true
+    inputs:
+      - snapshot
+      - operation-record
+
+evidence:
+  required:
+    - gate-results
+    - input-hashes
+    - output-hashes
+    - verification-log
+    - decision

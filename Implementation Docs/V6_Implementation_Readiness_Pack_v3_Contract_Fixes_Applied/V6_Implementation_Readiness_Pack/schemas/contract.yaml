@@ -1,0 +1,45 @@
+schemaVersion: scaf.contract.v1
+contract:
+  id: auth-api
+  asset: auth-core
+  version: 1.0.0
+  providerIndependent: true
+
+apis:
+  - id: login
+    method: POST
+    path: /auth/login
+    inputSchemaRef: schemas/login.request.json
+    outputSchemaRef: schemas/login.response.json
+  - id: logout
+    method: POST
+    path: /auth/logout
+  - id: current-user
+    method: GET
+    path: /auth/me
+
+events:
+  - name: auth.login.success
+    version: 1.0.0
+    payloadSchemaRef: schemas/events/auth.login.success.json
+  - name: auth.login.failure
+    version: 1.0.0
+    payloadSchemaRef: schemas/events/auth.login.failure.json
+
+providerExpectations:
+  requiredCapabilities:
+    - password-auth
+    - session-validation
+  optionalCapabilities:
+    - social-login
+    - magic-link
+    - mfa
+
+compatibility:
+  breakingChanges:
+    - api-path-removal
+    - event-field-removal
+    - auth-session-shape-change
+  negotiatedBy:
+    - contract.version
+    - provider.compatibility.contracts
